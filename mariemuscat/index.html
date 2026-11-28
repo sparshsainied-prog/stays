@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Marie Muscat, Mackay celebrant: a website preview</title>
+<meta name="description" content="A website idea for Marie Muscat Events, marriage celebrant in Mackay and the Whitsundays. A preview by Lampbound Studio, not her official site.">
+<meta property="og:title" content="Marie Muscat, marriage celebrant">
+<meta property="og:description" content="A website idea made by Lampbound Studio for Marie Muscat Events. Not her official site.">
+<meta property="og:image" content="https://sparshsainied-prog.github.io/stays/mariemuscat/img/og.jpg">
+<meta property="og:url" content="https://sparshsainied-prog.github.io/stays/mariemuscat/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231b2536'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='18' fill='%23e9f3f8' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=" js"</script>
+<style>
+:root{
+  --ink:#1b2536; --sky:#e9f3f8; --white:#fbfdfe; --sea:#0d6670; --sea-deep:#094d55; --sand:#cea17a; --storm:#3d464f;
+  --grey:#4f5a66; --line:#c9d9e2;
+  --display:"Sofia Sans Condensed", system-ui, sans-serif; --text:"Sofia Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sky);color:var(--ink);font:18px/1.6 var(--text);padding-bottom:76px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1;margin:0;text-wrap:balance}
+p{text-wrap:pretty}
+.skip{position:absolute;left:-999px;top:8px;background:var(--white);padding:8px 12px;z-index:30}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 6px var(--white)}
+.strip{background:var(--ink);color:#cfd9e2;font-size:14px;padding:8px 16px;text-align:center}
+.strip strong{color:#fff}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:4px;background:var(--sea);color:#fff;font:700 17px/1 var(--text);text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:var(--sea-deep)}
+.btn.alt{background:var(--white);color:var(--ink);border:2px solid var(--ink)}
+
+/* opening */
+.open{padding:36px 0 0;overflow:hidden}
+.open-copy{max-width:640px}
+.logo{width:min(100%,460px)}
+.open h1{font-size:clamp(40px,10.5vw,84px);margin:22px 0 0;letter-spacing:-.01em;text-transform:uppercase}
+.open .lede{font-size:20px;max-width:34ch;margin:16px 0 24px}
+.open .acts{display:flex;flex-wrap:wrap;gap:12px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:40px;align-items:start}
+.row3 figure{margin:0;overflow:hidden;border-radius:4px;transform:translateY(calc(var(--d,0) * var(--hp,0) * -1px))}
+.row3 img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.row3 .b{margin-top:48px}
+.row3 .c{margin-top:18px}
+@media (min-width:900px){
+  .open{padding-top:56px}
+  .open-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+  .open h1{font-size:62px}
+  .row3{margin-top:0}
+}
+
+/* about */
+.about{padding:80px 0;background:var(--white);border-top:1px solid var(--line)}
+.about-grid{display:grid;gap:32px}
+.about h2{font-size:clamp(36px,7vw,60px);text-transform:uppercase;max-width:14ch}
+.about .big{font-size:21px;margin:18px 0 0;max-width:40ch}
+.about p{max-width:60ch}
+.about figure{margin:0}
+.about figure img{border-radius:4px}
+.about figcaption{font-size:15px;color:var(--grey);margin-top:8px}
+@media (min-width:860px){.about-grid{grid-template-columns:1.2fr 1fr;align-items:center;gap:56px}}
+
+/* signature: what if it rains */
+.rain{height:440svh;position:relative;background:var(--ink)}
+.r-stage{position:sticky;top:0;height:100svh;overflow:hidden}
+.r-photo{position:absolute;inset:0}
+.r-photo img{width:100%;height:100%;object-fit:cover;object-position:52% 60%}
+.r-dim{position:absolute;inset:0;background:#1f262d;opacity:0}
+.r-drops{position:absolute;left:0;right:0;top:-40%;height:180%;opacity:0;background:repeating-linear-gradient(103deg,transparent 0 22px,rgba(220,232,240,.5) 22px 23px,transparent 23px 47px,rgba(220,232,240,.32) 47px 48px,transparent 48px 71px);transform:translateY(calc(var(--p,0) * 30%))}
+.cloud{position:absolute;top:-6%;width:95%;height:auto;opacity:.96;filter:blur(9px)}
+.cloud.l{left:0;transform:translateX(calc(-105% + var(--c,0) * 85%))}
+.cloud.r{right:0;transform:translateX(calc(105% - var(--c,0) * 85%));top:-2%}
+.cloud.far{left:0;width:100%;top:-12%;opacity:.85;transform:translateY(calc(-100% + var(--c,0) * 90%))}
+.r-card{position:absolute;left:16px;right:16px;bottom:92px;background:rgba(251,253,254,.96);color:var(--ink);border-radius:4px;padding:18px 20px;display:grid;max-width:520px}
+.r-card > div{grid-area:1/1;opacity:0;transition:opacity .35s ease}
+.r-card > div.on{opacity:1}
+.r-card h2{font-size:clamp(30px,7vw,46px);text-transform:uppercase}
+.r-card p{margin:8px 0 0}
+.r-card q{display:block;font:800 clamp(26px,6vw,38px)/1.05 var(--display);text-transform:uppercase;quotes:"\201C" "\201D"}
+.r-card .small{font-size:15px;color:var(--grey)}
+@media (min-width:900px){.r-card{left:max(40px,calc((100vw - 1140px)/2 + 20px));right:auto;bottom:48px;padding:26px 28px}.cloud{width:62%}.cloud.l{transform:translateX(calc(-105% + var(--c,0) * 95%))}.cloud.r{transform:translateX(calc(105% - var(--c,0) * 95%))}}
+
+/* ceremonies */
+.cer{padding:80px 0}
+.cer h2{font-size:clamp(36px,7vw,60px);text-transform:uppercase}
+.cer .intro{max-width:52ch;margin:12px 0 0}
+.cer-list{margin:30px 0 0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.cer-list li{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.cer-list h3{font-size:28px;text-transform:uppercase}
+.cer-list .from{font:800 24px/1 var(--display);align-self:start;white-space:nowrap}
+.cer-list .from small{font:600 14px var(--text);color:var(--grey);display:block;text-align:right}
+.cer-list p{grid-column:1/3;margin:0;color:var(--grey);max-width:62ch}
+.cer-list li.first h3{font-size:clamp(34px,6vw,44px)}
+
+/* run sheet */
+.run{background:var(--ink);color:#e8eef3;padding:80px 0}
+.run h2{font-size:clamp(36px,7vw,60px);text-transform:uppercase;color:#fff}
+.run .intro{max-width:56ch;margin:12px 0 0;color:#c4d0da}
+.run ol{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:26px}
+.run ol li{display:grid;grid-template-columns:92px 1fr;gap:16px;max-width:70ch}
+.run .when{font:800 17px/1.2 var(--display);text-transform:uppercase;color:var(--sand);padding-top:4px}
+.run h3{font-size:26px;color:#fff;text-transform:uppercase}
+.run p{margin:6px 0 0}
+.bring{margin-top:36px;border-top:1px solid #3a4658;padding-top:22px;max-width:70ch}
+.bring h3{font-size:22px;color:#fff;text-transform:uppercase}
+.bring ul{margin:10px 0 0;padding-left:20px}
+
+/* packages */
+.pk{padding:80px 0;background:var(--white)}
+.pk h2{font-size:clamp(36px,7vw,60px);text-transform:uppercase}
+.pk .intro{max-width:56ch;margin:12px 0 0;color:var(--grey)}
+.pk-grid{display:grid;gap:18px;margin-top:30px}
+.pkg{border:2px solid var(--ink);border-radius:4px;padding:24px}
+.pkg h3{font-size:34px;text-transform:uppercase}
+.pkg .for{margin:6px 0 12px;font-weight:600}
+.pkg ul{margin:0;padding-left:20px}
+.pkg li{margin:5px 0}
+.pkg.big{background:var(--ink);color:#e8eef3}
+.pkg.big h3{color:#fff}
+@media (min-width:860px){.pk-grid{grid-template-columns:1fr 1fr}}
+
+/* touches */
+.touch{padding:80px 0}
+.touch-grid{display:grid;gap:32px}
+.touch h2{font-size:clamp(34px,6vw,52px);text-transform:uppercase;max-width:16ch}
+.touch ul{list-style:none;padding:0;margin:24px 0 0}
+.touch li{padding:14px 0;border-top:1px solid var(--line);font-size:19px}
+.touch li:last-child{border-bottom:1px solid var(--line)}
+.touch .src{font-size:15px;color:var(--grey);margin-top:12px}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pics img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.pics .w{grid-column:1/3;aspect-ratio:16/9}
+.pics .t{aspect-ratio:3/4}
+@media (min-width:900px){.touch-grid{grid-template-columns:1fr 1.15fr;gap:56px;align-items:start}}
+
+/* enquire */
+.enq{padding:80px 0;background:var(--white);border-top:1px solid var(--line)}
+.enq-grid{display:grid;gap:32px}
+.enq h2{font-size:clamp(36px,7vw,60px);text-transform:uppercase}
+.enq .note{font-size:15px;color:var(--grey)}
+.reach{margin:18px 0 0;padding:0;list-style:none}
+.reach li{margin:6px 0;font-size:19px}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:700;font-size:16px}
+input,select,textarea{font:17px/1.4 var(--text);padding:12px;border:1.5px solid #6e7b88;border-radius:4px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:110px;resize:vertical}
+.two{display:grid;gap:14px}
+.done{display:none;background:var(--sky);border:2px solid var(--sea);border-radius:4px;padding:14px}
+.done.show{display:block}
+@media (min-width:640px){.two{grid-template-columns:1fr 1fr}}
+@media (min-width:900px){.enq-grid{grid-template-columns:1fr 1.2fr;gap:64px}}
+
+footer{background:var(--ink);color:#cfd9e2;padding:36px 0 40px;font-size:15px}
+footer strong{color:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,253,254,.97);border-top:1px solid var(--line)}
+.bar .btn{flex:1;padding:0 12px;white-space:nowrap}
+@media (min-width:900px){.bar{left:auto;right:20px;bottom:20px;border:1px solid var(--line);border-radius:6px;padding:10px}.bar .btn{flex:none;padding:0 22px}body{padding-bottom:0}}
+html:not(.js) .r-card > div:last-child{opacity:1}
+html:not(.js) .rain{height:auto}
+html:not(.js) .r-stage{position:relative;height:100svh;min-height:520px}
+@media (prefers-reduced-motion:reduce),(max-height:520px){.rain{height:auto}.r-stage{position:relative;height:auto;min-height:max(100svh,560px)}.r-card{position:relative;left:auto;right:auto;bottom:auto;margin:58svh 16px 24px}.cloud,.r-drops,.r-dim{display:none}.r-card > div{transition:none}.row3 figure{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip">A website idea made by <strong>Lampbound Studio</strong> for Marie Muscat Events. Not her official site.</div>
+
+<main id="main">
+<section class="open" aria-label="Introduction">
+  <div class="wrap open-grid">
+    <div class="open-copy">
+      <img class="logo" src="img/logo.png" width="720" height="185" alt="Marie Muscat, Civil Celebrant">
+      <h1>Your Mackay and Whitsunday marriage celebrant</h1>
+      <p class="lede">A ceremony that feels relaxed, personal and completely yours, with Marie as a calm presence on the day.</p>
+      <div class="acts"><a class="btn" href="#enquire">Check your date</a><a class="btn alt" href="#ceremonies">Ceremonies and prices</a></div>
+    </div>
+    <div class="row3" aria-hidden="false">
+      <figure data-d="0.06"><img src="img/confetti.jpg" width="1080" height="1350" alt="A bride raising her bouquet as guests throw petals over the couple" fetchpriority="high"></figure>
+      <figure class="b" data-d="0.16"><img src="img/cow.jpg" width="1100" height="1650" alt="A bride and groom in a cowboy hat laughing as a white cow nuzzles them in a paddock"></figure>
+      <figure class="c" data-d="0.1"><img src="img/pavilion.jpg" width="1100" height="1635" alt="A groom lifting his bride under a white draped arbour by the marina"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="about" aria-labelledby="about-h">
+  <div class="wrap about-grid">
+    <div>
+      <h2 id="about-h">Born and raised in Mackay</h2>
+      <p class="big">Marie grew up here, and now gets to watch her children raise their children here too.</p>
+      <p>She has worked in the fitness industry since she was young, with a passion for meeting people and helping them reach their goals. As your celebrant, she takes the time to get to know your love story, looks after every legal detail, so you can relax and enjoy creating your ceremony.</p>
+      <p>"It is an honour and a privilege to share this significant day in your lives."</p>
+      <p>Marie travels across Mackay and surrounds, the Whitsundays and Far North Queensland.</p>
+    </div>
+    <figure>
+      <img src="img/marina.jpg" width="1400" height="1237" alt="Marie in a navy dress between a bride and groom on a marina deck, turquoise water behind" loading="lazy">
+      <figcaption>Marie with a couple on their wedding day</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="rain" data-pin aria-labelledby="rain-h">
+  <div class="r-stage">
+    <div class="r-photo"><img src="img/arbour.jpg" width="1024" height="682" alt="Marie holding her ceremony folder under a timber hexagon arbour on the beach, chairs set out behind her" loading="lazy"></div>
+    <div class="r-dim" aria-hidden="true"></div>
+    <svg class="cloud far" viewBox="0 0 800 260" aria-hidden="true"><g fill="#4a545e"><ellipse cx="120" cy="150" rx="150" ry="80"/><ellipse cx="300" cy="110" rx="170" ry="100"/><ellipse cx="500" cy="140" rx="180" ry="90"/><ellipse cx="680" cy="120" rx="150" ry="85"/><rect x="0" y="0" width="800" height="150"/></g></svg>
+    <svg class="cloud l" viewBox="0 0 800 300" aria-hidden="true"><g fill="#3d464f"><rect x="0" y="0" width="640" height="150"/><ellipse cx="110" cy="170" rx="150" ry="95"/><ellipse cx="300" cy="190" rx="160" ry="100"/><ellipse cx="500" cy="160" rx="170" ry="105"/><ellipse cx="660" cy="120" rx="140" ry="95"/></g></svg>
+    <svg class="cloud r" viewBox="0 0 800 300" aria-hidden="true"><g fill="#353e47"><rect x="160" y="0" width="640" height="150"/><ellipse cx="140" cy="130" rx="140" ry="90"/><ellipse cx="320" cy="180" rx="170" ry="100"/><ellipse cx="520" cy="190" rx="160" ry="100"/><ellipse cx="700" cy="160" rx="150" ry="95"/></g></svg>
+    <div class="r-drops" aria-hidden="true"></div>
+    <div class="r-card">
+      <div data-from="0" data-to=".36"><h2 id="rain-h">What if it rains on the day?</h2><p>Marie answers it in her own words.</p></div>
+      <div data-from=".36" data-to=".7"><q>First the good news: I'm incredibly lucky with the weather.</q><p class="small">Marie Muscat</p></div>
+      <div data-from=".7" data-to="2"><h2>Still outside</h2><p>Marie says that so far, every one of her weddings has gone ahead in the planned spot, without moving indoors for rain. If it ever does rain, tell her as soon as you can, because a new spot means your certificates are reprinted with the new address.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cer" id="ceremonies" aria-labelledby="cer-h">
+  <div class="wrap">
+    <h2 id="cer-h">Ceremonies</h2>
+    <p class="intro">Prices from Marie's current website. Ask her for a quote for your day.</p>
+    <ul class="cer-list">
+      <li class="first"><h3>Weddings</h3><span class="from"><small>from</small>$500</span><p>Your ceremony, written with you, with your loved ones included through readings, poems or rituals if you'd like.</p></li>
+      <li><h3>Elopements</h3><span class="from"><small>from</small>$350</span><p>An intimate ceremony with the one you love. All you need is yourselves and two witnesses.</p></li>
+      <li><h3>Vow renewals and commitments</h3><span class="from"><small>from</small>$350</span><p>Say I do again, small and private or in front of everyone. Or make a commitment to each other without a legal marriage.</p></li>
+      <li><h3>Naming ceremonies</h3><span class="from"><small>from</small>$250</span><p>For a new baby, a first birthday, or welcoming an adopted child or stepchildren into the family.</p></li>
+      <li><h3>Funerals and farewells</h3><span class="from"><small>from</small>$400</span><p>A service that reflects who they were in life, religious, spiritual or neither, with family and friends involved.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="run" aria-labelledby="run-h">
+  <div class="wrap">
+    <h2 id="run-h">How your wedding comes together</h2>
+    <p class="intro">Marie does all the legal paperwork and lodges it for you. Here is how it runs.</p>
+    <ol>
+      <li><span class="when">First meeting</span><div><h3>Your story and the NOIM</h3><p>You fill out the Notice of Intended Marriage together, and Marie gets to know how you met and who your family and friends are. A 50% deposit is paid here, with the rest due two weeks before.</p></div></li>
+      <li><span class="when">About a month before</span><div><h3>Second meeting</h3><p>Final changes and last-minute updates, so your mind is at ease.</p></div></li>
+      <li><span class="when">Usually the day before</span><div><h3>Rehearsal</h3><p>Walk the aisle, check the music and the microphone, and sign some of the legal papers.</p></div></li>
+      <li><span class="when">On the day</span><div><h3>Your ceremony</h3><p>Marie brings the PA system and the signing table and chairs. You go home with your Marriage Certificate and a copy of your ceremony script.</p></div></li>
+    </ol>
+    <div class="bring">
+      <h3>Bring to your first meeting</h3>
+      <ul><li>Your original birth certificate</li><li>Photo ID</li><li>Your passport if you were born outside Australia</li><li>A divorce or death certificate if you were married before</li><li>The names of your two witnesses (over 18)</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="pk" aria-labelledby="pk-h">
+  <div class="wrap">
+    <h2 id="pk-h">Two wedding packages</h2>
+    <p class="intro">Ask Marie which suits your day, and for current prices.</p>
+    <div class="pk-grid">
+      <div class="pkg">
+        <h3>Simple and Elegant</h3>
+        <p class="for">For a small but elegant wedding.</p>
+        <ul><li>Monday to Thursday, at a place you choose</li><li>Two witnesses and at least 10 guests</li><li>A guide to help you write your vows</li><li>Legal paperwork explained and taken care of</li><li>Signing table and chairs</li><li>A personally written calligraphy marriage certificate</li><li>An info pack with your own planning checklist</li><li>A Mr and Mrs bag with your certificate and a copy of your ceremony</li></ul>
+      </div>
+      <div class="pkg big">
+        <h3>Big and Beautiful</h3>
+        <p class="for">Marie calls this one her show stopper.</p>
+        <ul><li>Three meetings to get to know each other</li><li>All your paperwork explained and lodged</li><li>An onsite rehearsal for the aisle walk and the rings</li><li>Advice on changing your name and on ceremony music</li><li>Signing table and chairs, and a PA system so guests hear you say I do</li><li>An info pack with your own planning checklist</li><li>A Mr and Mrs bag with your certificate and a copy of your ceremony</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="touch" aria-labelledby="touch-h">
+  <div class="wrap touch-grid">
+    <div>
+      <h2 id="touch-h">The little things couples remember</h2>
+      <ul>
+        <li>She asked one couple what colour they'd like her to wear.</li>
+        <li>She printed their vows on cards tied with ribbon.</li>
+        <li>She suggested a ring warming, a lovely way to include the guests.</li>
+        <li>Her gentle reminders kept one couple on track while they juggled everything else.</li>
+      </ul>
+      <p class="src">From couples' reviews on Marie's website. 51 reviews on Easy Weddings, rated 5.0.</p>
+    </div>
+    <div class="pics">
+      <img class="w" src="img/headland.jpg" width="1080" height="659" alt="A couple embracing on a grassy headland above the sea" loading="lazy">
+      <img class="t" src="img/kiss.jpg" width="1100" height="1650" alt="A groom kissing his bride, who wears a black cowboy hat, at golden hour" loading="lazy">
+      <img class="t" src="img/shed.jpg" width="1100" height="1650" alt="A couple walking through a timber shed set with long tables and fairy lights" loading="lazy">
+      <img class="w" src="img/night.jpg" width="1600" height="902" alt="A groom carrying his bride under festoon lights outside a barn at night as guests cheer" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="enq" id="enquire" aria-labelledby="enq-h">
+  <div class="wrap enq-grid">
+    <div>
+      <h2 id="enq-h">Book a free chat</h2>
+      <p>Tell Marie your date and where you're thinking, and book a no obligation consultation.</p>
+      <ul class="reach">
+        <li>Call <a href="tel:0434870099">0434 870 099</a></li>
+        <li>Email <a href="mailto:marie.muscat@bigpond.com">marie.muscat@bigpond.com</a></li>
+      </ul>
+      <p class="note">This is a preview, so the form does not send anything.</p>
+    </div>
+    <form id="enq-form" novalidate>
+      <div class="two">
+        <label>Your names<input name="names" autocomplete="name"></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <div class="two">
+        <label>Ceremony<select name="kind"><option>Wedding</option><option>Elopement</option><option>Vow renewal or commitment</option><option>Naming ceremony</option><option>Funeral or farewell</option></select></label>
+        <label>Date<input name="date" type="date"></label>
+      </div>
+      <label>Where you're thinking<input name="place"></label>
+      <label>Anything else<textarea name="msg"></textarea></label>
+      <button class="btn" type="button" id="send">Send to Marie</button>
+      <div class="done" id="done" role="status" tabindex="-1">Preview only: nothing was sent. On the finished site this goes straight to Marie. To reach her today, call <a href="tel:0434870099">0434 870 099</a> or email <a href="mailto:marie.muscat@bigpond.com">marie.muscat@bigpond.com</a>.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>A preview made by Lampbound Studio for Marie Muscat Events.</strong> Not affiliated, not live.</p>
+    <p>Words are adapted from Marie's website and her Easy Weddings listing, with her prices and photos from the same pages.</p>
+  </div>
+</footer>
+
+<div class="bar"><a class="btn alt" href="tel:0434870099">Call Marie</a><a class="btn" href="#enquire">Check your date</a></div>
+
+<script>
+(function(){
+  var sec=document.querySelector('.rain'), dim=document.querySelector('.r-dim'), drops=document.querySelector('.r-drops');
+  var cards=[].slice.call(document.querySelectorAll('.r-card > div'));
+  var figs=[].slice.call(document.querySelectorAll('.row3 figure'));
+  var mq=window.matchMedia('(prefers-reduced-motion: reduce), (max-height:520px)');
+  var on=false,ticking=false;
+  function clamp(x){return Math.min(1,Math.max(0,x))}
+  function weather(p){
+    // clouds in over 0 to .35, hold, out over .62 to .9
+    var c=p<.5?clamp(p/.35):1-clamp((p-.62)/.28);
+    var r=p<.5?clamp((p-.18)/.17):1-clamp((p-.55)/.15);
+    sec.style.setProperty('--p',p.toFixed(4));
+    sec.style.setProperty('--c',c.toFixed(4));
+    dim.style.opacity=(c*.55).toFixed(3);
+    drops.style.opacity=(r*.9).toFixed(3);
+    cards.forEach(function(d){d.classList.toggle('on',p>=+d.dataset.from&&p<+d.dataset.to)});
+  }
+  function update(){
+    ticking=false;
+    if(!on)return;
+    var r=sec.getBoundingClientRect(),total=sec.offsetHeight-window.innerHeight;
+    weather(total>0?clamp(-r.top/total):1);
+    var y=window.scrollY;
+    figs.forEach(function(f){f.style.setProperty('--hp',Math.min(y,900));f.style.setProperty('--d',f.dataset.d)});
+  }
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(update)}}
+  function start(){if(on)return;on=true;addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);update()}
+  function stop(){on=false;removeEventListener('scroll',onScroll);removeEventListener('resize',onScroll);weather(1);figs.forEach(function(f){f.style.setProperty('--hp',0)})}
+  if(mq.matches)weather(1);else start();
+  if(mq.addEventListener)mq.addEventListener('change',function(){mq.matches?stop():start()});
+  document.getElementById('send').addEventListener('click',function(){var d=document.getElementById('done');d.classList.add('show');d.focus()});
+})();
+</script>
+</body>
+</html>
