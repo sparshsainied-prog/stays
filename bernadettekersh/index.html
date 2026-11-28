@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bernadette Kersh Celebrant, Townsville: a website preview</title>
+<meta name="description" content="A website idea for Bernadette Kersh, marriage celebrant in Townsville and on Magnetic Island. A preview by Lampbound Studio, not her official site.">
+<meta property="og:title" content="Bernadette Kersh Celebrant">
+<meta property="og:description" content="A website idea made by Lampbound Studio for Bernadette Kersh Celebrant. Not her official site.">
+<meta property="og:image" content="https://sparshsainied-prog.github.io/stays/bernadettekersh/img/og.jpg">
+<meta property="og:url" content="https://sparshsainied-prog.github.io/stays/bernadettekersh/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23081845'/%3E%3Crect x='14' y='6' width='4' height='20' fill='%23c08f99'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#081845; --paper:#f2f3f7; --mauve:#a2707a; --mauve-soft:#ead9dc; --orange:#ff6a3a;
+  --slate:#4f5775; --timber:#3c231e; --rule:#c9ccd8; --white:#fff;
+  --display:"Cormorant Garamond", Georgia, serif; --text:"Figtree", system-ui, sans-serif;
+  --mono:ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--navy);font:17px/1.6 var(--text)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid #111;outline-offset:0;box-shadow:0 0 0 6px #fff}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:var(--white);padding:10px 14px;z-index:50}
+.skip:focus{left:8px;top:8px}
+.strip{background:var(--navy);color:#c9cde0;font-size:13.5px;line-height:1.4;padding:9px 16px;text-align:center}
+.strip strong{color:var(--white)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.02;margin:0;text-wrap:balance}
+p{margin:0 0 1em;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:3px;background:var(--orange);color:var(--navy);text-decoration:none;border:0;font:700 16px/1 var(--text);cursor:pointer}
+.btn:hover{background:#ff8458}
+.btn.alt{background:var(--white);color:var(--navy);border:1.5px solid var(--navy)}
+
+/* hero: photo plane, name plane, column plane */
+.hero{position:relative;height:150svh;background:var(--timber)}
+.hero-stage{position:sticky;top:0;height:100svh;overflow:hidden}
+.h-photo{position:absolute;inset:0;transform:translate3d(0,calc(var(--p,0) * -4%),0) scale(calc(1.08 - var(--p,0) * .08))}
+.h-photo img{width:100%;height:100%;object-fit:cover;object-position:26% 30%}
+.h-shade{position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(to top,rgba(30,16,13,.92),rgba(30,16,13,0))}
+.h-name{position:absolute;left:20px;right:20px;bottom:150px;color:var(--white);transform:translate3d(0,calc(var(--p,0) * -14vh),0)}
+.hero h1{font-size:clamp(40px,10.5vw,104px);font-weight:600;letter-spacing:.06em;line-height:.98;text-transform:uppercase} /* slop-ok unslop-ignore: her logo sets her name in spaced serif capitals */
+.hero h1 span{display:block}
+.h-role{display:flex;align-items:center;gap:14px;margin:12px 0 0;font-family:var(--display);font-weight:600;font-size:clamp(17px,3.6vw,28px);letter-spacing:.42em;text-transform:uppercase;color:#f1dfe2} /* slop-ok unslop-ignore: CELEBRANT spaced after a rule, as in her logo */
+.h-role::before{content:"";width:44px;height:2px;background:var(--mauve)}
+.h-where{margin:16px 0 0;font-size:16px;color:#eadcd8;max-width:32ch}
+.h-line{margin:22px 0 0;font-family:var(--display);font-style:italic;font-weight:600;font-size:clamp(23px,4.8vw,36px);line-height:1.15;max-width:21ch;opacity:calc((var(--p,0) - .3) * 2.6);transform:translate3d(0,calc((1 - var(--p,0)) * 24px),0)}
+.h-col{position:absolute;right:6%;bottom:-6%;width:clamp(46px,9vw,96px);transform:translate3d(0,calc(var(--p,0) * -46vh),0);opacity:.92}
+.h-col svg{width:100%;height:auto;display:block}
+@media (min-width:860px){
+  .h-photo img{object-position:20% 30%}
+  .h-shade{left:auto;top:0;width:62%;height:auto;background:linear-gradient(to left,rgba(30,16,13,.86),rgba(30,16,13,0))}
+  .h-name{left:auto;right:max(5vw,calc((100vw - 1120px) / 2 + 20px));width:min(48vw,560px);bottom:auto;top:24vh}
+  .hero h1{font-size:min(6.6vw,92px);letter-spacing:.04em}
+  .h-col{right:3%;left:auto}
+}
+
+/* about */
+.about{padding:84px 0 70px}
+.about-grid{display:grid;gap:34px}
+.about h2{font-size:clamp(36px,8vw,66px);max-width:13ch}
+.about .lead{font-size:20px;line-height:1.5;max-width:36ch;margin-top:22px}
+.about figure{margin:0;max-width:380px}
+.about figcaption{font-size:14px;color:var(--slate);margin-top:8px}
+@media (min-width:860px){.about-grid{grid-template-columns:1.2fr .8fr;align-items:center}}
+
+/* the nerves chart */
+.chart{position:relative;height:560svh;background:var(--white);border-top:1px solid var(--rule)}
+.chart-stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-rows:auto auto auto;align-content:center;padding:16px 0 84px}
+.chart-head{padding:0 20px 12px}
+.chart-head h2{font-size:clamp(30px,6.6vw,52px);max-width:18ch}
+.chart-head p{margin:6px 0 0;color:var(--slate);font-size:14.5px}
+.obs{margin:0 12px;border:1.5px solid var(--navy);background:var(--white)}
+.obs-top{display:flex;justify-content:space-between;gap:10px;border-bottom:1.5px solid var(--navy);font-family:var(--mono);font-size:11.5px;padding:6px 8px;color:var(--slate)}
+.obs svg{display:block;width:100%;height:auto}
+.obs .zone{fill:var(--mauve-soft)}
+.obs .gl{stroke:var(--rule);stroke-width:1}
+.obs .ax{font-family:var(--mono);font-size:15px;fill:var(--slate)}
+.obs .ax.b{fill:var(--navy);font-weight:700}
+.seg{stroke:var(--navy);stroke-width:3.5;stroke-linecap:round;opacity:0;transition:opacity .35s ease}
+.pt{fill:var(--navy);opacity:0;transform:scale(.3);transform-box:fill-box;transform-origin:center;transition:opacity .3s ease,transform .3s ease}
+.on .seg,.on .pt{opacity:1}
+.on .pt{transform:none}
+.now .pt{fill:var(--orange);stroke:var(--navy);stroke-width:2}
+.sig{display:flex;justify-content:space-between;align-items:center;border-top:1.5px solid var(--navy);padding:6px 8px;font-family:var(--mono);font-size:11.5px;color:var(--slate)}
+.sig b{font-family:var(--display);font-size:20px;color:var(--navy);letter-spacing:.08em;opacity:0;transition:opacity .4s ease}
+.sig.signed b{opacity:1}
+.cards{display:grid;margin:16px 20px 0;align-self:start}
+.card{grid-area:1 / 1;opacity:0;transform:translate3d(0,10px,0);transition:opacity .3s ease,transform .3s ease}
+.card.show{opacity:1;transform:none}
+.card h3{font-family:var(--text);font-size:13px;font-weight:700;color:#7d4c57;margin-bottom:4px}
+.card p{font-family:var(--display);font-weight:600;font-size:clamp(22px,5.4vw,32px);line-height:1.15;margin:0 0 6px;max-width:26ch}
+.card cite{font-style:normal;font-size:14px;color:var(--slate)}
+@media (min-width:860px){
+  .chart-stage{grid-template-columns:1.25fr .75fr;grid-template-rows:auto 1fr;align-content:stretch;column-gap:48px;max-width:1120px;margin:0 auto;width:100%;padding:48px 20px 60px}
+  .chart-head{grid-column:1 / -1;padding:0 0 22px}
+  .obs{margin:0;align-self:start}
+  .cards{margin:0;align-self:center}
+  .card p{font-size:34px}
+}
+
+/* what she does */
+.does{padding:88px 0}
+.does h2{font-size:clamp(36px,7.6vw,60px);max-width:14ch;margin-bottom:28px}
+.does-list{border-top:2px solid var(--navy);max-width:880px}
+.does-item{display:grid;gap:6px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.does-item h3{font-size:clamp(25px,5vw,32px)}
+.does-item p{margin:0;max-width:54ch}
+.pack{margin-top:34px;padding:22px;background:var(--white);border:1.5px solid var(--navy);max-width:640px}
+.pack h3{font-size:28px;margin-bottom:8px}
+.pack p{margin:0}
+@media (min-width:860px){.does-item{grid-template-columns:.8fr 1.2fr;column-gap:40px;align-items:baseline}}
+
+/* photos */
+.photos{padding:0 0 88px}
+.ph-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ph-grid img{width:100%;height:100%;object-fit:cover}
+.ph-grid .big{grid-column:1 / -1}
+@media (min-width:860px){.ph-grid{grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto;max-width:980px}.ph-grid .big{grid-column:1;grid-row:1 / span 2}}
+
+/* funny vows */
+.vows{background:var(--navy);color:var(--paper);padding:84px 0}
+.vows-grid{display:grid;gap:26px;max-width:900px}
+.vows .q{font-family:var(--display);font-style:italic;font-weight:600;font-size:clamp(30px,6.6vw,52px);line-height:1.08;margin:0}
+.vows .a{font-size:19px;line-height:1.55;max-width:46ch;margin:0;color:#dfe2ee}
+.vows .a::before{content:"Bernie: ";font-weight:700;color:#e5c3c9}
+.vows .src{font-size:14px;color:#a9b0c9;margin:0}
+@media (min-width:860px){.vows-grid{grid-template-columns:1fr 1fr;align-items:start}}
+
+/* couples */
+.couples{padding:88px 0}
+.couples h2{font-size:clamp(34px,7vw,56px);margin-bottom:8px}
+.couples .tally{color:var(--slate);margin-bottom:30px;max-width:50ch}
+.qs{display:grid;gap:0;border-top:1px solid var(--rule)}
+.qs blockquote{margin:0;padding:22px 0;border-bottom:1px solid var(--rule)}
+.qs p{font-family:var(--display);font-weight:600;font-size:clamp(22px,4.6vw,30px);line-height:1.2;margin:0 0 8px;max-width:34ch}
+.qs footer{font-size:14.5px;color:var(--slate)}
+@media (min-width:860px){.qs{grid-template-columns:1fr 1fr;column-gap:48px}}
+
+/* enquire */
+.enq{background:var(--white);padding:88px 0 110px;border-top:1px solid var(--rule)}
+.enq-grid{display:grid;gap:34px}
+.enq h2{font-size:clamp(36px,7.4vw,58px);margin-bottom:14px}
+form{display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,textarea{font:400 17px/1.4 var(--text);padding:12px 14px;border:1.5px solid #6d7390;border-radius:3px;background:#fff;color:var(--navy);min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.two{display:grid;gap:16px}
+@media (min-width:600px){.two{grid-template-columns:1fr 1fr}}
+.note{font-size:14px;color:var(--slate);margin:0}
+.done{display:none;padding:16px;border:1.5px solid var(--mauve);border-radius:3px;background:#f7eef0}
+.done.show{display:block}
+@media (min-width:860px){.enq-grid{grid-template-columns:.85fr 1.15fr}}
+
+/* close */
+.close{position:relative;background:var(--timber);color:var(--white);overflow:hidden}
+.close-grid{display:grid}
+.close img{width:100%;height:100%;object-fit:cover;max-height:72svh}
+.close-copy{padding:44px 20px 52px}
+.close-copy p{font-family:var(--display);font-weight:600;font-size:clamp(28px,6vw,48px);line-height:1.1;max-width:18ch;margin:0 0 22px}
+@media (min-width:860px){.close-grid{grid-template-columns:1fr 1fr;align-items:center}.close img{max-height:none;height:640px}.close-copy{padding:60px 56px}}
+
+.foot{background:var(--navy);color:#b9bfd6;padding:40px 0 110px;font-size:14.5px}
+.foot strong{color:var(--white)}
+
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;display:flex;gap:8px}
+.bar .btn{flex:1;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+@media (min-width:860px){.bar{left:auto;right:24px;bottom:24px}.bar .btn{flex:none}}
+
+@media (prefers-reduced-motion:reduce),(max-height:620px){
+  .hero{height:auto}.hero-stage{position:relative;height:100svh;min-height:560px}
+  .h-photo,.h-name,.h-col{transform:none!important}
+  .h-line{opacity:1!important;transform:none!important}
+  .chart{height:auto}.chart-stage{position:relative;height:auto}
+  .seg,.pt,.card,.sig b{transition:none}
+  .cards{gap:18px}.card{grid-area:auto;opacity:1;transform:none}
+}
+@media (max-height:620px){.hero-stage{height:auto!important;min-height:100svh}.h-name{position:relative;left:auto;right:auto;top:auto;bottom:auto;padding:40vh 20px 40px;width:auto}}
+@media (max-height:620px) and (min-width:600px){.h-name{margin-left:46%;padding:56px 20px 90px}.hero h1{font-size:44px}.h-shade{left:auto;top:0;width:62%;height:auto;background:linear-gradient(to left,rgba(30,16,13,.86),rgba(30,16,13,0))}}
+</style>
+<noscript><style>
+  .hero{height:auto}.hero-stage{position:relative;height:100svh;min-height:560px}
+  .h-photo,.h-name,.h-col{transform:none!important}.h-line{opacity:1!important;transform:none!important}
+  .chart{height:auto}.chart-stage{position:relative;height:auto}
+  .seg,.pt{opacity:1}.pt{transform:none}.sig b{opacity:1}
+  .cards{gap:18px}.card{grid-area:auto;opacity:1;transform:none}
+</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip">A website idea made by <strong>Lampbound Studio</strong> for Bernadette Kersh Celebrant. Not her official site.</div>
+
+<main id="main">
+<section class="hero" data-pin aria-label="Introduction">
+  <div class="hero-stage">
+    <div class="h-photo"><img src="img/hero.jpg" width="1600" height="1067" alt="Bernadette Kersh smiling, arms folded, in an orange floral dress against a timber wall" fetchpriority="high"></div>
+    <div class="h-shade"></div>
+    <div class="h-col" aria-hidden="true">
+      <svg viewBox="0 0 60 300"><g fill="#c08f99"><rect x="0" y="0" width="60" height="14"/><rect x="6" y="14" width="48" height="8"/><rect x="10" y="22" width="40" height="256"/><rect x="6" y="278" width="48" height="8"/><rect x="0" y="286" width="60" height="14"/></g><g stroke="#8f5f69" stroke-width="2.5"><line x1="20" y1="26" x2="20" y2="274"/><line x1="30" y1="26" x2="30" y2="274"/><line x1="40" y1="26" x2="40" y2="274"/></g></svg>
+    </div>
+    <div class="h-name">
+      <h1><span>Bernadette</span><span>Kersh</span></h1>
+      <p class="h-role">Celebrant</p>
+      <p class="h-where">Marriage celebrant for Townsville and Magnetic Island.</p>
+      <p class="h-line">"I want to make your ceremony about you and your partner."</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" aria-labelledby="about-h">
+  <div class="wrap about-grid">
+    <div>
+      <h2 id="about-h">Laughter, tears, love, spice, sass and fun</h2>
+      <p class="lead">"As a nurse, wife and mum of four very sassy and beautiful daughters, my life is full of laughter, tears, love, spice, sass and fun."</p>
+      <p>Bernie brings her background in nursing to every ceremony: she listens, she gets to know you both, and she looks after the stressful parts so you can enjoy the day.</p>
+    </div>
+    <figure>
+      <img src="img/floral.jpg" width="1000" height="1000" alt="Bernie laughing in a bright floral dress, hand on hip, in front of a timber wall" loading="lazy">
+      <figcaption>Mrs Bernadette Kersh, owner and celebrant</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="chart" data-pin data-steps="6" aria-labelledby="chart-h">
+  <div class="chart-stage">
+    <div class="chart-head">
+      <h2 id="chart-h">A nurse's chart for wedding nerves</h2>
+      <p>A rough sketch, drawn from what couples wrote in their reviews.</p>
+    </div>
+    <div class="obs">
+      <div class="obs-top" aria-hidden="true"><span>OBSERVATION CHART</span><span>NERVES</span></div>
+      <svg viewBox="0 0 600 330" role="img" aria-label="A line falls from lots of nerves at the wedding fair to none on the day, across six points: wedding fair, first chat, your script, legal bits, audio and vendors, on the day.">
+        <rect class="zone" x="70" y="20" width="520" height="80"/>
+        <g class="gl"><line x1="70" y1="20" x2="590" y2="20"/><line x1="70" y1="100" x2="590" y2="100"/><line x1="70" y1="180" x2="590" y2="180"/><line x1="70" y1="260" x2="590" y2="260"/>
+        <line x1="110" y1="20" x2="110" y2="280"/><line x1="206" y1="20" x2="206" y2="280"/><line x1="302" y1="20" x2="302" y2="280"/><line x1="398" y1="20" x2="398" y2="280"/><line x1="494" y1="20" x2="494" y2="280"/><line x1="570" y1="20" x2="570" y2="280"/></g>
+        <line x1="70" y1="20" x2="70" y2="280" stroke="#081845" stroke-width="1.5"/><line x1="70" y1="280" x2="590" y2="280" stroke="#081845" stroke-width="1.5"/>
+        <text class="ax b" x="62" y="44" text-anchor="end">LOTS</text><text class="ax b" x="62" y="266" text-anchor="end">NONE</text>
+        <text class="ax" x="110" y="302" text-anchor="middle">1</text><text class="ax" x="206" y="302" text-anchor="middle">2</text><text class="ax" x="302" y="302" text-anchor="middle">3</text><text class="ax" x="398" y="302" text-anchor="middle">4</text><text class="ax" x="494" y="302" text-anchor="middle">5</text><text class="ax" x="570" y="302" text-anchor="middle">6</text>
+        <g class="st" data-i="0"><circle class="pt" cx="110" cy="50" r="9"/></g>
+        <g class="st" data-i="1"><line class="seg" x1="110" y1="50" x2="206" y2="104"/><circle class="pt" cx="206" cy="104" r="9"/></g>
+        <g class="st" data-i="2"><line class="seg" x1="206" y1="104" x2="302" y2="150"/><circle class="pt" cx="302" cy="150" r="9"/></g>
+        <g class="st" data-i="3"><line class="seg" x1="302" y1="150" x2="398" y2="196"/><circle class="pt" cx="398" cy="196" r="9"/></g>
+        <g class="st" data-i="4"><line class="seg" x1="398" y1="196" x2="494" y2="236"/><circle class="pt" cx="494" cy="236" r="9"/></g>
+        <g class="st" data-i="5"><line class="seg" x1="494" y1="236" x2="570" y2="258"/><circle class="pt" cx="570" cy="258" r="9"/></g>
+      </svg>
+      <div class="sig" id="sig"><span>Last reading</span><b>Settled</b></div>
+    </div>
+    <div class="cards" aria-live="polite">
+      <div class="card"><h3>1. Wedding fair</h3><p>"We met Bernie at a wedding fair, and both my (now) husband and I clicked with her immediately."</p><cite>Ashley, Easy Weddings</cite></div>
+      <div class="card"><h3>2. First chat</h3><p>An obligation free chat, "to make sure we were a good fit."</p><cite>Ashley, Easy Weddings</cite></div>
+      <div class="card"><h3>3. Your script</h3><p>"Bernie's wedding script was perfectly tailored to us as a couple."</p><cite>Ashley, Easy Weddings</cite></div>
+      <div class="card"><h3>4. The legal bits</h3><p>"She made the process for all the legalities super simple."</p><cite>Ashley, Easy Weddings</cite></div>
+      <div class="card"><h3>5. Audio and vendors</h3><p>"Bernie supplied the audio equipment," and sorted things out with their other vendors.</p><cite>Ashley, Easy Weddings</cite></div>
+      <div class="card"><h3>6. On the day</h3><p>"She had everyone laughing and enjoying themselves on the day."</p><cite>Leah, Easy Weddings</cite></div>
+    </div>
+  </div>
+</section>
+
+<section class="does" aria-labelledby="does-h">
+  <div class="wrap">
+    <h2 id="does-h">What Bernie does</h2>
+    <div class="does-list">
+      <div class="does-item"><h3>Written for you</h3><p>Bernie gets to know you through real conversations, then weaves your story into the ceremony, funny vows included if you want them.</p></div>
+      <div class="does-item"><h3>Calm on the day</h3><p>Bernie walks you through the legal paperwork and keeps the ceremony running smoothly, so you can enjoy the day.</p></div>
+      <div class="does-item"><h3>Easy to talk to</h3><p>Her nursing background and her big family have made her a good listener and a clear communicator, from the first chat to the last signature.</p></div>
+      <div class="does-item"><h3>Big days and small ones</h3><p>Couples have had Bernie for elopements and small ceremonies with just a few people, as well as full weddings.</p></div>
+    </div>
+    <div class="pack">
+      <h3>Packages and pricing</h3>
+      <p>Ask Bernie for her info pack and current pricing. Send your date below or call her on <a href="tel:0427919270">0427 919 270</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="photos" aria-label="Bernie at ceremonies">
+  <div class="wrap ph-grid">
+    <img class="big" src="img/toddler.jpg" width="999" height="1000" alt="A bride reads her vows with a toddler on her hip while Bernie holds the microphone under an arbour" loading="lazy">
+    <img src="img/vows.jpg" width="1000" height="1000" alt="Bernie marries a couple under white drapes and pink roses" loading="lazy">
+    <img src="img/bush.jpg" width="1000" height="1000" alt="Bernie with her folder beside a groom in a hat and pale suit, in the bush" loading="lazy">
+  </div>
+</section>
+
+<section class="vows" aria-labelledby="vows-h">
+  <div class="wrap vows-grid">
+    <h2 id="vows-h" class="q">"Can we do funny vows?"</h2>
+    <div>
+      <p class="a">Yes. You must do the legal vows as this makes your marriage legal, but you can then add personal vows. Funny always makes the crowd laugh and makes a very happy vibe.</p>
+      <p class="src">From Bernie's answers to couples' questions on Easy Weddings.</p>
+    </div>
+  </div>
+</section>
+
+<section class="couples" aria-labelledby="couples-h">
+  <div class="wrap">
+    <h2 id="couples-h">In couples' words</h2>
+    <p class="tally">41 reviews on Easy Weddings, all five stars, and a 5-Star Awards Winner for 2026.</p>
+    <div class="qs">
+      <blockquote><p>"She made us feel like the most important bride and groom in the world."</p><footer>Chris J., Easy Weddings, April 2026</footer></blockquote>
+      <blockquote><p>"Tailored our elopement uniquely to us. It was so stress free."</p><footer>Fiona W., Easy Weddings, April 2026</footer></blockquote>
+      <blockquote><p>"Her communication was brilliant throughout."</p><footer>Leah, Easy Weddings, October 2026</footer></blockquote>
+      <blockquote><p>"Our ceremony was small with just a few people in attendance but Bernadette still went above and beyond to make it feel special."</p><footer>Clara A., Easy Weddings, October 2026</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="enq" id="enquire" aria-labelledby="enq-h">
+  <div class="wrap enq-grid">
+    <div>
+      <h2 id="enq-h">Is your date free?</h2>
+      <p>Send Bernie your date and where you're getting married, in Townsville or on Magnetic Island, and she'll let you know. You can also call her on <a href="tel:0427919270">0427 919 270</a>.</p>
+      <p class="note">This is a preview, so the form does not send anything.</p>
+    </div>
+    <form id="enq-form" novalidate>
+      <div class="two">
+        <label>Your names<input name="names" autocomplete="name"></label>
+        <label>Email<input name="email" type="email" autocomplete="email"></label>
+      </div>
+      <div class="two">
+        <label>Wedding date<input name="date" type="date"></label>
+        <label>Venue or place<input name="venue"></label>
+      </div>
+      <label>Roughly how many guests?<input name="guests" inputmode="numeric"></label>
+      <label>Tell Bernie a little about you<textarea name="msg"></textarea></label>
+      <button class="btn" type="button" id="send">Send to Bernie</button>
+      <div class="done" id="done" role="status" tabindex="-1">Preview only: nothing was sent. On the finished site this goes straight to Bernie. To reach her today, call <a href="tel:0427919270">0427 919 270</a>.</div>
+    </form>
+  </div>
+</section>
+
+<section class="close" aria-label="Closing">
+  <div class="close-grid">
+    <img src="img/aisle.jpg" width="640" height="600" alt="White chairs and a white aisle runner leading to a floral arch among the trees" loading="lazy">
+    <div class="close-copy">
+      <p>A day you look back on with fondness, and one that brings a smile to your face.</p>
+      <a class="btn" href="#enquire">Check your date</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><strong>A preview made by Lampbound Studio for Bernadette Kersh Celebrant.</strong> Not affiliated, not live.</p>
+    <p>Bernie's words, the reviews and the photos are from her Easy Weddings listing. The rest of the wording is ours, written from it.</p>
+  </div>
+</footer>
+
+<div class="bar"><a class="btn alt" href="tel:0427919270">Call Bernie</a><a class="btn" href="#enquire">Check your date</a></div>
+
+<script>
+(function(){
+  var pins=[].slice.call(document.querySelectorAll('[data-pin]'));
+  var steps=[].slice.call(document.querySelectorAll('.chart .st'));
+  var cards=[].slice.call(document.querySelectorAll('.chart .card'));
+  var sig=document.getElementById('sig');
+  var mq=window.matchMedia('(prefers-reduced-motion: reduce), (max-height:620px)');
+  var on=false,ticking=false;
+  function show(n){
+    steps.forEach(function(s,k){s.classList.toggle('on',k<n);s.classList.toggle('now',k===n-1)});
+    cards.forEach(function(c,k){c.classList.toggle('show',k===Math.max(0,n-1))});
+    sig.classList.toggle('signed',n>=steps.length);
+  }
+  function finish(){
+    steps.forEach(function(s){s.classList.add('on');s.classList.remove('now')});
+    cards.forEach(function(c){c.classList.add('show')});
+    sig.classList.add('signed');
+    pins.forEach(function(el){el.style.setProperty('--p','1')});
+  }
+  function update(){
+    ticking=false;
+    if(!on)return;
+    pins.forEach(function(el){
+      var r=el.getBoundingClientRect(),total=el.offsetHeight-window.innerHeight;
+      var p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;
+      el.style.setProperty('--p',p.toFixed(4));
+      if(el.dataset.steps){show(Math.min(steps.length,Math.floor(p*(steps.length+.6))+1))}
+    });
+  }
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(update)}}
+  function start(){if(on)return;on=true;addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);update();}
+  function stop(){on=false;removeEventListener('scroll',onScroll);removeEventListener('resize',onScroll);finish();}
+  if(mq.matches)finish();else start();
+  if(mq.addEventListener)mq.addEventListener('change',function(){mq.matches?stop():start()});
+  document.getElementById('send').addEventListener('click',function(){var d=document.getElementById('done');d.classList.add('show');d.focus();});
+})();
+</script>
+</body>
+</html>
