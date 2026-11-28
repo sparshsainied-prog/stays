@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Marigold Celebrations, Preeti Sharma: a website preview</title>
+<meta name="description" content="A website idea for Marigold Celebrations, Preeti Sharma, marriage celebrant for blended Hindu and Western ceremonies. A preview by Lampbound Studio, not her official site.">
+<meta property="og:title" content="Marigold Celebrations, Preeti Sharma">
+<meta property="og:description" content="A website idea made by Lampbound Studio for Marigold Celebrations. Not her official site.">
+<meta property="og:image" content="https://sparshsainied-prog.github.io/stays/marigoldcelebrations/img/og.jpg">
+<meta property="og:url" content="https://sparshsainied-prog.github.io/stays/marigoldcelebrations/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%233a0c14'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23f2a01c'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23b0162a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Rozha+One&display=swap" rel="stylesheet">
+<style>
+:root{
+  --maroon:#3a0c14; --maroon-2:#521421; --marigold:#f2a01c; --marigold-deep:#d9780f; --sindoor:#b0162a; --sindoor-deep:#8e1022;
+  --blush:#fbeff0; --line:#e7cdd0; --soft:#6d4249; --leaf:#3f6b2a; --white:#fff;
+  --display:"Rozha One", Georgia, serif; --text:"Hind", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--blush);color:var(--maroon);font:18px/1.6 var(--text)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid #111;outline-offset:0;box-shadow:0 0 0 6px #fff}
+.skip{position:absolute;left:-999px;top:0;background:var(--maroon);color:var(--white);padding:10px 14px;z-index:50}
+.skip:focus{left:8px;top:8px}
+.strip{background:var(--maroon);color:#e9cfcf;font-size:14px;line-height:1.4;padding:9px 16px;text-align:center}
+.strip strong{color:var(--white)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.02;margin:0;text-wrap:balance}
+p{margin:0 0 1em;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--sindoor);color:var(--white);text-decoration:none;border:0;font:600 16px/1 var(--text);cursor:pointer}
+.btn:hover{background:var(--sindoor-deep)}
+.btn.alt{background:var(--white);color:var(--maroon);border:1.5px solid var(--maroon)}
+
+/* hero: lake photo slow, words faster, the hanging marigold string fastest */
+.hero{position:relative;height:150svh;background:var(--maroon)}
+.hero-stage{position:sticky;top:0;height:100svh;overflow:hidden}
+.h-photo{position:absolute;inset:0;transform:translate3d(0,calc(var(--p,0) * -3%),0) scale(calc(1.07 - var(--p,0) * .07))}
+.h-photo img{width:100%;height:100%;object-fit:cover;object-position:46% 50%}
+.h-shade{position:absolute;left:0;right:0;bottom:0;height:64%;background:linear-gradient(to top,rgba(42,7,13,.94),rgba(42,7,13,.6) 55%,rgba(42,7,13,0))}
+.h-copy{position:absolute;left:0;right:0;bottom:0;padding:0 20px 116px;color:var(--white);transform:translate3d(0,calc(var(--p,0) * -14vh),0)}
+.h-copy .tag{font-size:17px;margin:0 0 8px;color:#f6dcc0;font-weight:500}
+.hero h1{font-size:clamp(52px,14.5vw,128px);color:var(--white)}
+.hero h1 span{display:block}
+.h-copy .areas{font-size:19px;margin:16px 0 0;max-width:34ch;color:#fbe9e9}
+.h-string{position:absolute;left:-4%;right:-4%;top:-10px;height:130px;pointer-events:none;transform:translate3d(0,calc(var(--p,0) * -60px),0) rotate(calc(var(--p,0) * -3deg));transform-origin:50% 0}
+.h-string svg{width:100%;height:100%;display:block}
+@media (min-width:860px){.h-copy{max-width:1120px;margin:0 auto;padding-bottom:104px}.h-string{height:170px}}
+
+/* about */
+.about{padding:84px 0 70px}
+.about-grid{display:grid;gap:34px}
+.about h2{font-size:clamp(40px,9vw,72px);max-width:13ch}
+.about .lead{font-size:23px;line-height:1.4;max-width:30ch;margin-top:22px}
+.langs{margin:26px 0 22px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;font:400 clamp(30px,7vw,46px)/1.1 var(--display);color:var(--sindoor)}
+.about figure{margin:0;max-width:360px}
+.about figure img{border-radius:180px 180px 6px 6px}
+.about figcaption{font-size:15px;color:var(--soft);margin-top:10px}
+@media (min-width:860px){.about-grid{grid-template-columns:1.25fr .75fr;align-items:center;column-gap:64px}}
+
+/* the garland */
+.garland{position:relative;height:560svh;background:var(--maroon);color:var(--white)}
+.g-stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-rows:auto auto 1fr;justify-items:center;padding:20px 16px 84px;gap:12px}
+.g-head{width:100%;max-width:540px}
+.g-head h2{font-size:clamp(36px,9vw,64px);color:var(--marigold)}
+.g-head p{margin:6px 0 0;color:#ecd2d4;font-size:16px;line-height:1.45}
+.ring-box{position:relative;width:min(88vw,46svh,560px);aspect-ratio:1/1}
+.ring-box svg{width:100%;height:100%;display:block;overflow:visible}
+.fl{opacity:0;transform:scale(.2);transform-box:fill-box;transform-origin:center;transition:opacity .35s ease,transform .45s cubic-bezier(.2,.7,.3,1)}
+.fl.on{opacity:1;transform:none}
+.ring-photo{opacity:0;transition:opacity .9s ease}
+.garland.closed .ring-photo{opacity:1}
+.thread{fill:none;stroke:#e9d6a8;stroke-width:1.2;stroke-dasharray:3 4;opacity:.5}
+.g-steps{display:grid;width:100%;max-width:540px;align-self:start}
+.g-step{grid-area:1/1;opacity:0;transform:translate3d(0,10px,0);transition:opacity .4s ease,transform .4s ease}
+.g-step h3{font-size:clamp(28px,6.6vw,40px);color:var(--marigold)}
+.g-step p{margin:6px 0 0;font-size:17px;line-height:1.45;max-width:40ch;color:#f6e4e5}
+.g-step .src{display:block;font-size:14px;color:#d8b3b7;margin-top:6px}
+.garland.s0 .t1,.garland.s1 .t1,.garland.s2 .t2,.garland.s3 .t3,.garland.s4 .t4,.garland.s5 .t5{opacity:1;transform:none}
+@media (min-width:860px){
+  .g-stage{grid-template-columns:minmax(0,560px) minmax(0,420px);grid-template-rows:auto auto;justify-content:center;align-content:center;column-gap:64px;row-gap:0;padding:40px 24px 60px}
+  .g-head{grid-column:2;grid-row:1;align-self:end;padding-bottom:26px}
+  .ring-box{grid-column:1;grid-row:1 / span 2;width:min(100%,560px,76svh)}
+  .g-steps{grid-column:2;grid-row:2;align-self:start;min-height:220px}
+  .g-step p{font-size:19px}
+}
+
+/* what she does */
+.does{padding:88px 0}
+.does h2{font-size:clamp(42px,9vw,76px);margin-bottom:26px}
+.does-grid{display:grid;gap:40px}
+.cer{margin:0;padding:0;list-style:none;border-top:3px solid var(--maroon)}
+.cer li{padding:14px 0;border-bottom:1px solid var(--line);font:400 clamp(24px,5.4vw,32px)/1.15 var(--display)}
+.cer li.lead{font-size:clamp(30px,7vw,44px);color:var(--sindoor)}
+.facts p{max-width:42ch}
+.facts h3{font:600 18px/1.3 var(--text);margin:0 0 4px}
+.facts .fee{font:400 clamp(30px,7vw,44px)/1.1 var(--display);color:var(--sindoor);margin:0 0 6px}
+.facts .q{color:var(--soft);font-size:15.5px}
+.facts > div{padding:0 0 22px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+@media (min-width:860px){.does-grid{grid-template-columns:1fr 1fr;column-gap:72px;align-items:start}}
+
+/* couples */
+.said{background:var(--white);padding:84px 0;border-top:1px solid var(--line)}
+.said h2{font-size:clamp(38px,8vw,60px);margin-bottom:30px}
+.quotes{display:grid;gap:32px}
+.quotes blockquote{margin:0}
+.quotes p{font-size:clamp(20px,4.6vw,25px);line-height:1.35;margin:0 0 8px;max-width:32ch}
+.quotes cite{font-style:normal;font-size:15px;color:var(--soft)}
+.q-big p{font-family:var(--display);font-size:clamp(28px,6.4vw,44px);line-height:1.12;color:var(--maroon);max-width:22ch}
+@media (min-width:860px){.quotes{grid-template-columns:1.5fr 1fr;column-gap:56px}.q-big{grid-row:span 2}}
+
+/* photos */
+.photos{padding:10px;display:grid;grid-template-columns:1fr 1fr;gap:10px;background:var(--maroon)}
+.photos img{width:100%;height:100%;object-fit:cover}
+.photos .wide{grid-column:1 / -1}
+@media (min-width:860px){.photos{grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:310px 310px}.photos .wide{grid-column:auto;grid-row:1 / span 2}}
+
+/* enquire */
+.enq{padding:88px 0 120px}
+.enq-grid{display:grid;gap:34px}
+.enq h2{font-size:clamp(42px,9vw,76px);margin-bottom:14px}
+form{display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15.5px}
+input,textarea{font:400 17px/1.4 var(--text);padding:12px 14px;border:1.5px solid #8a6268;border-radius:6px;background:#fff;color:var(--maroon);min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.two{display:grid;gap:16px}
+@media (min-width:600px){.two{grid-template-columns:1fr 1fr}}
+.note{font-size:15px;color:var(--soft);margin:0}
+.done{display:none;padding:16px;border:1.5px solid var(--sindoor);border-radius:6px;background:#fff}
+.done.show{display:block}
+@media (min-width:860px){.enq-grid{grid-template-columns:.8fr 1.2fr;column-gap:64px}}
+
+footer{background:var(--maroon);color:#e2c3c6;padding:40px 0 110px;font-size:15px}
+footer strong{color:var(--white)}
+
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;display:flex;gap:8px}
+.bar .btn{flex:1;box-shadow:0 6px 16px rgba(30,4,8,.3)}
+.bar .btn{padding:0 12px;white-space:nowrap}.bar .btn:focus-visible{box-shadow:0 0 0 3px #111,0 0 0 6px #fff}.bar .btn.alt{flex:0 0 auto;padding:0 18px}
+@media (max-height:740px) and (max-width:859px){.g-head p{display:none}.g-head h2{font-size:clamp(30px,8vw,44px)}.ring-box{width:min(80vw,40svh)}.g-step h3{font-size:26px}.g-step p{font-size:15.5px}.g-stage{gap:8px;padding-top:14px}}
+@media (min-width:860px){.bar{left:auto;right:24px;bottom:24px}.bar .btn{flex:none}}
+
+@media (prefers-reduced-motion:reduce),(max-height:520px){
+  .hero{height:auto}.hero-stage{position:relative;height:100svh}
+  .h-photo,.h-copy,.h-string{transform:none!important}
+  .garland{height:auto}.g-stage{position:relative;height:auto;padding-bottom:64px}
+  .fl,.ring-photo,.g-step{transition:none}
+  .fl{opacity:1;transform:none}.ring-photo{opacity:1}
+  .g-step{grid-area:auto;opacity:1!important;transform:none!important;margin-bottom:18px}
+}
+@media (max-height:520px){.h-string{display:none}.hero-stage{min-height:100svh;height:auto!important;display:flex;flex-direction:column;justify-content:flex-end}.h-copy{position:relative;padding-top:90px;padding-bottom:96px}.hero h1{font-size:clamp(40px,9vw,80px)}.ring-box{width:min(70vw,420px)}}
+</style>
+<noscript><style>
+  .hero{height:auto}.hero-stage{position:relative;height:100svh}
+  .h-photo,.h-copy,.h-string{transform:none!important}
+  .garland{height:auto}.g-stage{position:relative;height:auto;padding-bottom:64px}
+  .ring-photo{opacity:1}
+  .g-step{grid-area:auto;opacity:1;transform:none;margin-bottom:18px}
+</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip">A website idea made by <strong>Lampbound Studio</strong> for Marigold Celebrations. Not her official site.</div>
+
+<main id="main">
+<section class="hero" data-pin aria-label="Introduction">
+  <div class="hero-stage">
+    <div class="h-photo"><img src="img/lake.jpg" width="1800" height="1200" alt="Preeti in a rose pink suit reading the ceremony by a lake, a bride in a lilac lehenga holding hands with her groom in white" fetchpriority="high"></div>
+    <div class="h-shade"></div>
+    <div class="h-string" aria-hidden="true"><svg id="toran" viewBox="0 0 1000 150" preserveAspectRatio="none"></svg></div>
+    <div class="h-copy">
+      <p class="tag">Preeti Sharma, marriage celebrant</p>
+      <h1>Marigold <span>Celebrations</span></h1>
+      <p class="areas">Hindu rituals, your own vows and the legal words of marriage, together in one ceremony. Melbourne, Canberra, Sydney and regional NSW.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" aria-labelledby="about-h">
+  <div class="wrap about-grid">
+    <div>
+      <h2 id="about-h">Small backyard or grand celebration</h2>
+      <p class="lead">"Whether it's an intimate backyard elopement or a grand celebration, I handle everything."</p>
+      <ul class="langs" aria-label="Languages Preeti speaks"><li>English</li><li>Hindi</li><li>Punjabi</li><li>Urdu</li></ul>
+      <p>Preeti is a Commonwealth-registered marriage celebrant with a Certificate IV in Celebrancy, and a member of the Australian Federation of Civil Celebrants. Whether it's a traditional wedding, a fusion of customs or a modern take, she writes each ceremony around your love story, from the NOIM to your personal vows.</p>
+    </div>
+    <figure>
+      <img src="img/preeti.jpg" width="1000" height="1333" alt="Preeti Sharma in a pink dress holding her ceremony folder, standing on grass with gum trees behind" loading="lazy">
+      <figcaption>Preeti Sharma, Marigold Celebrations</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="garland s0" data-pin aria-labelledby="g-h">
+  <div class="g-stage">
+    <div class="g-head">
+      <h2 id="g-h">One garland, one ceremony</h2>
+      <p>Four parts of the day, strung on one thread.</p>
+    </div>
+    <div class="ring-box">
+      <svg id="ring" viewBox="0 0 400 400" role="img" aria-label="A garland of marigolds forming a circle around a photo of Preeti with a newly married couple and their certificate">
+        <defs><clipPath id="hole"><circle cx="200" cy="200" r="126"/></clipPath></defs>
+        <g class="ring-photo"><image href="img/certificate.jpg" x="74" y="74" width="252" height="252" preserveAspectRatio="xMidYMid slice" clip-path="url(#hole)"/></g>
+        <circle class="thread" cx="200" cy="200" r="150"/>
+        <g id="flowers"></g>
+      </svg>
+    </div>
+    <div class="g-steps" aria-live="polite">
+      <div class="g-step t1"><h3>The Jai Mala</h3><p>You exchange Jai Mala garlands.</p></div>
+      <div class="g-step t2"><h3>The Pheras</h3><p>The sacred rounds, with Preeti explaining what they mean "in relaxed, modern English so every guest feels connected and included".</p></div>
+      <div class="g-step t3"><h3>Your own vows</h3><p>Personal vows, in your own words.</p></div>
+      <div class="g-step t4"><h3>The legal declaration</h3><p>The words that make it legal in Australia. Preeti lodges the NOIM and handles the paperwork.</p></div>
+      <div class="g-step t5"><h3>Together, in one ceremony</h3><p>"Rather than creating two separate ceremonies, she brings everything together."<span class="src">From Preeti's Easy Weddings page</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="does" aria-labelledby="does-h">
+  <div class="wrap">
+    <h2 id="does-h">Ceremonies Preeti leads</h2>
+    <div class="does-grid">
+      <ul class="cer">
+        <li class="lead">Indian subcontinent weddings</li>
+        <li>Interfaith weddings</li>
+        <li>Full civil wedding ceremonies</li>
+        <li>Legal paperwork only</li>
+        <li>Commitment ceremonies</li>
+        <li>Vow renewals</li>
+        <li>Naming ceremonies</li>
+      </ul>
+      <div class="facts">
+        <div>
+          <p class="fee">$650 to $1,100</p>
+          <p class="q">"Every wedding is unique. My fees typically range from $650 to $1,100, depending on your specific requirements and the type of ceremony you choose." From her Easy Weddings page; ask Preeti for her current fees.</p>
+        </div>
+        <div>
+          <h3>The paperwork</h3>
+          <p>Your Notice of Intended Marriage needs to reach Preeti at least one month before the wedding, and it stays valid for 18 months. You don't need to be Australian citizens to marry here.</p>
+        </div>
+        <div>
+          <h3>Where she travels</h3>
+          <p>She has married couples across Melbourne, Sydney, Canberra and regional NSW. Travel outside her local area has a travel fee.</p>
+        </div>
+        <div>
+          <h3>On the day</h3>
+          <p>A PA and microphone if you'd like one. She looks after the housekeeping at your ceremony and greets your guests.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="said" aria-labelledby="said-h">
+  <div class="wrap">
+    <h2 id="said-h">Couples on Preeti</h2>
+    <div class="quotes">
+      <blockquote class="q-big"><p>"We had our family join overseas via video call, and Preeti beautifully communicated with them in Hindi and made them feel truly included in our ceremony."</p><cite>Somya, Canberra, Easy Weddings</cite></blockquote>
+      <blockquote><p>"Fun, charming, and she beautifully blended both our cultures with such care."</p><cite>Genessis, Easy Weddings</cite></blockquote>
+      <blockquote><p>"Arriving early at the location, calm and composed, and was incredibly patient with us."</p><cite>Sam, April 2026, Easy Weddings</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<div class="photos">
+  <img class="wide" src="img/burley.jpg" width="1600" height="1067" alt="Preeti at a signing table on a lakeside boardwalk with a couple, the groom in white kurta and the bride in an orange and green sari, Black Mountain Tower behind" loading="lazy">
+  <img src="img/vows.jpg" width="1319" height="866" alt="Preeti in pink holding a microphone for the bride as she speaks her vows to her groom, under a large tree" loading="lazy">
+  <img src="img/signing.jpg" width="1600" height="1067" alt="A groom signing at a table while Preeti and guests in saris look on" loading="lazy">
+  <img src="img/bangles.jpg" width="1400" height="933" alt="A bride's hand in red and gold bangles holding her groom's hand" loading="lazy">
+  <img src="img/walk.jpg" width="1100" height="1955" alt="Preeti walking with a bride and groom along a stone path under trees" loading="lazy">
+</div>
+
+<section class="enq" id="enquire" aria-labelledby="enq-h">
+  <div class="wrap enq-grid">
+    <div>
+      <h2 id="enq-h">Is your date free?</h2>
+      <p>Tell Preeti your date, your venue and the rituals you'd like, and she'll come back to you for an obligation free chat and quote. You can also call her on <a href="tel:+61412867793">0412 867 793</a>.</p>
+      <p class="note">This is a preview, so the form does not send anything.</p>
+    </div>
+    <form id="enq-form" novalidate>
+      <div class="two">
+        <label>Your names<input name="names" autocomplete="name"></label>
+        <label>Email<input name="email" type="email" autocomplete="email"></label>
+      </div>
+      <div class="two">
+        <label>Wedding date<input name="date" type="date"></label>
+        <label>Venue or town<input name="venue"></label>
+      </div>
+      <label>Rituals or traditions you'd like included<input name="rituals"></label>
+      <label>Languages for the ceremony<input name="langs"></label>
+      <label>Anything else<textarea name="msg"></textarea></label>
+      <button class="btn" type="button" id="send">Send to Preeti</button>
+      <div class="done" id="done" role="status" tabindex="-1">Preview only: nothing was sent. On the finished site this goes straight to Preeti. To reach her today, email <a href="mailto:marigoldcelebrations@gmail.com">marigoldcelebrations@gmail.com</a> or call 0412 867 793.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>A preview made by Lampbound Studio for Marigold Celebrations.</strong> Not affiliated, not live.</p>
+    <p>Words and photos are from Preeti's own website and her Easy Weddings listing.</p>
+  </div>
+</footer>
+
+<div class="bar"><a class="btn alt" href="tel:+61412867793">Call Preeti</a><a class="btn" href="#enquire">Check your date</a></div>
+
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg';
+  function flower(x,y,r,deep){
+    var g=document.createElementNS(NS,'g');
+    var c1=document.createElementNS(NS,'circle');c1.setAttribute('cx',x);c1.setAttribute('cy',y);c1.setAttribute('r',r);c1.setAttribute('fill',deep?'#d9780f':'#f2a01c');
+    var c2=document.createElementNS(NS,'circle');c2.setAttribute('cx',x);c2.setAttribute('cy',y);c2.setAttribute('r',r*.66);c2.setAttribute('fill',deep?'#f2a01c':'#e88a12');
+    var c3=document.createElementNS(NS,'circle');c3.setAttribute('cx',x);c3.setAttribute('cy',y);c3.setAttribute('r',r*.26);c3.setAttribute('fill','#7a1420');
+    g.appendChild(c1);g.appendChild(c2);g.appendChild(c3);return g;
+  }
+  function leaf(x,y,a){
+    var p=document.createElementNS(NS,'path');
+    p.setAttribute('d','M0 0 C4 -5 12 -5 16 0 C12 5 4 5 0 0Z');p.setAttribute('fill','#3f6b2a');
+    p.setAttribute('transform','translate('+x+' '+y+') rotate('+a+')');return p;
+  }
+  /* the garland ring: 44 flowers clockwise from the top */
+  var N=44,fl=[],wrap=document.getElementById('flowers');
+  for(var i=0;i<N;i++){
+    var a=-Math.PI/2+i*2*Math.PI/N,x=200+150*Math.cos(a),y=200+150*Math.sin(a);
+    var g=flower(x.toFixed(1),y.toFixed(1),13,i%2===1);
+    if(i%11===5){g.insertBefore(leaf((200+168*Math.cos(a)).toFixed(1),(200+168*Math.sin(a)).toFixed(1),(a*180/Math.PI).toFixed(0)),g.firstChild);}
+    g.setAttribute('class','fl');wrap.appendChild(g);fl.push(g);
+  }
+  /* the hanging string in the hero */
+  var t=document.getElementById('toran');
+  for(var k=0;k<=40;k++){
+    var u=k/40,hx=u*1000,hy=24+70*Math.sin(Math.PI*((u*3)%1));
+    t.appendChild(flower(hx.toFixed(1),hy.toFixed(1),11,k%2===1));
+  }
+  for(var d=1;d<3;d++){
+    for(var m=0;m<4;m++){var dx=d*333.3;t.appendChild(flower(dx.toFixed(1),(36+m*22).toFixed(1),9,m%2===0));}
+  }
+  var pins=[].slice.call(document.querySelectorAll('[data-pin]'));
+  var gar=document.querySelector('.garland');
+  var mq=window.matchMedia('(prefers-reduced-motion: reduce), (max-height:520px)');
+  var on=false,ticking=false,lit=-1,stage=-1;
+  function setStage(n){if(n===stage)return;stage=n;for(var i=0;i<=5;i++)gar.classList.toggle('s'+i,i===n);gar.classList.toggle('closed',n===5);}
+  function setLit(n){if(n===lit)return;lit=n;for(var i=0;i<N;i++)fl[i].classList.toggle('on',i<n);}
+  function finish(){setLit(N);setStage(5);pins.forEach(function(el){el.style.setProperty('--p','1')});}
+  function update(){
+    ticking=false;if(!on)return;
+    pins.forEach(function(el){
+      var r=el.getBoundingClientRect(),total=el.offsetHeight-window.innerHeight;
+      var p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;
+      el.style.setProperty('--p',p.toFixed(4));
+      if(el===gar){
+        var q=Math.min(1,Math.max(0,(p-.04)/.78));
+        setLit(Math.round(q*N));
+        setStage(p<.04?0:(q>=1?5:1+Math.min(3,Math.floor(q*4))));
+      }
+    });
+  }
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(update)}}
+  function start(){if(on)return;on=true;addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);lit=-1;stage=-1;update();}
+  function stop(){on=false;removeEventListener('scroll',onScroll);removeEventListener('resize',onScroll);finish();}
+  if(mq.matches)finish();else start();
+  if(mq.addEventListener)mq.addEventListener('change',function(){mq.matches?stop():start()});
+  document.getElementById('send').addEventListener('click',function(){var d=document.getElementById('done');d.classList.add('show');d.focus();});
+})();
+</script>
+</body>
+</html>
