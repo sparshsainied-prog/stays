@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Dairy at Mattana Farm, Little Forest</title>
+<meta name="description" content="A renovated dairy on a 100 acre cattle and horse property in Little Forest, near Milton and Mollymook. A website idea made by Lampbound Studio.">
+<meta property="og:title" content="The Dairy at Mattana Farm">
+<meta property="og:description" content="A renovated dairy on a cattle and horse property in Little Forest, ten minutes from the beach.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/mattanadairy/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/mattanadairy/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f4f5f1'/%3E%3Cpath d='M4 16 16 6l12 10z' fill='%23a8322a'/%3E%3Crect x='8' y='16' width='16' height='10' fill='%231d2633'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/day.jpg" fetchpriority="high">
+<style>
+:root{
+  --navy:#1d2633; --white:#f4f5f1; --roof:#a8322a; --tile:#6f8a9c; --bulb:#f0c36a;
+  --ink:#1d2633; --soft:#4d5866; --line:rgba(29,38,51,.15);
+  --display:"Zilla Slab", Rockwell, serif;
+  --text:"Figtree", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.6 var(--text)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--roof);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0}
+.skip:focus{left:12px;top:12px;z-index:50;background:var(--navy);color:var(--white);padding:8px 12px}
+.strip{background:var(--navy);color:#c9d1db;font-size:13px;line-height:1.4;padding:8px 16px;text-align:center}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.02;margin:0;text-wrap:balance}
+p{margin:0 0 1em;text-wrap:pretty}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+
+/* hero: day into evening at the outdoor bath */
+.hero{position:relative;background:var(--navy)}
+.js .hero{height:300vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.zoom{position:absolute;inset:0;transform:scale(calc(1.06 - var(--p,1) * .06));transform-origin:58% 78%}
+.layer{position:absolute;inset:0}
+.layer img{width:100%;height:100%;object-fit:cover;object-position:58% 60%}
+/* the day photo is lined up on the dusk photo's tub and shower post */
+.day{transform-origin:63.3% 69%;transform:translate(-6.5%,9%) scale(1.18)}
+.dusk{opacity:1}
+.js .dusk{opacity:0}
+.copy{position:absolute;left:0;right:0;padding:0 16px}
+.c1{top:7%}
+.c1 .card,.c2 .card{background:rgba(29,38,51,.84);color:var(--white);padding:18px 20px;max-width:470px}
+.c1 h1{font-size:clamp(46px,9vw,104px)}
+.c1 h1 span{display:block;font-size:.38em;font-weight:600;margin-top:6px;color:#dfe5ec}
+.c1 p{margin:12px 0 0;font-size:18px}
+.c2{bottom:0;padding-bottom:104px}
+.c2 h2{font-size:clamp(34px,5vw,56px);color:var(--bulb)}
+.c2 p{margin:10px 0 0}
+.c2 cite{display:block;font-style:normal;font-size:14px;color:#c9d1db;margin-top:6px}
+.js .c2{opacity:0}
+
+.band{padding:84px 0}
+.split{display:grid;gap:28px;align-items:center}
+.big{font-size:clamp(38px,6vw,68px)}
+.lede{font-size:20px;max-width:36ch}
+.muted{color:var(--soft)}
+.chips{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1.5px solid var(--navy);padding:5px 12px;font-size:15px;font-weight:600}
+.rooms{display:grid;gap:18px;margin-top:34px}
+.rooms figure{margin:0}
+.rooms img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.rooms figcaption{padding-top:10px;font-size:15px;color:var(--soft)}
+.rooms figcaption b{display:block;font-family:var(--display);font-size:24px;color:var(--ink)}
+.farm{background:var(--navy);color:var(--white)}
+.farm .muted{color:#c9d1db}
+.farm blockquote{margin:24px 0 0;font-family:var(--display);font-size:clamp(26px,3.4vw,36px);line-height:1.15;color:var(--bulb)}
+.farm cite{display:block;font:14px/1.4 var(--text);color:#c9d1db;margin-top:8px}
+.pair{display:grid;gap:12px}
+.pair img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.dist{list-style:none;padding:0;margin:26px 0 0}
+.dist li{display:grid;grid-template-columns:1fr auto;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.dist span:last-child{font-weight:600;color:var(--roof);text-align:right}
+.award{display:flex;gap:16px;align-items:center;margin-top:30px;padding-top:20px;border-top:1px solid var(--line)}
+.award img{width:88px;flex:0 0 88px}
+.rev{display:grid;gap:24px;margin-top:28px}
+.rev blockquote{margin:0;font-size:20px;line-height:1.45}
+.rev cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:6px}
+.book{background:#e7ebee}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;background:var(--roof);color:#fff;font-weight:600;text-decoration:none;border-radius:4px}
+.btn:hover{background:#8f2922}
+.book ul{padding-left:20px;margin:18px 0 26px}
+.book li{margin-bottom:6px}
+footer{padding:34px 0 120px;font-size:14px;color:var(--soft)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  background:var(--white);border-top:1px solid var(--line);display:flex;align-items:center;gap:12px;justify-content:space-between;box-shadow:0 -4px 14px rgba(29,38,51,.12)}
+.bar p{margin:0;font-size:14px;line-height:1.3;color:var(--soft)}
+.bar p b{display:block;font-family:var(--display);font-size:21px;color:var(--ink)}
+.bar .btn{flex:0 0 auto;min-width:150px}
+
+@media (min-width:760px){
+  .split{grid-template-columns:1.15fr 1fr;gap:56px}
+  .split.flip > :first-child{order:2}
+  .rooms{grid-template-columns:repeat(4,1fr)}
+  .pair{grid-template-columns:1fr 1fr}
+  .rev{grid-template-columns:1fr 1fr 1fr}
+  .copy{padding:0 6vw}
+  .c2{padding-bottom:120px}
+  .bar{left:auto;right:24px;bottom:24px;max-width:420px;border:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero{height:auto}
+  .stage{position:relative;height:100vh;height:100svh}
+  .zoom{transform:none}
+  .js .dusk{opacity:1}
+  .js .c2{opacity:1}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the cottage</a>
+<div class="strip">A website idea made by Lampbound Studio for The Dairy at Mattana Farm. Not their official site.</div>
+
+<main id="main">
+<section class="hero" aria-label="The outdoor bath over the paddocks, from day into evening">
+  <div class="stage">
+    <div class="zoom">
+      <div class="layer day"><img src="img/day.jpg" width="1920" height="1280" alt="A black outdoor bath on pale pavers, an outdoor shower on a hardwood post, and black cattle grazing in green paddocks beyond." fetchpriority="high"></div>
+      <div class="layer dusk"><img src="img/dusk.jpg" width="1800" height="1200" alt="The same outdoor bath at dusk, with festoon lights lit overhead and the paddocks fading into evening."></div>
+    </div>
+    <div class="copy c1"><div class="card">
+      <h1>The Dairy<span>at Mattana Farm, Little Forest</span></h1>
+      <p>A renovated dairy on a 100 acre cattle and horse breeding property, ten minutes from the beach.</p>
+    </div></div>
+    <div class="copy c2"><div class="card">
+      <h2>Then the lights come on</h2>
+      <p>"The outdoor bath at sunset is just something else!"<cite>Jade, on Airbnb</cite></p>
+    </div></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split">
+    <img src="img/living.jpg" width="1100" height="733" alt="The living and dining room: a long timber table, a grey sofa, a wood heater and windows onto the paddocks." loading="lazy">
+    <div>
+      <h2 class="big">A dairy, made into a cottage</h2>
+      <p class="lede">A new kitchen and bathroom, with the old dairy's rustic charm left in.</p>
+      <p class="muted">Light the wood heater and read by the fire, or cook in the country style kitchen. The cottage looks out over the livestock, and Milton and Mollymook's restaurants are a taxi ride away.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="big">Two bedrooms, one bath</h2>
+    <div class="rooms">
+      <figure><img src="img/bedroom.jpg" width="1000" height="667" alt="The main bedroom with a king bed, navy throw and mustard cushions." loading="lazy"><figcaption><b>Main bedroom</b>A king bed.</figcaption></figure>
+      <figure><img src="img/singles.jpg" width="1000" height="667" alt="The second bedroom with two single beds under a window." loading="lazy"><figcaption><b>Second bedroom</b>Two singles, a walk-through room with a dividing curtain.</figcaption></figure>
+      <figure><img src="img/shower.jpg" width="800" height="1200" alt="A white tiled shower with a black rain shower head and two taps." loading="lazy"><figcaption><b>The bathroom</b>A spacious shower with twin heads.</figcaption></figure>
+      <figure><img src="img/kitchen.jpg" width="1000" height="667" alt="The kitchen with blue tiles, a timber dining table and chairs." loading="lazy"><figcaption><b>The kitchen</b>Country style, with what you need to cook.</figcaption></figure>
+    </div>
+    <ul class="chips"><li>Sleeps 4</li><li>Best for a couple or small family</li><li>3 phase EV charger</li></ul>
+  </div>
+</section>
+
+<section class="band farm">
+  <div class="wrap split flip">
+    <div class="pair">
+      <img src="img/cattle.jpg" width="1200" height="800" alt="Black cattle grazing in a misty green paddock." loading="lazy">
+      <img src="img/horses.jpg" width="1100" height="733" alt="A mare and foal running across a paddock." loading="lazy">
+    </div>
+    <div>
+      <h2 class="big">A working farm</h2>
+      <p class="lede">Mattana Farm breeds cattle and horses on 100 acres in Little Forest.</p>
+      <p class="muted">Guests watch the cattle move paddocks from the cottage. Many write about a farm tour with Adam and meeting the calves.</p>
+      <p style="margin-top:22px;font-family:var(--display);font-size:clamp(24px,3vw,32px);line-height:1.2;color:var(--bulb)">Their listing says they love hosting guests, but love their cattle more.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split">
+    <img src="img/evening.jpg" width="1200" height="800" alt="The cottage at dusk with festoon lights on and guests by the fire pit outside." loading="lazy">
+    <div>
+      <h2 class="big">Outside, and what's near</h2>
+      <p class="muted">The outdoor area, with a barbecue and a fire pit, overlooks the paddocks, with views to the ocean and a glimpse of Pigeon House Mountain. There's room for cricket or bocce.</p>
+      <ul class="dist">
+        <li><span>Beaches</span><span>10 minutes</span></li>
+        <li><span>Milton and Mollymook restaurants</span><span>a taxi ride</span></li>
+        <li><span>Milton's shops and cafes</span><span>close by</span></li>
+        <li><span>A vineyard, walks, kayaking, surf, mountain bike trails</span><span>in the area</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="big">4.99 from 328 reviews</h2>
+    <div class="rev">
+      <blockquote>"We loved looking at the 360 views of the farm and watching the cattle move paddocks."<cite>Kristina, on Airbnb</cite></blockquote>
+      <blockquote>"We loved stargazing by the fire pit and using the amazing outdoor bath."<cite>Laura, on Airbnb</cite></blockquote>
+      <blockquote>"We loved the farm tour and feeding Amy the calf."<cite>Anna, on Airbnb</cite></blockquote>
+    </div>
+    <div class="award">
+      <img src="img/award.jpg" width="700" height="568" alt="Airbnb Host Awards, Finalist 2024, Best Nature Stay." loading="lazy">
+      <p class="muted" style="margin:0">Finalist for Best Nature Stay in the Airbnb Host Awards 2024.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band book" id="book">
+  <div class="wrap split">
+    <img src="img/aerial.jpg" width="1200" height="800" alt="From above: the white cottage with its red roof on a green hill among the paddocks." loading="lazy">
+    <div>
+      <h2 class="big">Book your stay</h2>
+      <p class="lede">The Dairy takes bookings through Airbnb.</p>
+      <ul>
+        <li>Two nights at least.</li>
+        <li>Up to four guests: a king bed and two singles.</li>
+        <li>143 Little Forest Road, Little Forest NSW.</li>
+      </ul>
+      <a class="btn" href="https://www.airbnb.com.au/rooms/50884860" rel="noopener">Check dates on Airbnb</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>A preview made by Lampbound Studio for The Dairy at Mattana Farm. Not affiliated, not live. Photos from the stay's own Airbnb listing.</p>
+  </div>
+</footer>
+
+<div class="bar" role="region" aria-label="Booking">
+  <p><b>The Dairy</b>Mattana Farm, Little Forest</p>
+  <a class="btn" href="https://www.airbnb.com.au/rooms/50884860" rel="noopener">Check dates</a>
+</div>
+
+<script>
+(function(){
+  var rm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var root = document.documentElement;
+  var hero = document.querySelector('.hero'), stage = hero.querySelector('.stage');
+  var dusk = hero.querySelector('.dusk'), c1 = hero.querySelector('.c1'), c2 = hero.querySelector('.c2');
+  var ticking = false;
+  function clamp(v){ return v < 0 ? 0 : v > 1 ? 1 : v; }
+  function clear(){ [dusk, c1, c2, stage].forEach(function(el){ el.removeAttribute('style'); }); }
+  function draw(){
+    ticking = false;
+    if (rm.matches) return;
+    var span = hero.offsetHeight - stage.offsetHeight;
+    var p = span > 0 ? clamp(-hero.getBoundingClientRect().top / span) : 1;
+    stage.style.setProperty('--p', p);
+    dusk.style.opacity = clamp((p - .2) / .5).toFixed(3);
+    c1.style.opacity = (1 - clamp(p / .2)).toFixed(3);
+    c1.style.transform = 'translateY(' + (-p * 90).toFixed(1) + 'px)';
+    var t = clamp((p - .66) / .18);
+    c2.style.opacity = t.toFixed(3);
+    c2.style.transform = 'translateY(' + ((1 - t) * 30).toFixed(1) + 'px)';
+  }
+  function setMode(){
+    if (rm.matches) { root.classList.remove('js'); clear(); }
+    else { root.classList.add('js'); draw(); }
+  }
+  function onScroll(){ if (!ticking) { ticking = true; requestAnimationFrame(draw); } }
+  addEventListener('scroll', onScroll, {passive:true});
+  addEventListener('resize', onScroll);
+  if (rm.addEventListener) rm.addEventListener('change', setMode);
+  setMode();
+})();
+</script>
+</body>
+</html>
