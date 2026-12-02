@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className="js"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Symes Ceremonies, Kate Symes, celebrant in Melbourne and Gippsland (preview)</title>
+<meta name="description" content="A website idea made by Lampbound Studio for Kate Symes of Symes Ceremonies. Not her official site.">
+<meta property="og:title" content="Symes Ceremonies">
+<meta property="og:description" content="A website idea made by Lampbound Studio for Kate Symes. Not her official site.">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/symesceremonies/img/og.jpg">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/symesceremonies/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-110 -105 220 240'%3E%3Cg fill='%232f6046'%3E%3Cpath id='h' d='M0 0C-14-18-51-42-51-66-51-82-39-92-27-92-14-92-4-85 0-76 4-85 14-92 27-92 39-92 51-82 51-66 51-42 14-18 0 0Z'/%3E%3Cuse href='%23h' transform='rotate(106)'/%3E%3Cuse href='%23h' transform='rotate(-124)'/%3E%3C/g%3E%3Cpath d='M0 0Q8 70 34 126' stroke='%232f6046' stroke-width='12' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overlock:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1d2c3f; --navy-2:#2b3f58; --butter:#f5cb45; --butter-2:#e6b82a;
+  --sky:#e4eaf0; --white:#fbfcfd; --line:#b9c5d1; --soft:#46566a;
+  --font:"Overlock",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--navy);font:400 1.1875rem/1.5 var(--font);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3{font-weight:900;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.5rem,10vw,4.25rem)}
+p{margin:0 0 1em;text-wrap:pretty}
+.wrap{width:min(100% - 40px,1120px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:12px 16px;z-index:20}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--navy);outline-offset:2px;box-shadow:0 0 0 6px #fff}
+.strip{background:var(--navy);color:#dfe6ee;font-size:.95rem;line-height:1.35;padding:8px 16px;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:4px;border:2px solid var(--butter);background:var(--butter);color:var(--navy);font:700 1.125rem/1 var(--font);text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--butter-2);border-color:var(--butter-2)}
+.btn.alt{background:transparent;border-color:currentColor}
+.btn.alt:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.hero-photo{position:relative;overflow:hidden;height:min(126vw,60svh)}
+.hero-photo::after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(transparent,var(--navy) 92%)}
+.hero-photo img{width:100%;height:108%;object-fit:cover;object-position:62% 74%}
+.hero-text{position:relative;padding:0 20px 34px;margin-top:-44px}
+.hero h1{font-size:clamp(4.4rem,23vw,9rem);line-height:.86;letter-spacing:-.02em}
+.hero .role{font-size:1.45rem;line-height:1.25;margin:22px 0 20px;max-width:24ch}
+.hero .btn.alt:hover{background:#fff;color:var(--navy);border-color:#fff}
+.sprig{position:absolute;right:-30px;top:-64px;width:140px;height:auto;pointer-events:none}
+.sprig path{fill:var(--butter);stroke:var(--navy);stroke-width:4;stroke-linejoin:round}
+.sprig .st{fill:none;stroke:var(--butter);stroke-width:9;stroke-linecap:round}
+
+.about{padding:72px 0}
+.about-grid{display:grid;gap:30px}
+.about h2{margin-bottom:22px}
+.about .big{font-size:1.45rem;line-height:1.38}
+
+.clover{background:var(--butter);position:relative}
+.js .clover{height:520svh}
+.stage{padding:40px 0}
+.js .stage{position:sticky;top:0;height:100svh;overflow:hidden;padding:0}
+.draw{display:block;width:100%;height:auto;max-height:90svh}
+.js .draw{position:absolute;inset:0;height:100%;max-height:none}
+.caps{display:grid;gap:22px;padding:24px 20px 0;max-width:640px;margin:auto}
+.js .caps{position:absolute;left:0;right:0;bottom:calc(88px + env(safe-area-inset-bottom));padding:0 20px;gap:0;margin:0;max-width:none}
+.js .cap{grid-area:1/1;align-self:end;opacity:0;transition:opacity .25s ease-out}
+.js .cap.on{opacity:1}
+.cap h2,.cap h3{font-size:clamp(2.3rem,10vw,4.25rem);line-height:.95}
+.cap p{margin:8px 0 0;max-width:32ch;font-size:1.2rem;line-height:1.35}
+.ln{fill:none;stroke:#1d2c3f;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.edge{fill:none;stroke:#1d2c3f;stroke-width:9;stroke-linejoin:round}
+
+.did{padding:76px 0;background:var(--sky)}
+.did-grid{display:grid;gap:34px}
+.did h2{margin-bottom:10px}
+.did dl{margin:0}
+.did dt{font-weight:900;font-size:1.6rem;line-height:1.1;margin-top:26px}
+.did dd{margin:8px 0 0}
+.who{display:block;color:var(--soft);font-size:1rem;margin-top:4px}
+
+.pack{padding:76px 0;background:var(--navy);color:#fff}
+.pack-grid{display:grid;gap:20px}
+.pack p{font-size:1.3rem;line-height:1.4;max-width:38ch}
+.pack .todo{font-size:1.05rem;border:1px dashed var(--butter);padding:12px 14px;margin:0}
+
+.after{padding:76px 0 64px}
+.after .row{display:grid;grid-auto-flow:column;grid-auto-columns:min(74vw,340px);gap:14px;overflow-x:auto;scroll-snap-type:x proximity;padding:24px 20px 14px;margin:0;list-style:none}
+.after li{scroll-snap-align:center}
+.after img{width:100%;aspect-ratio:3/4;object-fit:cover}
+
+.enq{background:var(--sky);padding:76px 0}
+.enq-grid{display:grid;gap:30px}
+.enq h2{margin-bottom:16px}
+form label{display:block;font-weight:700;margin-bottom:16px}
+input,select,textarea{display:block;width:100%;margin-top:6px;min-height:50px;padding:10px 12px;border:1.5px solid #6c7d90;border-radius:4px;background:#fff;color:var(--navy);font:400 1.125rem var(--font)}
+textarea{min-height:120px;resize:vertical}
+.two{display:grid;gap:0 16px}
+.done{display:none;margin-top:16px;padding:14px;background:#fff;border:1px solid var(--line)}
+.done.show{display:block}
+footer{background:var(--navy);color:#dfe6ee;padding:32px 0 112px;font-size:1rem}
+footer p{margin:0 0 .5em}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;display:grid;grid-template-columns:1fr 1.5fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--white);border-top:2px solid var(--navy)}
+.bar .btn{padding:0 10px}
+
+@media (min-width:760px){.two{grid-template-columns:1fr 1fr}}
+@media (min-width:960px){
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;min-height:min(86svh,820px)}
+  .hero-photo{order:2;height:auto;min-height:640px}
+  .hero-photo::after{content:none}
+  .hero-photo img{position:absolute;inset:0;object-position:60% 72%}
+  .hero-text{align-self:end;margin:0;padding:0 0 64px max(40px,calc((100vw - 1120px)/2))}
+  .hero h1{font-size:clamp(8rem,15vw,14rem);margin-right:-1.1em;position:relative}
+  .hero .role{margin-top:44px}
+  .sprig{right:24px;top:auto;bottom:40px;width:190px}
+  .about{padding:120px 0}
+  .about-grid{grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+  .js .caps{left:max(40px,calc((100vw - 1120px)/2));right:auto;width:440px;bottom:auto;top:50%;transform:translateY(-50%);padding:0}
+  .did,.pack,.enq{padding:110px 0}
+  .did-grid{grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+  .did-photo{position:sticky;top:40px}
+  .pack-grid{grid-template-columns:1fr 1fr;gap:72px;align-items:end}
+  .after .row{grid-auto-flow:row;grid-template-columns:1.25fr 1fr 1fr;width:min(100% - 40px,1120px);margin-inline:auto;padding:32px 0 14px;align-items:end;overflow:visible}
+  .enq-grid{grid-template-columns:.8fr 1.2fr;gap:72px}
+  .bar{left:auto;right:20px;bottom:20px;width:390px;border:2px solid var(--navy);border-radius:4px}
+  footer{padding-bottom:116px}
+}
+@media (prefers-reduced-motion:reduce),(max-height:520px) and (orientation:landscape){
+  html{scroll-behavior:auto}
+  .js .clover{height:auto}
+  .js .stage{position:static;height:auto;overflow:visible;padding:40px 0}
+  .js .draw{position:static;height:auto;max-height:90svh}
+  .js .caps{position:static;display:grid;gap:22px;padding:24px 20px 0;width:auto;max-width:640px;margin:auto;transform:none}
+  .js .cap{grid-area:auto;opacity:1;transition:none}
+}
+@media (max-height:520px) and (orientation:landscape) and (max-width:959px){
+  .hero-photo{height:78svh}
+  .hero-photo img{object-position:50% 33%}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip">A website idea made by Lampbound Studio for Symes Ceremonies. Not Kate's official site.</div>
+
+<main id="main">
+<header class="hero">
+  <div class="hero-photo"><img data-rate=".07" src="img/arbour.jpg" width="1300" height="1950" alt="Kate and a bride laughing together beside a timber arbour covered in white roses" fetchpriority="high"></div>
+  <div class="hero-text">
+    <svg class="sprig" data-rate="-.22" viewBox="-110 -105 220 245" aria-hidden="true"><path class="st" d="M0 0Q8 70 34 126"/><path d="M0 0C-14-18-51-42-51-66-51-82-39-92-27-92-14-92-4-85 0-76 4-85 14-92 27-92 39-92 51-82 51-66 51-42 14-18 0 0Z"/><path transform="rotate(106)" d="M0 0C-14-18-51-42-51-66-51-82-39-92-27-92-14-92-4-85 0-76 4-85 14-92 27-92 39-92 51-82 51-66 51-42 14-18 0 0Z"/><path transform="rotate(-124)" d="M0 0C-14-18-51-42-51-66-51-82-39-92-27-92-14-92-4-85 0-76 4-85 14-92 27-92 39-92 51-82 51-66 51-42 14-18 0 0Z"/></svg>
+    <h1 data-rate="-.06">Kate Symes</h1>
+    <p class="role">Celebrant for elopements and intimate weddings in Melbourne and Gippsland</p>
+    <a class="btn" href="#enquire">Ask about your date</a>
+  </div>
+</header>
+
+<section class="about" aria-labelledby="about-h">
+  <div class="wrap about-grid">
+    <img src="img/hillside.jpg" width="800" height="800" alt="Kate reading from her folder into a microphone, guests in front of her and hills behind" loading="lazy">
+    <div>
+      <h2 id="about-h">It started with a friend’s wedding</h2>
+      <p class="big">In December 2023 Kate was certified to marry a friend. She loved it so much that she started her own business.</p>
+      <p>She grew up in Warragul and lives in Melbourne now, and she's more than happy to travel for your day.</p>
+    </div>
+  </div>
+</section>
+
+<section class="clover" id="clover" aria-label="Where Kate can marry you">
+  <div class="stage">
+    <svg class="draw" id="draw" viewBox="-520 -420 1040 1130" role="img" aria-label="A drawing of three small weddings, on a beach, in a backyard and among tree ferns. Each sits inside a heart-shaped leaf, and together they make the clover in the Symes Ceremonies logo.">
+      <defs>
+        <path id="heart" d="M0 0C-56-72-204-168-204-264-204-328-156-368-108-368-56-368-16-340 0-304 16-340 56-368 108-368 156-368 204-328 204-264 204-168 56-72 0 0Z"/>
+        <clipPath id="cA"><use href="#heart"/></clipPath>
+        <clipPath id="cB"><use href="#heart" transform="rotate(106)"/></clipPath>
+        <clipPath id="cC"><use href="#heart" transform="rotate(-124)"/></clipPath>
+        <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#1d2c3f"/><circle cx="3" cy="3" r="1.5" fill="#fff"/></pattern>
+        <g id="kate">
+          <path d="M-5-22V-4M5-22V-4" stroke="#e9b998" stroke-width="4" stroke-linecap="round"/>
+          <path d="M-9-66Q0-71 9-66L18-18H-18Z" fill="url(#dots)" stroke="#1d2c3f" stroke-width="2.5"/>
+          <path d="M-11-60L0-48L11-60" fill="none" stroke="#e9b998" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="-7" y="-55" width="14" height="10" fill="#6b4630"/>
+          <path d="M-13-66V-82Q-12-97 0-97Q12-97 13-82V-66Z" fill="#3a2620"/>
+          <circle cy="-79" r="9" fill="#e9b998"/><path d="M-4-77Q0-72 4-77" fill="none" stroke="#1d2c3f" stroke-width="1.6" stroke-linecap="round"/>
+        </g>
+        <g id="pair">
+          <path d="M-30-30V-3M-20-30V-3" stroke="#4a5a6c" stroke-width="8"/>
+          <path d="M-37-66Q-25-72-13-66L-14-28H-36Z" fill="#4a5a6c" stroke="#1d2c3f" stroke-width="2.5"/>
+          <circle cx="-25" cy="-80" r="9.5" fill="#c98f6b"/><path d="M-29-78Q-25-73-21-78" fill="none" stroke="#1d2c3f" stroke-width="1.6" stroke-linecap="round"/><path d="M-35-81Q-34-93-25-93Q-16-93-15-81Q-25-88-35-81Z" fill="#241a16"/>
+          <path d="M8-66Q16-70 24-66L26-44L42-3H-8L6-44Z" fill="#fff" stroke="#1d2c3f" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M6-80Q6-94 16-94Q27-94 26-78L29-58L20-64Z" fill="#b5643a"/><circle cx="15" cy="-80" r="9" fill="#f0c6a8"/><path d="M11-78Q15-73 19-78" fill="none" stroke="#1d2c3f" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M-15-60L-3-46L8-60" fill="none" stroke="#1d2c3f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="#c2405b"><circle cx="-6" cy="-46" r="5"/><circle cx="1" cy="-49" r="5"/><circle cx="-1" cy="-42" r="5"/></g>
+        </g>
+      </defs>
+      <g id="cam">
+        <g id="stem"><path class="edge" id="stemL" pathLength="1" d="M-3 0C0 190 40 350 124 506L148 492C80 350 30 190 3 0"/></g>
+
+        <g class="leaf"><g clip-path="url(#cA)">
+          <rect x="-220" y="-380" width="440" height="400" fill="#bfe0ea"/>
+          <circle cx="112" cy="-296" r="27" fill="#fff4cf"/>
+          <rect x="-220" y="-250" width="440" height="80" fill="#5ea3bd"/>
+          <path d="M-220-182Q-165-196-110-182T0-182T110-182T220-182V20H-220Z" fill="#f6e6bf"/>
+          <path class="ln sc" pathLength="1" style="stroke:#fff" d="M-200-232Q-180-242-160-232T-120-232M-40-216Q-20-226 0-216T40-216M80-236Q100-246 120-236T160-236"/>
+          <path class="ln sc" pathLength="1" d="M-120-318Q-108-330-98-318Q-88-330-76-318M-66-298Q-57-307-49-298Q-41-307-32-298"/>
+          <g fill="#cfae74"><ellipse cx="-34" cy="-58" rx="4" ry="7"/><ellipse cx="-16" cy="-70" rx="4" ry="7"/><ellipse cx="-30" cy="-84" rx="4" ry="7"/><ellipse cx="-12" cy="-96" rx="4" ry="7"/><ellipse cx="14" cy="-60" rx="4" ry="7"/><ellipse cx="30" cy="-74" rx="4" ry="7"/><ellipse cx="16" cy="-88" rx="4" ry="7"/></g>
+          <g class="ppl"><use href="#pair" transform="translate(-34 -118) scale(1.25)"/><use href="#kate" transform="translate(54 -118) scale(1.25)"/></g>
+        </g><use class="edge" href="#heart"/></g>
+
+        <g class="leaf"><g clip-path="url(#cB)">
+          <rect x="-40" y="-200" width="460" height="480" fill="#cfe6ef"/>
+          <path d="M-40 20H420V-74H-40Z" fill="#d9a066"/>
+          <path class="ln sc" pathLength="1" style="stroke-width:3.5" d="M60-74V20M92-74V20M124-74V20M156-74V20M188-74V20M220-74V20M252-74V20M284-74V20M316-74V20M348-74V20M380-74V20"/>
+          <rect x="-40" y="18" width="460" height="260" fill="#7fb069"/>
+          <path class="ln sc" pathLength="1" d="M318 60V-104M252-104H384M318-104L276-82M318-104L360-82M276-82H360"/>
+          <path class="ln sc" pathLength="1" d="M60-40Q120 6 180-34T318-96"/>
+          <g fill="#f5cb45" stroke="#1d2c3f" stroke-width="2"><circle cx="90" cy="-18" r="7"/><circle cx="122" cy="-11" r="7"/><circle cx="156" cy="-19" r="7"/><circle cx="206" cy="-44" r="7"/><circle cx="246" cy="-50" r="7"/><circle cx="284" cy="-74" r="7"/></g>
+          <g class="ppl"><use href="#pair" transform="translate(170 100) scale(1.2)"/><use href="#kate" transform="translate(252 100) scale(1.2)"/></g>
+        </g><use class="edge" href="#heart" transform="rotate(106)"/></g>
+
+        <g class="leaf"><g clip-path="url(#cC)">
+          <rect x="-420" y="-160" width="460" height="520" fill="#2f6046"/>
+          <path d="M-420 190Q-200 130 40 196V360H-420Z" fill="#8fb573"/>
+          <path d="M-250-160H-110L-84 190H-280Z" fill="#4c8262"/>
+          <path d="M-292-160L-300 180H-272L-268-160ZM-98-160L-88 182H-64L-72-160Z" fill="#7a5a45"/>
+          <path class="ln sc" pathLength="1" style="stroke:#b9d99c" d="M-286 70Q-334 20-374 62M-286 70Q-318-16-366-12M-286 70Q-282-18-236-30M-286 70Q-246 22-210 52M-80 60Q-132 8-158 44M-80 60Q-96-30-140-36M-80 60Q-64-20-22-30M-80 60Q-40 22-6 56"/>
+          <g class="ppl"><use href="#pair" transform="translate(-214 190) scale(1.2)"/><use href="#kate" transform="translate(-134 190) scale(1.2)"/></g>
+        </g><use class="edge" href="#heart" transform="rotate(-124)"/></g>
+
+        <image id="word" href="img/wordmark.png" x="-430" y="560" width="860" height="77"/>
+      </g>
+    </svg>
+    <div class="caps">
+      <div class="cap on" data-a="-9" data-b=".27"><h2>Barefoot on the beach</h2><p>No shoes, if you like.</p></div>
+      <div class="cap" data-a=".27" data-b=".53"><h2>Vows in the backyard</h2><p>Yours, your parents’ or a friend’s.</p></div>
+      <div class="cap" data-a=".53" data-b=".79"><h2>A hidden spot for two</h2><p>Send Kate the map pin.</p></div>
+      <div class="cap" data-a=".79" data-b="9"><h2>Kate will meet you there</h2><p>Melbourne, Gippsland and surrounds.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="did" aria-labelledby="did-h">
+  <div class="wrap did-grid">
+    <img class="did-photo" src="img/confetti.jpg" width="1440" height="1439" alt="A couple walking out under petals while guests hold clear umbrellas" loading="lazy">
+    <div>
+      <h2 id="did-h">What couples say she did</h2>
+      <dl>
+        <dt>Sorted the paperwork early</dt>
+        <dd>“We had multiple catchups to ensure the ceremony would run smoothly, making sure all the necessary documents and details were sorted in advance.”<span class="who">Angela S., married October 2024</span></dd>
+        <dt>Ran the music</dt>
+        <dd>“She beautifully managed the music for our ceremony and cocktail hour too.”<span class="who">Janelle P., married November 2024</span></dd>
+        <dt>Kept it fun</dt>
+        <dd>“Every step of the way you made us feel calm and comfortable making our wedding process fun.”<span class="who">Emma H., reviewed March 2025</span></dd>
+      </dl>
+      <p style="margin-top:28px">All three are from her <a href="https://www.easyweddings.com.au/MarriageCelebrant/LakesEntrance/SymesCeremonies/" rel="noopener">Easy Weddings reviews</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pack" aria-labelledby="pack-h">
+  <div class="wrap pack-grid">
+    <div><h2 id="pack-h">Three packages, and you can change them</h2></div>
+    <div><p>Pick the one closest to your day and Kate will tailor it to suit the two of you.</p>
+    <p class="todo">On the finished site, Kate's three packages are listed here with what's in each one and the price.</p></div>
+  </div>
+</section>
+
+<section class="after" aria-labelledby="after-h">
+  <div class="wrap"><h2 id="after-h">Kate with the newlyweds</h2></div>
+  <ul class="row" tabindex="0" aria-label="Photos of Kate with couples">
+    <li><img src="img/dam.jpg" width="900" height="1092" alt="Kate in a navy polka dot dress with a couple holding their certificate beside a dam" loading="lazy"></li>
+    <li><img src="img/paddock.jpg" width="900" height="1200" alt="Kate between a bride with a red bouquet and a groom in a bow tie, under trees" loading="lazy"></li>
+    <li><img src="img/courtyard.jpg" width="900" height="1200" alt="Kate with a couple in a stone courtyard" loading="lazy"></li>
+  </ul>
+</section>
+
+<section class="enq" id="enquire" aria-labelledby="enq-h">
+  <div class="wrap enq-grid">
+    <div>
+      <h2 id="enq-h">Tell Kate when and where</h2>
+      <p>You can also call her on <a href="tel:0417606847">0417 606 847</a> or message <a href="https://www.instagram.com/symesceremonies" rel="noopener">@symesceremonies</a> on Instagram.</p>
+      <p>This is a preview, so the form doesn't send anything.</p>
+    </div>
+    <form id="enq-form" novalidate>
+      <div class="two">
+        <label>Your names<input name="names" autocomplete="name"></label>
+        <label>Phone or email<input name="contact"></label>
+      </div>
+      <div class="two">
+        <label>Date, if you have one<input name="date" type="date"></label>
+        <label>How many guests?<input name="guests" inputmode="numeric"></label>
+      </div>
+      <label>Where are you thinking?
+        <select name="place"><option>Not sure yet</option><option>A beach</option><option>A backyard</option><option>A hidden spot</option><option>A venue</option></select>
+      </label>
+      <label>Anything else she should know<textarea name="msg"></textarea></label>
+      <button class="btn" type="button" id="send">Send to Kate</button>
+      <div class="done" id="done" role="status" tabindex="-1">Preview only: nothing was sent. On the finished site this goes straight to Kate.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p>A preview made by Lampbound Studio for Symes Ceremonies. Not affiliated, not live.</p>
+  <p>Words and photos come from Kate's Easy Weddings and Celebrants Network listings. The clover is redrawn from her logo.</p>
+</div></footer>
+
+<div class="bar"><a class="btn alt" href="tel:0417606847">Call Kate</a><a class="btn" href="#enquire">Ask about your date</a></div>
+
+<script>
+(function(){
+  var $=function(s){return [].slice.call(document.querySelectorAll(s))}, id=function(s){return document.getElementById(s)};
+  var sec=id('clover'), svg=id('draw'), cam=id('cam'), stem=id('stemL'), word=id('word');
+  var leaves=$('.leaf').map(function(g){return {g:g,sc:[].slice.call(g.querySelectorAll('.sc')),ppl:g.querySelector('.ppl')}});
+  var caps=$('.cap'), rated=$('[data-rate]');
+  var still=matchMedia('(prefers-reduced-motion:reduce),(max-height:520px) and (orientation:landscape)');
+  var STATIC=svg.getAttribute('viewBox');
+  // where the camera sits: x, y, and how many drawing units must fit across the free area
+  var A=[0,-196,440], B=[196,58,440], C=[-166,116,440], ALL=[0,130,1000];
+  var KEYS=[[0,A],[.22,A],[.32,B],[.48,B],[.58,C],[.74,C],[.9,ALL],[1,ALL]];
+  var grow=[[-.21,-.03],[.22,.33],[.48,.59]];
+  function cl(x){return x<0?0:x>1?1:x}
+  function ease(t){return t*t*(3-2*t)}
+  function seg(p,a,b){return ease(cl((p-a)/(b-a)))}
+  function view(p){
+    for(var i=1;i<KEYS.length;i++) if(p<=KEYS[i][0]){
+      var a=KEYS[i-1],b=KEYS[i],t=seg(p,a[0],b[0]);
+      return [0,1,2].map(function(k){return k<2?a[1][k]+(b[1][k]-a[1][k])*t:a[1][k]*Math.pow(b[1][k]/a[1][k],t)});
+    }
+    return ALL;
+  }
+  function draw(p){
+    leaves.forEach(function(l,i){
+      var t=seg(p,grow[i][0],grow[i][1]), d=seg(p,grow[i][0]+.07,grow[i][1]+.07), q=seg(p,grow[i][1]-.01,grow[i][1]+.06);
+      l.g.setAttribute('transform','rotate('+((1-t)*-40).toFixed(2)+') scale('+Math.max(.001,t).toFixed(4)+')');
+      l.sc.forEach(function(s){s.style.strokeDasharray='1 1';s.style.strokeDashoffset=(1-d).toFixed(3)});
+      l.ppl.setAttribute('transform','translate(0 '+((1-q)*26).toFixed(1)+')'); l.ppl.style.opacity=q;
+    });
+    var s=seg(p,.76,.9); stem.style.strokeDasharray='1 1'; stem.style.strokeDashoffset=1-s; stem.style.opacity=s>0?1:0;
+    word.style.opacity=seg(p,.86,.93);
+  }
+  function clear(){
+    svg.setAttribute('viewBox',STATIC); cam.removeAttribute('transform'); draw(1);
+  }
+  var queued=false;
+  function frame(){
+    queued=false;
+    if(still.matches){clear();rated.forEach(function(e){e.style.transform=''});return}
+    var vh=innerHeight, r=sec.getBoundingClientRect();
+    if(r.top<vh&&r.bottom>0){
+      var p=-r.top/(r.height-vh), w=svg.clientWidth, h=svg.clientHeight, wide=w>=960;
+      var v=view(cl(p));
+      // free area: above the caption on phones, right of it on wide screens
+      var fx=wide?w*.4:0, fw=w-fx, fh=wide?h-96:h-Math.min(250,h*.34);
+      var tall=v[2]*(v[2]<700?.98:1.08), k=Math.min(fw*.94/v[2],fh*.94/tall);
+      svg.setAttribute('viewBox','0 0 '+w+' '+h);
+      cam.setAttribute('transform','translate('+(fx+fw/2)+' '+(fh*(wide?.5:.53))+') scale('+k.toFixed(4)+') translate('+(-v[0]).toFixed(1)+' '+(-v[1]).toFixed(1)+')');
+      draw(Math.min(p,1));
+      caps.forEach(function(c){c.classList.toggle('on',p>=+c.dataset.a&&p<+c.dataset.b)});
+    }
+    var y=Math.min(scrollY,vh);
+    rated.forEach(function(e){e.style.transform='translate3d(0,'+(y*e.dataset.rate).toFixed(1)+'px,0)'});
+  }
+  function req(){if(!queued){queued=true;requestAnimationFrame(frame)}}
+  addEventListener('scroll',req,{passive:true}); addEventListener('resize',req);
+  if(still.addEventListener)still.addEventListener('change',req);
+  frame();
+  id('send').addEventListener('click',function(){id('done').classList.add('show');id('done').focus()});
+})();
+</script>
+</body>
+</html>
