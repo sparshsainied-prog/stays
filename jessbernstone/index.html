@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className="js"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Jess Bernstone, celebrant in Toowoomba (preview)</title>
+<meta name="description" content="A website idea made by Lampbound Studio for Jess Bernstone, marriage celebrant in Toowoomba. Not her official site.">
+<meta property="og:title" content="Jess Bernstone, celebrant in Toowoomba">
+<meta property="og:description" content="A website idea made by Lampbound Studio for Jess Bernstone. Not her official site.">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/jessbernstone/img/og.jpg">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/jessbernstone/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M12 1h8l7 4 4 7v8l-4 7-7 4h-8l-7-4-4-7v-8l4-7z' fill='%23f57c45'/%3E%3Cpath d='M16 24C6 17 8 9 13 10c2 0 3 2 3 3 0-1 1-3 3-3 5-1 7 7-3 14z' fill='none' stroke='%231d2b5e' stroke-width='2.500'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Edu+QLD+Beginner:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dahlia:#f57c45; --ink:#1d2b5e; --ink-soft:#4a5580; --rule:#a9c4e6; --petal:#f8cdd3; --paper:#fbfcfe; --margin:#d8434e;
+  --hand:"Edu QLD Beginner","Comic Sans MS",cursive; --text:"Andika",system-ui,sans-serif;
+  --lh:40px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--text);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3{font-family:var(--hand);font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
+h1,h2,h3,.label dd,.lines p{overflow-wrap:break-word}
+h2{font-size:clamp(1.4rem,9vw,3.5rem)}
+p{margin:0 0 1em;text-wrap:pretty}
+figure{margin:0}
+.wrap{width:min(100% - 36px,1120px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 14px;z-index:20}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 6px #fff}
+.strip{background:var(--ink);color:#e6ebfa;font-size:.875rem;padding:8px 16px;text-align:center}
+.strip strong{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:2px solid var(--ink);border-radius:2px;background:var(--ink);color:#fff;font:700 1rem/1.1 var(--text);text-align:center;text-decoration:none;cursor:pointer}
+.btn:hover{background:#2c3f82}
+.btn.alt{background:#fff;color:var(--ink)}
+.btn.alt:hover{background:#e6eefa}
+
+/* the cover of the exercise book */
+.cover{background:var(--dahlia);position:relative;overflow:clip;padding-bottom:44px}
+.cover-photo{overflow:hidden;height:min(50svh,440px)}
+.cover-photo img{width:100%;height:112%;object-fit:cover;object-position:49% 60%;will-change:transform}
+.label{position:relative;width:min(100% - 36px,520px);margin:-64px auto 0;background:#fff;padding:18px 20px 22px;border:2px solid var(--ink);outline:2px solid var(--ink);outline-offset:-9px;will-change:transform}
+.label dl{margin:0;padding:6px 8px}
+.label dt{font-size:.875rem;color:var(--ink-soft);line-height:1.3}
+.label dd{margin:0 0 12px;border-bottom:1.5px solid var(--rule);font:500 1.45rem/1.25 var(--hand);padding-bottom:3px}
+.label dd:last-child{margin-bottom:0}
+.label h1{font-size:clamp(1.3rem,11.4vw,3.6rem);line-height:1.05}
+
+/* one ruled page, where the drawing happens */
+.story{position:relative;height:520svh}
+.page{position:sticky;top:0;height:100svh;min-height:520px;overflow:hidden;padding-bottom:76px;background-color:var(--paper);background-image:linear-gradient(90deg,transparent 25px,var(--margin) 25px,var(--margin) 26.5px,transparent 26.5px),repeating-linear-gradient(transparent 0,transparent calc(var(--lh) - 1.5px),var(--rule) calc(var(--lh) - 1.5px),var(--rule) var(--lh));display:flex;flex-direction:column}
+.lines{display:grid;margin:var(--lh) 18px 0 40px;min-height:calc(var(--lh)*4);flex:none}
+.lines p{grid-area:1/1;margin:0;font:500 clamp(1.35rem,6.9vw,1.9rem)/var(--lh) var(--hand);text-wrap:balance;position:relative;top:8px}
+.js .lines span{opacity:0;transition:opacity .16s linear}
+.js .lines span.on{opacity:1}
+.drawing{position:relative;flex:0 1 auto;min-height:0;width:100%;aspect-ratio:1.06;margin:auto 0}
+.drawing canvas{position:absolute;inset:0;width:100%;height:100%;display:none}
+.drawing img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.js .drawing.live canvas{display:block}
+.js .drawing.live img{opacity:0}
+.coin{position:absolute;left:calc(50% - 70px);top:calc(50% - 70px);width:140px;height:140px;will-change:transform,opacity;display:none}
+.live .coin{display:block}
+
+.why{padding:76px 0}
+.why-grid,.guests-grid,.care-grid,.kit-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.why h2{margin-bottom:18px}
+.why img{width:100%}
+
+.guests{background:var(--ink);color:#e9eefc}
+.guests-grid{gap:0}
+.guests-text{padding:60px 18px 64px}
+.guests h2{color:#fff;margin-bottom:20px}
+.guests .say{font:500 1.6rem/1.35 var(--hand);color:#fff}
+.guests img{width:100%;height:100%;object-fit:cover}
+
+.care{background:var(--petal);padding:76px 0}
+.care h2{margin-bottom:22px;max-width:12ch}
+.care h3{font-size:1.5rem;margin:22px 0 4px}
+.care p{margin:0;max-width:52ch}
+.care-photos{display:grid;grid-template-columns:1fr 1.5fr;gap:10px;align-items:start}
+.care-photos img:last-child{margin-top:56px}
+
+.more{padding:76px 0 70px}
+.more-head{display:grid;gap:8px;margin-bottom:26px}
+.more-photos{display:grid;grid-template-columns:1.55fr 1fr;gap:10px}
+.more-photos img{width:100%;height:100%;object-fit:cover}
+.more-photos .tall{grid-row:1/3;grid-column:2}
+.ig{font-weight:700;overflow-wrap:anywhere}
+
+.kit{background:var(--dahlia);padding:0 0 120px}
+.kit>img{width:100%;height:min(92vw,620px);object-fit:cover;object-position:50% 45%}
+.kit-grid{padding-top:44px}
+.kit h2{margin-bottom:16px}
+form{min-width:0;background:#fff;padding:22px 18px;border:2px solid var(--ink)}
+form label{display:block;font-weight:700;font-size:.97rem;margin-bottom:16px}
+input,textarea{display:block;width:100%;margin-top:4px;min-height:48px;padding:8px 10px;border:1.5px solid #66719b;border-radius:2px;background:#fff;color:var(--ink);font:400 1.0625rem var(--text)}
+textarea{min-height:calc(var(--lh)*4 + 4px);padding:0 10px;line-height:var(--lh);resize:vertical;background:repeating-linear-gradient(#fff 0,#fff calc(var(--lh) - 1.5px),var(--rule) calc(var(--lh) - 1.5px),var(--rule) var(--lh)) local}
+.two{display:grid;grid-template-columns:minmax(0,1fr);gap:0 14px}
+.note{font-size:.95rem}
+.done{display:none;margin-top:14px;padding:12px 14px;background:#e6eefa}
+.done.show{display:block}
+footer{background:var(--ink);color:#dfe6f8;padding:30px 0 112px;font-size:.95rem}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;display:grid;grid-template-columns:1fr 1.45fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:2px solid var(--ink)}
+.bar .btn{width:100%;padding:0 8px}
+
+@media (min-width:640px){.two{grid-template-columns:1fr 1fr}.guests-text{padding-inline:40px}}
+@media (min-width:900px){
+  :root{--lh:46px}
+  .cover{padding:0}
+  .cover-photo{height:clamp(440px,78svh,720px)!important;margin-left:24%}
+  .cover-photo img{object-position:50% 50%}
+  .label{position:absolute;left:max(24px,calc(50% - 620px));bottom:56px;width:500px;margin:0;padding:24px 26px 28px}
+  .label h1{font-size:3.7rem}
+  .label dd{font-size:1.7rem}
+  /* open book: writing on the left page, drawing on the right */
+  .page{flex-direction:row;align-items:center;padding:0 max(32px,calc(50% - 640px)) 0 max(110px,calc(50% - 560px));gap:56px;background-image:linear-gradient(90deg,transparent 78px,var(--margin) 78px,var(--margin) 80px,transparent 80px),repeating-linear-gradient(transparent 0,transparent calc(var(--lh) - 1.5px),var(--rule) calc(var(--lh) - 1.5px),var(--rule) var(--lh))}
+  .lines{flex:0 0 36%;margin:0;align-self:flex-start;padding-top:calc(var(--lh)*4)}
+  .lines p{font-size:2.05rem;top:10px}
+  .drawing{flex:1;width:auto;aspect-ratio:auto;height:min(74svh,620px);margin:0 0 40px}
+  .coin{width:190px;height:190px;left:calc(50% - 95px);top:calc(50% - 95px)}
+  .why-grid{grid-template-columns:1.25fr 1fr;gap:64px;align-items:center}
+  .guests-grid{grid-template-columns:1fr 1fr}
+  .guests-text{padding:90px 60px 90px max(24px,calc(50vw - 560px));align-self:center}
+  .guests .say{font-size:2rem}
+  .guests img{max-height:820px}
+  .care-grid{grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+  .more-head{grid-template-columns:1fr 1fr;gap:64px;align-items:end}
+  .more-photos{grid-template-columns:1.9fr 1fr}
+  .kit{padding-bottom:90px}
+  .kit-grid{grid-template-columns:.8fr 1.2fr;gap:64px;padding-top:64px}
+  form{padding:30px}
+  .bar{left:auto;right:20px;bottom:20px;width:390px;border:2px solid var(--ink)}
+}
+/* phones on their side: writing beside the drawing */
+@media (max-height:480px) and (orientation:landscape){
+  :root{--lh:28px}
+  .page{min-height:0;flex-direction:row;padding-bottom:70px;gap:12px}
+  .lines{flex:0 0 40%;margin:var(--lh) 0 0 40px}
+  .lines p{font-size:1.15rem;top:5px}
+  .drawing{flex:1;width:auto;aspect-ratio:auto;margin:10px 14px 8px 0}
+  .coin{width:90px;height:90px;left:calc(50% - 45px);top:calc(50% - 45px)}
+  .cover-photo{height:48svh}
+}
+@media (prefers-reduced-motion:reduce){
+  .story{height:auto}
+  .page{position:static;height:auto;min-height:0;display:block;padding-bottom:40px}
+  .lines{display:block;padding-top:var(--lh)}
+  .lines p{position:relative;margin-bottom:var(--lh)}
+  .js .lines span{opacity:1;transition:none}
+  .drawing{height:auto;aspect-ratio:4/3}
+}
+</style>
+<noscript><style>.story{height:auto}.page{position:static;height:auto;display:block;padding-bottom:40px}.lines{display:block}.lines p{margin-bottom:var(--lh)}.drawing{height:auto;aspect-ratio:4/3}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip">A website idea made by <strong>Lampbound Studio</strong> for Jess Bernstone. Not her official site.</div>
+
+<main id="main">
+<header class="cover" id="cover">
+  <div class="cover-photo"><img id="cover-img" src="img/laugh.jpg" width="1000" height="667" fetchpriority="high" alt="Jess laughing between a couple as they hold hands, beside an arbour of orange dahlias and purple roses"></div>
+  <div class="label" id="label">
+    <dl>
+      <dt>Name</dt><dd><h1>Jess Bernstone</h1></dd>
+      <dt>Subject</dt><dd>Marriage celebrant</dd>
+      <dt>Where</dt><dd>Toowoomba and SEQ</dd>
+    </dl>
+  </div>
+</header>
+
+<section class="story" id="story" aria-label="How it started">
+  <div class="page">
+    <div class="lines" id="lines">
+      <p>When I was in primary school, friends in my class would pay me 50 cents to write about their dreams for the future.</p>
+      <p>I would include drawings of them on their wedding day, with lots of very extravagant clothing.</p>
+      <p>Looking back, maybe it was a sign.</p>
+      <p>I became a registered celebrant in 2023. That's me in the middle.</p>
+    </div>
+    <div class="drawing" id="drawing">
+      <img id="photo" src="img/drawn.jpg" width="1080" height="720" alt="Jess in a lilac dress, smiling, as a couple hold hands in front of her under a big tree">
+      <canvas id="cv" aria-hidden="true"></canvas>
+      <svg class="coin" id="coin" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+        <path d="M37 3h26l22 13 13 22v24L85 84 63 97H37L15 84 2 62V38l13-22z" fill="#d5dbe6" stroke="#1d2b5e" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M39 11h22l18 11 11 18v20L79 78 61 89H39L21 78 10 60V40l11-18z" fill="none" stroke="#1d2b5e" stroke-width="1.5" stroke-linejoin="round"/>
+        <text x="50" y="59" text-anchor="middle" font-family="Edu QLD Beginner,cursive" font-weight="700" font-size="40" fill="#1d2b5e">50</text>
+        <text x="50" y="76" text-anchor="middle" font-family="Edu QLD Beginner,cursive" font-weight="700" font-size="15" fill="#1d2b5e">cents</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="why" aria-labelledby="why-h">
+  <div class="wrap why-grid">
+    <img src="img/listen.jpg" width="1200" height="1008" loading="lazy" alt="Jess with her hand on an older woman's shoulder, the two smiling at each other as a man beside them leans in">
+    <div>
+      <h2 id="why-h">I was the guest asking all the questions</h2>
+      <p>At every event I went to, I found myself sidling up to the celebrant and peppering them with questions about their job. I thought it looked like the best job in the world.</p>
+      <p>I'm happiest talking to people, or writing. I think we all crave real stories, especially about the people we love most.</p>
+    </div>
+  </div>
+</section>
+
+<section class="guests" aria-labelledby="guests-h">
+  <div class="guests-grid">
+    <div class="guests-text">
+      <h2 id="guests-h">What guests tell me afterwards</h2>
+      <p class="say">That I kept them engaged, included the crowd, and kept my couple present and calm.</p>
+      <p>By day I'm a teacher aide, so I'm very comfortable leading people. I keep my ceremonies warm and conversational.</p>
+    </div>
+    <img src="img/paddock.jpg" width="1002" height="1195" loading="lazy" alt="Jess speaking into a microphone in front of a dry paddock, with a couple either side of her and their dog looking up at her">
+  </div>
+</section>
+
+<section class="care" aria-labelledby="care-h">
+  <div class="wrap care-grid">
+    <div>
+      <h2 id="care-h">Firmly in your corner</h2>
+      <h3>Your story</h3><p>I listen, I notice the little things, and I work hard on a ceremony you'll love.</p>
+      <h3>Your paperwork</h3><p>I'm organised, and I keep the legal side as easy for you as I can.</p>
+      <h3>Your town</h3><p>I've lived and worked in Toowoomba my whole life. I love working with the venues and vendors on our doorstep.</p>
+    </div>
+    <div class="care-photos">
+      <img src="img/hug.jpg" width="1024" height="1536" loading="lazy" alt="Jess in a floral dress hugging a bride on the grass">
+      <img src="img/signing.jpg" width="1170" height="752" loading="lazy" alt="Jess holding a blue folder beside a couple sitting at a timber table with the papers and two glasses">
+    </div>
+  </div>
+</section>
+
+<section class="more" aria-labelledby="more-h">
+  <div class="wrap">
+    <div class="more-head">
+      <h2 id="more-h">Chapels, hilltops and paddocks</h2>
+      <p>My latest ceremonies, my couples' stories and my post-ceremony car chats are on Instagram at <a class="ig" href="https://www.instagram.com/jessbernstonecelebrant/" rel="noopener">@jessbernstonecelebrant</a>.</p>
+    </div>
+    <div class="more-photos">
+      <img src="img/chapel.jpg" width="1300" height="867" loading="lazy" alt="Jess marrying a couple on a timber stage in a white chapel, a small child beside them">
+      <img class="tall" src="img/arbour.jpg" width="900" height="1415" loading="lazy" alt="Jess with a couple holding hands under a draped timber arbour, the bride in a ruffled dress">
+      <img src="img/ribbons.jpg" width="1300" height="867" loading="lazy" alt="Jess tying ribbons round a couple's hands, with hills behind them">
+    </div>
+  </div>
+</section>
+
+<section class="kit" id="kit" aria-labelledby="kit-h">
+  <img src="img/chairs.jpg" width="1300" height="1187" loading="lazy" alt="Jess waiting under a white diamond arbour with bright flowers, between rows of empty chairs">
+  <div class="wrap kit-grid">
+    <div>
+      <h2 id="kit-h">Ask for my Wedding Kit</h2>
+      <p>It has my package pricing and more about how I work. Tell me a little about the two of you and I'll email it over.</p>
+      <p>Rather talk? Call me on <a href="tel:0400145604">0400 145 604</a>.</p>
+      <p class="note">This is a preview, so the form doesn't send anything.</p>
+    </div>
+    <form id="kit-form">
+      <div class="two">
+        <label>Your names<input name="names" autocomplete="name"></label>
+        <label>Email<input name="email" type="email" autocomplete="email"></label>
+      </div>
+      <div class="two">
+        <label>Wedding date, if you have one<input name="date" type="date"></label>
+        <label>Where<input name="where"></label>
+      </div>
+      <label>Your story so far<textarea name="story"></textarea></label>
+      <button class="btn" type="button" id="send">Send me the Wedding Kit</button>
+      <div class="done" id="done" role="status" tabindex="-1">Preview only: nothing was sent. On the finished site this goes straight to Jess. To reach her today, call <a href="tel:0400145604">0400 145 604</a>.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p><strong>A preview made by Lampbound Studio for Jess Bernstone.</strong> Not affiliated, not live.</p>
+  <p>Words are adapted from Jess's Alliance of Celebrants Queensland profile, and the photos come from the same page. The pencil drawing is Lampbound's, traced from one of those photos.</p>
+</div></footer>
+
+<div class="bar"><a class="btn alt" href="tel:0400145604">Call Jess</a><a class="btn" href="#kit">Get the Wedding Kit</a></div>
+
+<script>
+(function(){
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var story=document.getElementById('story'), box=document.getElementById('drawing'), cv=document.getElementById('cv'), photo=document.getElementById('photo');
+  var coin=document.getElementById('coin'), coverImg=document.getElementById('cover-img'), label=document.getElementById('label'), cover=document.getElementById('cover');
+  var paras=[].slice.call(document.querySelectorAll('#lines p'));
+  var ctx=cv.getContext('2d'), mask=document.createElement('canvas'), mx=mask.getContext('2d');
+  function clamp(x){return Math.min(1,Math.max(0,x))}
+  function part(p,a,b){return clamp((p-a)/(b-a))}
+  function ease(t){return t*t*(3-2*t)}
+
+  // Every line is in the photo's own pixels (1080 x 720), traced from the people in it.
+  var INK='#33406f';
+  var LINES=[
+    // bride
+    'M228 182C224 150 290 138 345 166C356 180 346 188 334 182',
+    'M228 182C242 212 218 262 228 300C250 318 290 316 306 304C322 280 300 250 311 215C316 196 328 190 340 182',
+    'M342 184C353 196 350 210 352 221L362 237L351 245C356 252 354 258 350 262C350 286 330 292 306 292',
+    'M330 218q8-6 14 0','M336 258q9 5 15-4',
+    'M306 292C300 310 312 322 326 336C350 360 376 410 386 470',
+    'M244 318C226 360 231 420 233 460C221 490 220 512 233 540L346 541',
+    'M233 540C226 600 206 660 200 730','M346 541C363 590 366 660 365 730',
+    'M330 350C380 450 430 512 500 546','M248 330C240 420 292 522 360 590C400 640 450 652 470 630C486 614 497 590 500 558',
+    'M240 168C206 170 196 200 181 260C156 370 120 500 58 730','M232 240C216 330 190 460 98 730',
+    // groom
+    'M703 106C720 84 792 78 842 100C856 132 849 182 835 226','M703 106L713 126C742 108 768 112 760 150L778 166',
+    'M712 126C706 150 713 166 706 185L700 206L712 212L709 224L718 236C716 256 730 264 757 264',
+    'M776 162C796 150 804 166 796 190C791 206 781 206 778 198','M722 168q8-6 15 0','M716 226q9 3 16-5',
+    'M757 266L838 228L838 240L790 282C765 322 735 380 697 420','M757 268L766 300L722 386','M750 270L770 296L752 298L768 268Z',
+    'M838 232C872 255 900 290 906 350C906 450 890 560 888 730','M697 420C701 460 698 490 690 512L618 552L632 592L646 622',
+    'M646 640C682 652 694 640 722 625C762 600 812 560 842 470','M690 644L689 730',
+    // hands
+    'M538 545C570 538 600 545 618 552','M540 618C570 652 620 640 646 616','M500 556L545 555C566 566 566 600 555 612L500 612',
+    // Jess
+    'M497 346C464 332 490 290 495 265C500 222 570 208 581 265C590 300 622 330 590 353',
+    'M505 262C500 290 510 326 540 331C571 326 578 296 572 262C560 232 516 234 505 262Z',
+    'M517 276q7-7 13 0','M547 276q7-7 13 0','M521 299C530 318 550 318 559 299Z','M526 331L520 348','M560 330L566 346',
+    'M487 350L490 396L586 396L588 348','M487 350C450 334 420 360 405 400C384 440 380 462 400 490C420 506 440 498 446 488L476 480C478 450 480 430 490 396',
+    'M588 348C626 334 650 360 666 400C696 440 702 480 690 502C664 522 640 516 630 510L591 490C591 450 592 430 586 396',
+    'M502 451L588 440L590 478L506 496Z','M446 490L482 488C500 480 526 500 520 520C500 526 486 520 478 516L446 512',
+    'M478 520L622 520','M430 642C416 680 406 700 401 730','M656 612C666 650 678 700 681 730','M424 652q20 12 40 2t40 2 40-1 40 0 40-2 40-4'
+  ];
+  // the extravagant clothing, and the sort of thing that ends up in the sky
+  var EXTRA=[
+    ['M236 152L228 92L258 122L284 74L308 122L340 88L336 152Z','#e2a100'],['M284 66a7 7 0 1 0 .1 0','#d8434e'],['M228 84a6 6 0 1 0 .1 0','#3b82c4'],['M340 80a6 6 0 1 0 .1 0','#3b82c4'],
+    ['M690 108C740 96 800 92 866 102','#33406f'],['M718 100L708 8L830 4L840 96','#33406f'],['M716 78C750 70 800 68 838 74','#d8434e'],
+    ['M540 72a34 34 0 1 0 .1 0','#e2a100'],['M540 58V38M580 72l16-14M594 106h22M580 142l14 14M500 72l-16-14M486 106h-22M500 142l-14 14','#e2a100'],
+    ['M430 214C404 196 412 172 424 176C430 178 430 184 430 188C430 184 432 178 438 176C450 172 456 196 430 214Z','#d8434e'],
+    ['M646 214C620 196 628 172 640 176C646 178 646 184 646 188C646 184 648 178 654 176C666 172 672 196 646 214Z','#d8434e'],
+    ['M262 580q14 14 28 0t28 0 28 0M252 624q16 14 32 0t32 0 34 0M240 670q18 14 38 0t38 0 40 0','#e86a9a'],
+    ['M790 420a5 5 0 1 0 .1 0M794 468a5 5 0 1 0 .1 0M782 372a5 5 0 1 0 .1 0','#e2a100']
+  ];
+  // what gets coloured in, in order
+  var FILL=[
+    ['M-10-10H1090V730H-10ZM58 730C120 500 156 370 181 260C196 200 206 170 240 168C236 140 320 148 345 166L352 221L362 237L351 250C350 286 330 292 306 292C300 310 312 322 326 336C350 360 376 410 386 470C384 440 395 420 405 400C420 360 450 334 487 350C464 332 490 290 495 265C500 222 570 208 581 265C590 300 622 330 590 350C626 334 650 360 666 400L690 450L697 420C722 386 750 320 766 300L757 264C730 264 716 256 718 236L700 206L713 126L703 106C720 84 792 78 842 100C856 132 849 182 838 232C872 255 900 290 906 350C906 450 890 560 888 730Z','#79ad5b',13,30],
+    ['M228 182C224 150 290 138 345 166C330 190 316 196 311 215C300 250 322 280 306 304C290 316 250 318 228 300C218 262 242 212 228 182Z','#f0c53f',8,70],
+    ['M703 106C720 84 792 78 842 100C856 132 849 182 835 210L800 180L760 150C768 112 742 108 713 126Z','#8a5a3a',8,60],
+    ['M497 346C464 332 490 290 495 265C500 222 570 208 581 265C590 300 622 330 590 353L572 320V262C560 232 516 234 505 262V320Z','#6d4630',8,80],
+    ['M838 232C872 255 900 290 906 350C906 450 890 560 888 730H689L690 644C682 652 660 648 646 640L618 552L690 512C698 490 701 460 697 420C735 380 765 322 790 282Z','#2f56a3',9,55],
+    ['M487 350C450 334 420 360 405 400C384 440 380 462 400 490C420 506 440 498 446 488H630C640 516 664 522 690 502C702 480 696 440 666 400C650 360 626 334 588 348L586 396H490ZM478 520H622L656 612L681 730H401L430 642L500 612Z','#b9a3e0',9,40],
+    ['M240 168C206 170 196 200 181 260C156 370 120 500 58 730H98C190 460 216 330 232 240Z','#bcdcf2',10,75]
+  ];
+  var NS='http://www.w3.org/2000/svg';
+  function len(d){var e=document.createElementNS(NS,'path');e.setAttribute('d',d);return e.getTotalLength()}
+  function tip(d){var e=document.createElementNS(NS,'path');e.setAttribute('d',d);return e}
+  LINES=LINES.map(function(d){return{p:new Path2D(d),e:tip(d),l:len(d),c:INK}});
+  EXTRA=EXTRA.map(function(a){return{p:new Path2D(a[0]),e:tip(a[0]),l:len(a[0]),c:a[1]}});
+  function total(a){return a.reduce(function(s,o){return s+o.l},0)}
+  var LT=total(LINES), ET=total(EXTRA);
+  // a pencil going back and forth: one long zigzag over a box, at an angle
+  function zig(x,y,w,h,gap,deg){
+    var r=deg*Math.PI/180, c=Math.cos(r), s=Math.sin(r), R=Math.hypot(w,h)/2, cx=x+w/2, cy=y+h/2, pts=[], k=0, L=0;
+    for(var v=-R;v<=R;v+=gap){
+      var j=((k*37)%11-5)*gap*0.05, a=(k%2?1:-1)*R;
+      pts.push([cx+a*c-(v+j)*s, cy+a*s+(v+j)*c]); k++;
+    }
+    var p=new Path2D(); pts.forEach(function(q,i){if(i){p.lineTo(q[0],q[1]);L+=Math.hypot(q[0]-pts[i-1][0],q[1]-pts[i-1][1])}else p.moveTo(q[0],q[1])});
+    return{p:p,l:L,pts:pts};
+  }
+  FILL=FILL.map(function(f){
+    var e=tip(f[0]), n=60, L=e.getTotalLength(), a=[1e9,1e9,-1e9,-1e9];
+    for(var i=0;i<=n;i++){var q=e.getPointAtLength(L*i/n);a=[Math.min(a[0],q.x),Math.min(a[1],q.y),Math.max(a[2],q.x),Math.max(a[3],q.y)]}
+    return{clip:new Path2D(f[0]),c:f[1],w:f[2],z:zig(a[0],a[1],a[2]-a[0],a[3]-a[1],f[2]*0.86,f[3]),area:Math.sqrt((a[2]-a[0])*(a[3]-a[1]))};
+  });
+  var FT=FILL.reduce(function(s,f){return s+f.area},0);
+
+  var V={}, wide, last=-1;
+  function size(){
+    var r=box.getBoundingClientRect(), d=Math.min(2,window.devicePixelRatio||1);
+    if(!r.width||!r.height)return;
+    cv.width=mask.width=Math.round(r.width*d); cv.height=mask.height=Math.round(r.height*d);
+    var s=Math.max(cv.width/1080,cv.height/720);
+    V={s:s,x:(cv.width-1080*s)/2,y:(cv.height-720*s)/2};
+    // keep the three of them in the middle of a tall crop
+    V.x=Math.min(0,Math.max(cv.width-1080*s,cv.width/2-548*s));
+    var vx=-V.x/s, vw=cv.width/s;
+    wide=zig(vx,-V.y/s,vw,cv.height/s,34,-38);
+    last=-1; frame();
+  }
+  function along(set,tot,t,g,w){
+    var go=t*tot, at=null;
+    for(var i=0;i<set.length&&go>0;i++){
+      var o=set[i], k=Math.min(o.l,go); go-=o.l;
+      g.strokeStyle=o.c; g.setLineDash([k,o.l+9]); g.lineWidth=w; g.globalAlpha=.9; g.stroke(o.p);
+      g.save(); g.translate(1.3,.9); g.lineWidth=w*.45; g.globalAlpha=.5; g.stroke(o.p); g.restore();
+      if(go<=0){var q=o.e.getPointAtLength(k);at=[q.x,q.y,o.c]}
+    }
+    g.setLineDash([]); g.globalAlpha=1; return at;
+  }
+  function tipOf(z,k){
+    for(var i=1;i<z.pts.length;i++){var a=z.pts[i-1],b=z.pts[i],l=Math.hypot(b[0]-a[0],b[1]-a[1]);if(k<=l)return[a[0]+(b[0]-a[0])*k/l,a[1]+(b[1]-a[1])*k/l];k-=l}
+    return z.pts[z.pts.length-1];
+  }
+  function pencil(g,at){
+    if(!at)return;
+    var k=cv.width/V.s/1080*1.25+.35;
+    g.save(); g.translate(at[0],at[1]); g.rotate(-.72); g.scale(k,k); g.lineJoin='round'; g.strokeStyle='#1d2b5e'; g.lineWidth=2.5;
+    g.beginPath(); g.moveTo(0,0); g.lineTo(34,-11); g.lineTo(34,11); g.closePath(); g.fillStyle='#f3d9b5'; g.fill(); g.stroke();
+    g.beginPath(); g.moveTo(0,0); g.lineTo(13,-4.2); g.lineTo(13,4.2); g.closePath(); g.fillStyle=at[2]; g.fill();
+    g.fillStyle=at[2]; g.fillRect(34,-11,190,22); g.strokeRect(34,-11,190,22);
+    g.beginPath(); g.moveTo(34,-3.5); g.lineTo(224,-3.5); g.globalAlpha=.4; g.stroke();
+    g.restore();
+  }
+  function draw(p){
+    if(!V.s)return;
+    var g=ctx, W=cv.width, H=cv.height, at=null;
+    g.setTransform(1,0,0,1,0,0); g.clearRect(0,0,W,H);
+    var a=part(p,.13,.36), b=part(p,.34,.46), c=part(p,.47,.66), d=ease(part(p,.70,.92));
+    g.setTransform(V.s,0,0,V.s,V.x,V.y); g.lineCap='round'; g.lineJoin='round';
+    if(d<1){
+      // colouring goes under the pencil lines
+      var go=c*FT;
+      for(var i=0;i<FILL.length&&go>0;i++){
+        var f=FILL[i], t=Math.min(1,go/f.area); go-=f.area;
+        g.save(); g.clip(f.clip,i?'nonzero':'evenodd'); g.strokeStyle=f.c; g.globalAlpha=.82; g.lineWidth=f.w; g.setLineDash([f.z.l*t,f.z.l+9]); g.stroke(f.z.p); g.restore();
+        if(t<1){var q=tipOf(f.z,f.z.l*t);at=[q[0],q[1],f.c]}
+      }
+      g.setLineDash([]);
+      var l=along(LINES,LT,a,g,3.6); if(a>0&&a<1&&l)at=l;
+      l=along(EXTRA,ET,b,g,3.8); if(b>0&&b<1&&l)at=l;
+    }
+    if(d>0){
+      if(d>=1){g.drawImage(photo,0,0,1080,720)}
+      else{
+        mx.setTransform(1,0,0,1,0,0); mx.globalCompositeOperation='source-over'; mx.clearRect(0,0,W,H);
+        mx.setTransform(V.s,0,0,V.s,V.x,V.y); mx.lineCap=mx.lineJoin='round'; mx.lineWidth=44; mx.setLineDash([wide.l*d,wide.l+9]); mx.stroke(wide.p);
+        mx.globalCompositeOperation='source-in'; mx.drawImage(photo,0,0,1080,720);
+        g.setTransform(1,0,0,1,0,0); g.drawImage(mask,0,0); g.setTransform(V.s,0,0,V.s,V.x,V.y);
+        var q2=tipOf(wide,wide.l*d); at=[q2[0],q2[1],'#f57c45'];
+      }
+    }
+    pencil(g,at);
+  }
+
+  // the writing: split into words so it goes down at the reader's pace
+  paras.forEach(function(p){
+    var w=p.textContent.split(' '); p.textContent='';
+    w.forEach(function(x,i){var s=document.createElement('span');s.textContent=x+(i<w.length-1?' ':'');p.appendChild(s)});
+  });
+  var WHEN=[[-.06,.06,.2],[.2,.3,.47],[.47,.52,.72],[.72,.80,2]];
+  function write(p){
+    paras.forEach(function(el,i){
+      var w=WHEN[i], on=p>=w[0]&&p<w[2], n=on?Math.ceil(part(p,w[0],w[1])*el.children.length):0;
+      for(var k=0;k<el.children.length;k++)el.children[k].classList.toggle('on',k<n);
+    });
+  }
+  function frame(){
+    tick=false;
+    var vh=window.innerHeight, live=!still.matches;
+    box.classList.toggle('live',live&&photo.complete&&photo.naturalWidth>0);
+    if(!live){coverImg.style.transform=label.style.transform='';return}
+    var cr=cover.getBoundingClientRect(), o=clamp(-cr.top/cr.height);
+    coverImg.style.transform='translateY('+(-o*10)+'%)'; label.style.transform='translateY('+(-o*46).toFixed(1)+'px) rotate('+(-1.4-o*2).toFixed(2)+'deg)';
+    var r=story.getBoundingClientRect(), p=clamp(-r.top/(r.height-vh));
+    // the coin arrives while the first line is still being written
+    var c=ease(part(-r.top/vh,-.45,.12)), away=ease(part(p,.09,.15));
+    coin.style.transform='translate('+((1-c)*-110+away*260).toFixed(1)+'px,'+((1-c)*-300).toFixed(1)+'px) rotate('+((1-c)*-400+12+away*200).toFixed(1)+'deg)';
+    coin.style.opacity=1-away*away;
+    if(Math.abs(p-last)>.0002){last=p;write(p);draw(p)}
+  }
+  var tick=false; function req(){if(!tick){tick=true;requestAnimationFrame(frame)}}
+  window.addEventListener('scroll',req,{passive:true});
+  var rt; function re(){clearTimeout(rt);rt=setTimeout(size,80)}
+  window.addEventListener('resize',re); photo.addEventListener('load',function(){frame();size()});
+  if(window.ResizeObserver)new ResizeObserver(re).observe(box);
+  if(still.addEventListener)still.addEventListener('change',size);
+  frame(); size();
+
+  var send=document.getElementById('send'), done=document.getElementById('done');
+  send.addEventListener('click',function(){done.classList.add('show');done.focus()});
+})();
+</script>
+</body>
+</html>
