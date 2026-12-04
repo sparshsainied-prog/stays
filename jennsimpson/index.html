@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<script>try{if(document.createElement("canvas").getContext("2d"))document.documentElement.className="js"}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Jenn Simpson, marriage celebrant in Perth (preview)</title>
+<meta name="description" content="A website idea made by Lampbound Studio for Jenn Simpson, marriage celebrant. Not her official site.">
+<meta property="og:title" content="Jenn Simpson, marriage celebrant">
+<meta property="og:description" content="A website idea made by Lampbound Studio for Jenn Simpson. Not her official site.">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/jennsimpson/img/og.jpg">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/jennsimpson/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f5c6cf'/%3E%3Cpath d='M11 5 3 10l3 6 3-1v13h14V15l3 1 3-6-8-5c-1 4-9 4-10 0z' fill='%231b1a24'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courgette&family=Mulish:wght@400;700&family=Playpen+Sans:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tee:#1b1a24; --pink:#f5c6cf; --white:#fffafa; --plum:#4d142c; --rust:#b04f2c; --soft:#d9d3dc;
+  --print:"Playpen Sans","Comic Sans MS",cursive; --script:"Courgette",cursive; --text:"Mulish",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--tee);font:400 1.125rem/1.55 var(--text);overflow-x:clip;overflow-wrap:break-word}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--print);font-weight:500;text-transform:uppercase;line-height:1;text-wrap:balance}
+h2{font-size:min(9.4vw,3.7rem)}
+p{text-wrap:pretty}
+p+p{margin-top:1em}
+.wrap{width:min(100% - 40px,1120px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--tee);padding:12px 16px;z-index:20}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--tee);outline-offset:2px;box-shadow:0 0 0 6px #fff}
+.strip{background:var(--tee);color:var(--soft);font-size:.95rem;line-height:1.35;padding:8px 16px;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:8px;border:2px solid var(--tee);background:var(--tee);color:#fff;font:700 1.0625rem/1.1 var(--text);text-decoration:none;text-align:center;cursor:pointer}
+.btn:hover{background:var(--plum);border-color:var(--plum)}
+.btn.alt{background:transparent;color:var(--tee)}
+.btn.alt:hover{background:var(--tee);color:#fff}
+
+.name{background:var(--pink);padding:26px 0 24px}
+.name h1{font-size:min(13.6vw,7.6rem);line-height:.95}
+.name p{font:400 min(6.4vw,2.2rem)/1.2 var(--script);margin-top:10px}
+
+/* The T-shirt: one photo, close on the print, then pulled back */
+.tee{background:var(--tee);color:#fff;position:relative}
+.caps{padding:32px 20px 44px;display:grid;gap:30px}
+.cap h2{font:400 1.9rem/1.15 var(--script);text-transform:none;color:#fff}
+.cap h2 b{display:block;font:500 min(8.4vw,2.7rem)/1.05 var(--print);text-transform:uppercase;color:var(--pink)}
+.cap p{margin-top:10px;max-width:36ch;font-size:1.1875rem;line-height:1.4}
+#cv{display:none}
+@media (prefers-reduced-motion:no-preference) and (min-height:521px){
+  .js .tee{height:600svh}
+  .js .stage{position:sticky;top:0;height:100svh;overflow:hidden}
+  .js #cv{display:block;position:absolute;inset:0;width:100%;height:100%}
+  .js .still{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+  .js .caps{position:absolute;left:0;right:0;bottom:calc(86px + env(safe-area-inset-bottom));padding:0 20px;gap:0}
+  .js .cap{grid-area:1/1;align-self:end;opacity:0}
+  .js .cap h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
+
+.about{padding:76px 0}
+.about-grid{display:grid;gap:32px}
+.about-grid>*,.kinds-grid>*,.enq-grid>*,.two>*{min-width:0}
+.about blockquote{margin:22px 0 0;font-size:1.25rem;line-height:1.5}
+.about img{width:100%;max-width:560px;border-radius:8px}
+.river{display:grid;background:var(--plum);color:#fff}
+.river img{width:100%;height:min(118vw,78svh);object-fit:cover;object-position:50% 62%}
+.river div{padding:36px 20px 60px}
+.river p{margin-top:16px;max-width:38ch;font-size:1.1875rem}
+.kinds{padding:76px 0}
+.kinds-grid{display:grid;gap:36px}
+.kinds dl{margin:26px 0 0}
+.kinds dt{font:400 min(1.75rem,9vw)/1.15 var(--script);padding-top:18px;border-top:2px solid var(--tee)}
+.kinds dd{margin:6px 0 20px;max-width:48ch}
+.kinds img{width:100%;border-radius:8px}
+.said{background:var(--pink);padding:70px 0}
+.said blockquote{margin:0;font:400 min(6.9vw,2.7rem)/1.28 var(--script);max-width:22em;text-wrap:balance}
+.said p{margin-top:20px}
+.enq{padding:76px 0}
+.enq-grid{display:grid;gap:30px}
+.enq h2+p{margin-top:18px}
+.shirt{display:block;width:min(100%,430px);margin:0 auto 22px}
+.f{display:block;font-weight:700;margin-bottom:16px}
+.f small{display:block;font-weight:400;font-size:1rem}
+.f input,.f textarea,.f select{display:block;width:100%;margin-top:6px;min-height:50px;padding:10px 12px;border:1.5px solid var(--tee);border-radius:8px;background:#fff;color:var(--tee);font:400 1.125rem var(--text)}
+.f textarea{min-height:110px;resize:vertical}
+.two{display:grid;gap:0 16px}
+.nb{white-space:nowrap}
+.pn{margin-bottom:14px}
+.done{display:none;margin-top:16px;padding:14px;background:var(--pink)}
+.done.show{display:block}
+footer{background:var(--tee);color:var(--soft);padding:32px 0 116px;font-size:1rem}
+footer p+p{margin-top:.5em}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--pink)}
+.bar .btn{padding:0 6px;font-size:min(1.0625rem,5vw)}
+
+@media (min-width:640px){.two{grid-template-columns:1fr 1fr}}
+@media (min-width:960px){
+  .name{padding:34px 0 30px}
+  .name .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 36px}
+  .name p{margin:0}
+  .tee .still{width:62%;margin-left:auto}
+  .caps{padding:60px 40px;grid-template-columns:repeat(2,1fr)}
+  .about,.kinds,.enq{padding:120px 0}
+  .about-grid{grid-template-columns:1.15fr .85fr;gap:80px;align-items:center}
+  .river{grid-template-columns:1.2fr 1fr;align-items:center}
+  .river img{height:min(92svh,900px)}
+  .river div{padding:60px}
+  .kinds-grid{grid-template-columns:1.1fr .9fr;gap:80px;align-items:start}
+  .said{padding:110px 0}
+  .enq-grid{grid-template-columns:1fr 1.1fr;gap:80px;align-items:start}
+  .bar{left:auto;right:20px;bottom:20px;width:400px;padding:10px;border-radius:14px;border:2px solid var(--tee)}
+}
+@media (min-width:960px) and (prefers-reduced-motion:no-preference) and (min-height:521px){
+  .js .caps{left:max(40px,calc((100vw - 1240px)/2));right:auto;width:min(29vw,400px);bottom:auto;top:50%;transform:translateY(-50%);padding:0;grid-template-columns:1fr}
+  .js .cap{align-self:center}
+  .js .cap p{margin:0;font:400 min(2.5vw,2.3rem)/1.25 var(--script)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<div class="strip">A website idea made by Lampbound Studio for Jenn Simpson. Not her official site.</div>
+<main>
+<header class="name"><div class="wrap">
+  <h1>Jenn Simpson</h1>
+  <p>marriage celebrant in Perth</p>
+</div></header>
+
+<section class="tee" id="tee" aria-label="Jenn’s T-shirt">
+  <div class="stage">
+    <canvas id="cv" aria-hidden="true"></canvas>
+    <img class="still" id="group" src="img/group.jpg" width="2211" height="1432" alt="Jenn in a black T-shirt printed with I’m the marriage celebrant for these weirdos, beside a couple and their bridesmaid, who are in printed T-shirts too" fetchpriority="high">
+    <div class="caps">
+      <div class="cap"><h2>I’m the marriage celebrant <b>for these two</b></h2><p>Legals only? It takes the pair of you, Jenn and two witnesses over 18.</p></div>
+      <div class="cap"><h2>I’m the marriage celebrant <b>for these runaways</b></h2><p>If you’re eloping, she does those as well, and she sorts the paperwork.</p></div>
+      <div class="cap"><h2>I’m the marriage celebrant <b>for these old hands</b></h2><p>Already married? Jenn does vow renewals.</p></div>
+      <div class="cap"><h2>I’m the marriage celebrant <b>for these weirdos</b></h2><p>This one’s real. Jenn wore it for this couple, and their bridesmaid had her own.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about" aria-labelledby="about-h">
+  <div class="wrap about-grid">
+    <div>
+      <h2 id="about-h">She’ll have you smiling</h2>
+      <blockquote>“Being a celebrant genuinely lights me up. Helping couples smile their way through their big moment is my favourite thing.”</blockquote>
+      <p style="margin-top:1em">Jenn has been writing ceremonies for more than six years. Her background is in human resources, public speaking and developing training. On her days off she’s with family and friends, at the gym or out on her motorbike.</p>
+    </div>
+    <img src="img/jenn.jpg" width="1000" height="1000" alt="Jenn smiling, close up, in front of timber blinds" loading="lazy">
+  </div>
+</section>
+
+<section class="river" aria-labelledby="river-h">
+  <img src="img/river.jpg" width="1320" height="1710" alt="Jenn in purple, reading to a couple holding hands under a draped arch beside the water" loading="lazy">
+  <div>
+    <h2 id="river-h">Anywhere safe and permitted</h2>
+    <p>That covers parks, beaches, homes and venues across the Perth metropolitan area. Jenn can tell you if your spot needs a permit.</p>
+    <p>She brings the PA, the microphones and everything for the signing.</p>
+  </div>
+</section>
+
+<section class="kinds" aria-labelledby="kinds-h">
+  <div class="wrap kinds-grid">
+    <div>
+      <h2 id="kinds-h">How much ceremony do you want?</h2>
+      <dl>
+        <dt>Legals only</dt><dd>The words the law asks for, the signing and your two witnesses.</dd>
+        <dt>Elopement</dt><dd>A small ceremony, kept simple.</dd>
+        <dt>Full personalised ceremony</dt><dd>A script written from your own story. Add readings, music, rituals or family. Jenn can help with your vows, or give you examples to start from.</dd>
+      </dl>
+      <p>Jenn quotes for each one, because travel, rehearsal and preparation change the price. Her premium packages include a full rehearsal and registering the marriage.</p>
+      <p>The Notice of Intended Marriage has to reach her at least a month before the day. She’ll go through it with you.</p>
+    </div>
+    <img src="img/signing.jpg" width="1320" height="1150" alt="A couple signing at a white table by the water, with Jenn standing beside them" loading="lazy">
+  </div>
+</section>
+
+<section class="said" aria-label="What a couple said">
+  <div class="wrap">
+    <blockquote>“Her calm, professional nature is exactly what you need to make sure your day goes as smooth as possible.”</blockquote>
+    <p>A couple Jenn married, on <a href="https://www.easyweddings.com.au/MarriageCelebrant/Perth/JenniferSimpson/" rel="noopener">her Easy Weddings listing</a></p>
+  </div>
+</section>
+
+<section class="enq" id="enquire" aria-labelledby="enq-h">
+  <div class="wrap enq-grid">
+    <div>
+      <h2 id="enq-h">What would your <span class="nb">T-shirt</span> say?</h2>
+      <p>Finish the print if you like, then tell Jenn the rest. You can also call her on <a href="tel:+61403885593">0403 885 593</a> or message <a href="https://www.instagram.com/jennsimpsonmarriagecelebrant" rel="noopener">@jennsimpson&#8203;marriage&#8203;celebrant</a>.</p>
+    </div>
+    <form id="enq-form" novalidate>
+      <svg class="shirt" viewBox="0 0 430 330" role="img" aria-labelledby="shirt-t"><title id="shirt-t">Your T-shirt</title>
+        <path d="M150 14 60 46 8 128l62 40 26-30v180h238V138l26 30 62-40-52-82-90-32c-14 44-116 44-130 0z" fill="#1b1a24" stroke="#1b1a24" stroke-width="10" stroke-linejoin="round"/>
+        <g text-anchor="middle" fill="#fff"><text x="215" y="118" font-family="Courgette" font-size="27">I’m the</text>
+        <g fill="#f5c6cf" font-family="Playpen Sans" font-weight="500" font-size="33"><text x="215" y="155">MARRIAGE</text><text x="215" y="192">CELEBRANT</text></g>
+        <text x="215" y="226" font-family="Courgette" font-size="27">for these</text><text id="word" x="215" y="262" font-family="Courgette" font-size="31">lovebirds</text></g></svg>
+      <label class="f">I’m the marriage celebrant for these…<input id="tw" name="tshirt" maxlength="18" autocomplete="off" placeholder="lovebirds"></label>
+      <div class="two">
+        <label class="f">Your names<input name="names" autocomplete="name"></label>
+        <label class="f">Phone or email<input name="contact"></label>
+      </div>
+      <div class="two">
+        <label class="f">Date, if you have one<input name="date" type="date"></label>
+        <label class="f">Kind of ceremony<select name="kind"><option>Not sure yet</option><option>Legals only</option><option>Elopement</option><option>Full personalised</option><option>Vow renewal</option></select></label>
+      </div>
+      <label class="f">Where, and anything else she should know<textarea name="msg"></textarea></label>
+      <p class="pn">This is a preview, so the form doesn’t send anything.</p>
+      <button class="btn" type="button" id="send">Send to Jenn</button>
+      <div class="done" id="done" role="status" tabindex="-1">Preview only, so nothing was sent. On the finished site this goes straight to Jenn.</div>
+    </form>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <p>A preview made by Lampbound Studio for Jenn Simpson. Not affiliated, not live.</p>
+  <p>Photos and facts come from her <a href="https://www.easyweddings.com.au/MarriageCelebrant/Perth/JenniferSimpson/" rel="noopener">Easy Weddings listing</a> and <a href="https://www.afcc.com.au/celebrant/jennifer-simpson/" rel="noopener">AFCC profile</a>.</p>
+</div></footer>
+<div class="bar"><a class="btn alt" href="tel:+61403885593">Call Jenn</a><a class="btn" href="#enquire">Check your date</a></div>
+
+<script>
+(function(){
+  var id=function(s){return document.getElementById(s)};
+  id('send').addEventListener('click',function(){id('done').classList.add('show');id('done').focus()});
+  var word=id('word');
+  id('tw').addEventListener('input',function(){
+    word.textContent=this.value.trim()||'lovebirds'; word.setAttribute('font-size',31);
+    var n=word.getComputedTextLength(); if(n>205) word.setAttribute('font-size',(31*205/n).toFixed(1));
+  });
+  // Very large text gets the plain version, so captions never cover the print
+  if(parseFloat(getComputedStyle(document.documentElement).fontSize)>22) document.documentElement.className='';
+  if(!document.documentElement.classList.contains('js')) return;
+  var sec=id('tee'), cv=id('cv'), g=cv.getContext('2d'), caps=[].slice.call(document.querySelectorAll('.cap'));
+  var live=matchMedia('(prefers-reduced-motion:no-preference) and (min-height:521px)');
+  var PW=2211, PH=1432, CX=558, CY=786;                    // photo size and the middle of the real print
+  var WORDS=['two','runaways','old hands','weirdos'];
+  var SWAP=[.15,.31,.47], BACK=[.58,.79], PAN=[.84,.97];
+  var tee=new Image(), prt=new Image(); tee.onload=prt.onload=req; tee.src='img/tee.jpg'; prt.src='img/print.jpg';
+  var w=0,h=0,dpr=1,queued=false;
+  function cl(x){return x<0?0:x>1?1:x}
+  function seg(p,a,b){var t=cl((p-a)/(b-a));return t*t*(3-2*t)}
+  function mix(a,b,t){return a+(b-a)*t}
+  function size(){w=cv.clientWidth;h=cv.clientHeight;dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr)}
+  function line(s,y,font,col,a,lift,tilt){
+    if(a<=0) return;
+    g.save(); g.translate(CX,y); g.rotate((tilt||0)+.012); var z=1+(lift||0)*.5; g.translate(0,(lift||0)*40); g.scale(z,z);
+    g.globalAlpha=a; g.font=font; g.fillStyle=col; g.textAlign='center';
+    if(lift>.01){g.shadowColor='rgba(0,0,0,.6)';g.shadowBlur=22*lift*dpr;g.shadowOffsetY=26*lift*dpr}
+    g.fillText(s,0,0); g.restore();
+  }
+  function draw(p,top){
+    var wide=w>=960, L=wide?Math.round(w*.38):0, vw=w-L;
+    var b=seg(p,BACK[0],BACK[1]), n=seg(p,PAN[0],PAN[1]);
+    var k0=wide?Math.min(vw/470,h/400):Math.min(vw*.84/292,h/560), fh=wide?h:h*.68, k1=Math.max(fh/PH,vw/1500);
+    var k=Math.exp(mix(Math.log(k0),Math.log(k1),b));
+    var sx=mix(L+vw/2, L-150*k1+CX*k1, b), sy=mix(wide?h*.47:h*.4, CY*k1, b);
+    if(wide) sy=mix(h*.47, CY*k1-Math.max(0,PH*k1-h)*.35, b);
+    sy-=Math.max(0,top)*(wide?.54:.12);
+    var ox=sx-CX*k, oy=sy-CY*k; ox=mix(ox, w-PW*k, n*b);
+    if(wide&&ox>L) ox=L;
+    g.setTransform(dpr,0,0,dpr,0,0); g.globalAlpha=1; g.fillStyle='#1b1a24'; g.fillRect(0,0,w,h);
+    g.save(); g.beginPath(); g.rect(L,0,vw,h); g.clip(); g.translate(ox,oy); g.scale(k,k);
+    if(tee.complete&&tee.naturalWidth) g.drawImage(tee,0,0,PW,PH);
+    var real=seg(b,.45,.8);
+    if(real<1){
+      var A=.95*(1-real), SC='px Courgette', PR='500 ';
+      line('I’m the',692,'44'+SC,'#fff',A); 
+      line('MARRIAGE',746,PR+'46px "Playpen Sans"','#f5c6cf',A); line('CELEBRANT',818,PR+'50px "Playpen Sans"','#f5c6cf',A);
+      line('for these',868,'39'+SC,'#fff',A);
+      WORDS.forEach(function(s,i){
+        var off=i<3?cl((p-SWAP[i])/.05):0, on=i?cl((p-SWAP[i-1]-.035)/.05):1; on=1-Math.pow(1-on,3);
+        line(s,918,'43'+SC,'#fff',A*on*(1-off), off?off*1.1:(1-on)*1.1, off?off*-.18:(1-on)*.1);
+      });
+    }
+    if(real>0&&prt.complete&&prt.naturalWidth){g.globalAlpha=real;g.drawImage(prt,385,620,340,330)}
+    g.restore();
+    caps.forEach(function(c,i){
+      var a=i?(i<3?seg(p,SWAP[i-1]+.05,SWAP[i-1]+.08):seg(p,BACK[1]-.03,BACK[1]+.02)):1, z=i<3?seg(p,SWAP[i]-.01,SWAP[i]+.02):0;
+      c.style.opacity=(a*(1-z)).toFixed(3);
+    });
+  }
+  function frame(){
+    queued=false;
+    if(!live.matches){caps.forEach(function(c){c.style.opacity=''});return}
+    if(cv.clientWidth!==w||cv.clientHeight!==h) size();
+    var r=sec.getBoundingClientRect();
+    if(r.bottom>0) draw(cl(-r.top/(r.height-h)),r.top);
+  }
+  function req(){if(!queued){queued=true;requestAnimationFrame(frame)}}
+  addEventListener('scroll',req,{passive:true}); addEventListener('resize',function(){w=0;req()});
+  if(live.addEventListener) live.addEventListener('change',function(){w=0;req()});
+  if(document.fonts&&document.fonts.load) Promise.all([document.fonts.load('40px Courgette'),document.fonts.load('500 40px "Playpen Sans"')]).then(req,req);
+  req();
+})();
+</script>
+</body>
+</html>
