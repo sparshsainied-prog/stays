@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en-AU" class="flat">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className="js flat"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fiona Romanin, Short &amp; Sweet Ceremonies, Newcastle (preview)</title>
+<meta name="description" content="A website idea made by Lampbound Studio for Fiona Romanin, Short &amp; Sweet Ceremonies, Newcastle. Not her official site.">
+<meta property="og:title" content="Short &amp; Sweet Ceremonies, Newcastle">
+<meta property="og:description" content="A website idea made by Lampbound Studio for Fiona Romanin. Not the official site.">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/shortandsweet/img/og.jpg">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/shortandsweet/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b2f4a'/%3E%3Cpath d='M16 11L32 3v16z' fill='%23ffd65a'/%3E%3Cpath d='M12 28l1.500-15h5L20 28zM13 7h6v5h-6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;700&family=Kreon:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--sea:#13618f;--deep:#0b2f4a;--night:#071c2e;--lamp:#ffd65a;--auburn:#8a3a17;--veil:#eaf1f4;--ink:#10202c;--bar:64px;--gut:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:24px}
+body{margin:0;background:var(--veil);color:var(--ink);font:400 1.125rem/1.55 Cabin,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom))}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,figure,blockquote{margin:0}
+h1,h2,h3,blockquote{font-family:Kreon,Georgia,serif;font-weight:700;letter-spacing:-.02em;line-height:1.02;text-wrap:balance;overflow-wrap:break-word}
+h2{font-size:clamp(2.2rem,1.6rem + 2.8vw,4rem)}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:var(--gut)}
+.skip{position:absolute;left:12px;top:-90px;background:#fff;padding:12px 16px;z-index:9}.skip:focus{top:12px}
+.strip{background:var(--night);color:#fff;padding:10px var(--gut);font-size:.9688rem;line-height:1.4}
+
+.hero{position:relative;background:var(--sea);color:#fff;overflow:clip;padding:clamp(28px,5svh,60px) 0 0}
+h1{font-size:min(24.5vw,15.500rem);line-height:.82;padding-inline:var(--gut);letter-spacing:-.045em;will-change:transform}
+h1 span{display:block}
+h1 .b{padding-left:.34em}
+.hero-pic{position:relative;margin:5vw 0 0 auto;width:min(82vw,56svh);z-index:1}
+.hero-pic img{width:100%;border:8px solid #fff;border-width:8px 0 0 8px}
+.hero-line{padding:22px var(--gut) 44px;font-size:1.3rem;line-height:1.35;max-width:32ch}
+@media(min-width:860px){
+  .hero{display:grid;grid-template-columns:1fr auto;align-items:end;min-height:min(calc(100svh - var(--bar) - 43px),860px);padding-top:0}
+  h1{grid-column:1/3;grid-row:1;align-self:start;padding-top:6svh;font-size:min(15.2vw,34svh)}
+  .hero-pic{grid-column:2;grid-row:1/3;width:min(33vw,54svh);align-self:end;margin:0}
+  .hero-line{grid-column:1;grid-row:2;font-size:1.6rem;padding-bottom:56px}
+}
+
+.two-ways{padding:72px 0 80px}
+.two-ways .wrap{display:grid;gap:40px}
+.two-ways p{margin-top:12px;max-width:44ch}
+@media(min-width:860px){.two-ways{padding:120px 0}.two-ways .wrap{grid-template-columns:7fr 5fr;gap:80px;align-items:end}.two-ways p{font-size:1.25rem}}
+
+.coast{position:relative;background:var(--night);color:#fff;height:640svh}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden}
+#map{position:absolute;inset:0;width:100%;height:100%;display:block}
+.say{position:absolute;left:0;right:0;bottom:0;height:calc(34svh + var(--bar));min-height:264px;padding:20px var(--gut);background:var(--night)}
+.step{position:absolute;inset:20px var(--gut) auto}
+.js .step{opacity:0;pointer-events:none;transition:opacity .25s}.js .step.on{opacity:1;pointer-events:auto}
+.step h2,.step h3{font-size:clamp(1.75rem,7.4vw,3.2rem);color:var(--lamp)}
+.step blockquote{font-weight:500;letter-spacing:-.01em;font-size:clamp(1.25rem,5.2vw,1.9rem);line-height:1.22;margin-top:10px}
+.step p{margin-top:10px;max-width:40ch;line-height:1.4}
+@media(min-width:860px){.say{right:auto;bottom:0;top:0;width:42%;height:auto}.step{top:24svh}.step h2,.step h3{font-size:clamp(2.6rem,4.4vw,4.4rem)}.step blockquote{margin-top:20px}.step p{font-size:1.2rem;margin-top:18px}}
+@media(max-height:700px) and (max-width:859px){.say{padding-top:14px}.step{top:14px}.step p{margin-top:6px}}
+.flat .coast{height:auto;padding-bottom:48px}
+.flat .stage{position:static;height:auto;overflow:visible}
+.flat #map{position:static;height:420px}
+.flat .say{position:static;width:auto;height:auto;display:grid;gap:34px;padding-top:36px}
+.flat .step{position:static;opacity:1;pointer-events:auto}
+html:not(.js) canvas{display:none}
+.flat .go{display:none}
+
+.care{padding:76px 0 84px}
+.care h2{max-width:16ch}
+.care ul{list-style:none;padding:0;margin:36px 0 0}
+.care li{padding:18px 0;border-top:2px solid var(--ink);font:500 clamp(1.35rem,1.1rem + 1.1vw,2rem)/1.22 Kreon,serif;display:grid;gap:4px}
+.care li span{font:400 1.0625rem/1.4 Cabin,sans-serif}
+@media(min-width:860px){.care{padding:120px 0}.care li{grid-template-columns:8fr 4fr;gap:40px;align-items:baseline}}
+
+.date{background:#fff;padding:76px 0 92px}
+.date-grid{display:grid;gap:40px}
+.date p{margin-top:14px;max-width:42ch}
+.phone{font:700 min(10.4vw,3.8rem)/1 Kreon,serif;color:var(--auburn);white-space:nowrap;text-decoration-thickness:2px;font-variant-numeric:lining-nums}
+form{display:grid;gap:18px}
+label{display:grid;gap:6px;font-weight:700}
+input,textarea,select{font:400 1.125rem/1.4 Cabin,sans-serif;color:var(--ink);background:#fff;border:1.5px solid #4c6170;border-radius:2px;padding:12px 14px;min-height:52px;width:100%;min-width:0}
+textarea{min-height:100px;resize:vertical}
+.two{display:grid;gap:18px}
+@media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
+@media(min-width:860px){.date{padding:120px 0}.date-grid{grid-template-columns:5fr 7fr;gap:80px}}
+.btn{display:grid;place-items:center;min-height:52px;padding:12px 22px;border:0;border-radius:2px;background:var(--auburn);color:#fff;font:700 1.125rem/1.15 Cabin,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
+.btn:hover{background:#692a0f}
+form .fine{margin:0;font-size:1rem}
+.done{display:none;background:var(--veil);padding:16px}.done.on{display:block}
+.end{padding:40px 0 44px;font-size:1rem}
+.end p{max-width:74ch}.end p+p{margin-top:10px}
+.bar{position:fixed;inset:auto 0 0;z-index:5;display:grid;grid-template-columns:2fr 3fr;gap:8px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #a9b4bd}
+.bar .btn{padding:6px 10px}.bar .call{background:var(--deep)}.bar .call:hover{background:#000}
+@media(min-width:860px){.bar{grid-template-columns:220px 260px;justify-content:end;padding-inline:var(--gut)}}
+input,select,textarea,label{max-width:100%}
+h1,h2,h3,p,a,label{min-width:0}
+.date-grid>*{min-width:0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<p class="strip">A free preview by Lampbound Studio for Fiona Romanin. Not her official site.</p>
+<main id="main">
+<section class="hero" id="hero">
+  <h1 id="big"><span>Short</span><span class="b">&amp; Sweet</span></h1>
+  <div class="hero-pic" id="pic"><img src="img/fiona.jpg" width="591" height="569" fetchpriority="high" alt="Fiona reading a ceremony into a microphone between a bride in a veil and a groom in sunglasses, with blue water behind them"></div>
+  <p class="hero-line">Small wedding ceremonies by Fiona Romanin, a Newcastle celebrant.</p>
+</section>
+
+<section class="two-ways" aria-labelledby="w-h"><div class="wrap">
+  <div><h2 id="w-h">You, and a few people you love</h2><p>Fiona’s speciality is the small wedding, with only a few family and friends there. It’s short, and it’s still heartfelt.</p></div>
+  <div><h3 style="font-size:1.9rem">Or only you two and your witnesses</h3><p>If you want to elope, quietly and in secret, Fiona can help with that too.</p></div>
+</div></section>
+
+<section class="coast" id="coast" aria-label="Places from Fiona’s reviews">
+  <div class="stage">
+    <canvas id="map" aria-hidden="true"></canvas>
+    <div class="say" id="say">
+      <div class="step on"><h2>Follow the coast home</h2><p>These places come from Fiona’s reviews, with what each couple said. <span class="go">Scroll to start at Jervis Bay and sail north to Newcastle.</span></p></div>
+      <div class="step"><h3>Greenfield Beach</h3><blockquote>“The keepsake booklets for both parents was a very nice touch.”</blockquote><p>Kim and Mark, Jervis Bay</p></div>
+      <div class="step"><h3>Rodd Island</h3><blockquote>“Our wedding day was perfect.”</blockquote><p>Lucy and Luke, Sydney Harbour. Fiona gave their daughter her own certificate.</p></div>
+      <div class="step"><h3>Awaba House</h3><blockquote>“It was this wonderful warmth that made us feel as though we were part of your family.”</blockquote><p>Shelley and Rohan, Boolaroo. She met them on Christmas Eve.</p></div>
+      <div class="step"><h3>Nobbys Lighthouse</h3><blockquote>“It was just the way we had imagined it and wanted it to be!”</blockquote><p>Chris and Sue, Newcastle</p></div>
+      <div class="step"><h3>And all around here</h3><p>More reviews come from Shepherds Hill, Wickham, Charlestown, Marmong Point and Holmesville. Fiona covers Newcastle, the Hunter Valley, Port Stephens and the Central Coast.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="care" aria-labelledby="c-h"><div class="wrap">
+  <h2 id="c-h">Short doesn’t mean rushed</h2>
+  <ul>
+    <li>“…we felt very comfortable with her and loved her casual, un-fussy character.”<span>Stevie and Nathan, Wickham. Fiona kept prompting them to get things done during COVID.</span></li>
+    <li>“Thank you for THE BEST day of my life!!”<span>Leigh, by text, after marrying Chona at Marmong Point</span></li>
+    <li>“…you successfully created a very special and memorable ceremony.”<span>Ron and Lynn, Charlestown, renewing their vows after 25 years</span></li>
+  </ul>
+</div></section>
+
+<section class="date" id="date" aria-labelledby="date-h"><div class="wrap date-grid">
+  <div>
+    <h2 id="date-h">Tell Fiona your date</h2>
+    <p>The form is short too.</p>
+    <p><a class="phone" href="tel:0418401031">0418 401 031</a></p>
+    <p>Instagram: <a href="https://www.instagram.com/short_and_sweet_ceremonies/" rel="noopener" style="overflow-wrap:anywhere">@short_and_sweet_ceremonies</a></p>
+  </div>
+  <form id="f">
+    <div class="two"><label>Your names<input name="names" autocomplete="name"></label><label>Phone or email<input name="contact"></label></div>
+    <div class="two"><label>Date, if you have one<input name="date" type="date"></label><label>Who’s coming?<select name="who"><option>A few family and friends</option><option>Nobody, we’re eloping</option><option>Not sure yet</option></select></label></div>
+    <label>Where?<input name="where"></label>
+    <button class="btn" type="button" id="send">Ask Fiona about this date</button>
+    <p class="fine">This is a preview, so the form doesn’t send anything.</p>
+    <div class="done" id="done" role="status" tabindex="-1"></div>
+  </form>
+</div></section>
+</main>
+<footer class="end"><div class="wrap">
+  <p><strong>A preview made by Lampbound Studio for Fiona Romanin.</strong> It isn’t her official site.</p>
+  <p>The facts, reviews and photo come from Fiona’s Australian Marriage Celebrants listing, read on 4 December 2026. Reviews are shortened, never reworded. We drew the map by hand, so it isn’t exact.</p>
+</div></footer>
+<nav class="bar" aria-label="Contact"><a class="btn call" href="tel:0418401031">Call Fiona</a><a class="btn" href="#date">Check your date</a></nav>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)}, root=document.documentElement;
+  var still=matchMedia('(prefers-reduced-motion: reduce)'), low=matchMedia('(max-height: 499px)');
+  var sec=$('coast'), cv=$('map'), g=cv.getContext('2d'), steps=[].slice.call(document.querySelectorAll('.step')), hero=$('hero'), big=$('big'), pic=$('pic'), W,H,D,flat,last=-1;
+  // NSW coast, south to north: longitude, latitude
+  var C=[150.35,-35.6,150.44,-35.4,150.5,-35.3,150.59,-35.18,150.66,-35.2,150.71,-35.185,150.755,-35.17,150.775,-35.13,150.755,-35.122,150.73,-35.133,150.705,-35.118,150.694,-35.1,150.69,-35.082,150.682,-35.062,150.674,-35.037,150.695,-35.005,150.725,-34.99,150.762,-35.008,150.785,-35.035,150.79,-35.07,150.807,-35.094,150.83,-35.06,150.848,-35.028,150.832,-35.008,150.79,-34.95,150.772,-34.9,150.752,-34.855,150.79,-34.795,150.82,-34.768,150.835,-34.74,150.86,-34.672,150.862,-34.63,150.878,-34.58,150.868,-34.53,150.89,-34.5,150.918,-34.486,150.902,-34.455,150.908,-34.42,150.925,-34.34,150.955,-34.28,150.99,-34.23,151.07,-34.178,151.145,-34.12,151.168,-34.083,151.13,-34.085,151.09,-34.08,151.13,-34.068,151.158,-34.057,151.165,-34.035,151.2,-34.035,151.228,-34.018,151.212,-34.003,151.165,-34.012,151.13,-33.99,151.153,-33.96,151.18,-33.958,151.212,-33.972,151.228,-33.988,151.252,-33.998,151.262,-33.94,151.272,-33.9,151.288,-33.87,151.284,-33.833,151.268,-33.852,151.262,-33.87,151.235,-33.868,151.213,-33.858,151.2,-33.868,151.188,-33.853,151.165,-33.857,151.16,-33.868,151.148,-33.876,151.135,-33.872,151.14,-33.858,151.11,-33.846,151.08,-33.838,151.072,-33.828,151.11,-33.832,151.15,-33.842,151.18,-33.845,151.21,-33.849,151.238,-33.846,151.248,-33.825,151.265,-33.822,151.272,-33.805,151.285,-33.8,151.298,-33.82,151.308,-33.8,151.29,-33.785,151.315,-33.74,151.303,-33.71,151.32,-33.67,151.338,-33.63,151.33,-33.578,151.314,-33.6,151.305,-33.65,151.292,-33.6,151.305,-33.574,151.25,-33.572,151.21,-33.55,151.26,-33.535,151.31,-33.55,151.345,-33.546,151.34,-33.52,151.372,-33.52,151.415,-33.497,151.45,-33.447,151.462,-33.41,151.503,-33.343,151.54,-33.31,151.578,-33.282,151.605,-33.22,151.638,-33.155,151.668,-33.09,151.692,-33.05,151.722,-33.01,151.755,-32.95,151.772,-32.938,151.788,-32.926,151.8,-32.918,151.787,-32.92,151.762,-32.917,151.752,-32.902,151.76,-32.88,151.778,-32.895,151.788,-32.911,151.8,-32.89,151.84,-32.855,151.95,-32.81,152.07,-32.787,152.13,-32.77,152.19,-32.718,152.12,-32.716,152.03,-32.722,152.08,-32.69,152.17,-32.69,152.2,-32.64,152.28,-32.55,152.4,-32.45,152.53,-32.2];
+  var LAKE=[151.655,-33.085,151.632,-33.075,151.65,-33.05,151.662,-33.02,151.65,-32.99,151.64,-32.968,151.615,-32.962,151.612,-32.982,151.596,-33.0,151.6,-33.02,151.585,-33.045,151.565,-33.04,151.55,-33.07,151.5,-33.085,151.53,-33.11,151.545,-33.14,151.59,-33.12,151.6,-33.09,151.63,-33.09];
+  var PL=[ // name, lon, lat, label side, first shown in step
+    ['Greenfield Beach',150.69,-35.085,-1,1],['Rodd Island',151.143,-33.866,-1,2],['Awaba House',151.622,-32.955,-1,3],['Nobbys Lighthouse',151.8,-32.918,1,4],
+    ['Shepherds Hill',151.779,-32.935,1,5],['Wickham',151.757,-32.92,-1,5],['Charlestown',151.69,-32.965,1,5],['Marmong Point',151.612,-32.984,-1,5],['Holmesville',151.575,-32.905,-1,5]];
+  // camera: at progress, centre lon, centre lat, degrees of latitude shown
+  var CAM=[[0,151.2,-34.05,3.1],[.08,151.2,-34.05,3.1],[.2,150.76,-35.06,.42],[.28,150.76,-35.06,.42],[.4,151.19,-33.87,.3],[.48,151.19,-33.87,.3],[.6,151.66,-33.0,.32],[.67,151.66,-33.0,.32],[.77,151.79,-32.925,.16],[.83,151.79,-32.925,.16],[.92,151.69,-32.945,.25],[1,151.69,-32.945,.25]], AT=[.12,.33,.53,.71,.86];
+  var KX=Math.cos(33.8*Math.PI/180);
+  function clamp(x){return Math.min(1,Math.max(0,x))}
+  function ease(t){t=clamp(t);return t*t*(3-2*t)}
+  function mix(a,b,t){return a+(b-a)*t}
+  function hex(a,b,t){var o='rgb(';for(var i=0;i<3;i++)o+=Math.round(mix(a[i],b[i],t))+(i<2?',':')');return o}
+  function smooth(P,X,Y){g.moveTo(X(P[0]),Y(P[1]));for(var i=2;i<P.length-2;i+=2){var ax=X(P[i]),ay=Y(P[i+1]),bx=X(P[i+2]),by=Y(P[i+3]);g.quadraticCurveTo(ax,ay,(ax+bx)/2,(ay+by)/2)}g.lineTo(X(P[P.length-2]),Y(P[P.length-1]))}
+  function paint(p){
+    if(!W)return; var i=0; while(i<CAM.length-2&&p>CAM[i+1][0])i++;
+    var a=CAM[i],b=CAM[i+1],t=ease((p-a[0])/(b[0]-a[0])), wide=W>=860&&!flat;
+    var vx0=wide?W*.42:0, vw=W-vx0, vh=flat?H:wide?H-64:H-64-Math.max(H*.34,200);
+    var fit=Math.max(1,(vh/vw)*.8), span=Math.exp(mix(Math.log(a[3]),Math.log(b[3]),t))*(a[3]>2&&t<1?mix(1,fit,t):b[3]>2?1:fit), k=vh/(span*(1+(Math.max(1,fit*1.16)-1)*ease((p-.83)/.09))), cx=mix(a[1],b[1],t), cy=mix(a[2],b[2],t);
+    var X=function(l){return vx0+vw/2+(l-cx)*KX*k}, Y=function(l){return vh/2-(l-cy)*k};
+    var n=ease((p-.5)/.22); // the light goes as you get home
+    g.setTransform(D,0,0,D,0,0); g.fillStyle=hex([24,104,152],[4,20,36],n); g.fillRect(0,0,W,H);
+    // swell
+    g.strokeStyle=hex([60,140,184],[16,52,78],n); g.lineWidth=1.2; var gap=34; for(var y=gap/2;y<vh;y+=gap){g.beginPath();for(var x=vx0-20;x<W+20;x+=16){var yy=y+Math.sin(x*.021+y*.6+cx*9)*3.4;x<vx0?g.moveTo(x,yy):g.lineTo(x,yy)}g.stroke()}
+    // land
+    g.beginPath(); smooth(C,X,Y); g.lineTo(X(148),Y(-32.2)); g.lineTo(X(148),Y(-35.6)); g.closePath();
+    g.lineJoin='round'; g.strokeStyle=hex([126,190,218],[22,66,94],n); g.lineWidth=9; g.stroke(); g.fillStyle=hex([233,223,190],[24,48,60],n); g.fill(); g.strokeStyle=hex([16,60,88],[120,150,160],n); g.lineWidth=1.8; g.stroke();
+    g.beginPath(); smooth(LAKE,X,Y); g.closePath(); g.fillStyle=hex([24,104,152],[4,20,36],n); g.fill(); g.stroke();
+    // Nobbys' beam turns with the scroll, then stays on over the Hunter
+    var lx=X(151.8), ly=Y(-32.918), on=ease((p-.66)/.06), turn=mix(-.5,Math.PI*2.9,ease((p-.66)/.3)), R=Math.hypot(W,H);
+    if(on){ g.save(); g.globalAlpha=on; [0,Math.PI].forEach(function(o){var an=turn+o,w=.16,gr=g.createRadialGradient(lx,ly,0,lx,ly,R*.75);gr.addColorStop(0,'rgba(255,226,130,.95)');gr.addColorStop(.25,'rgba(255,214,90,.42)');gr.addColorStop(1,'rgba(255,214,90,0)');g.fillStyle=gr;g.beginPath();g.moveTo(lx,ly);g.arc(lx,ly,R,an-w,an+w);g.closePath();g.fill()});
+      var fin=ease((p-.9)/.07), gl=g.createRadialGradient(lx,ly,0,lx,ly,vh*.95); gl.addColorStop(0,'rgba(255,214,90,'+(.2+.16*fin)+')'); gl.addColorStop(1,'rgba(255,214,90,0)'); g.fillStyle=gl; g.fillRect(vx0,0,vw,vh); g.restore(); }
+    // places
+    var step=stepAt(p), fs=wide?20:16; g.font='700 '+fs+'px Cabin,sans-serif'; g.textBaseline='middle';
+    PL.forEach(function(q,j){ var px=X(q[1]),py=Y(q[2]), zoomed=span<1, seen=step>=q[4]; if(!seen&&!(p<.1&&j<4))return; var hot=step===q[4]||step===5;
+      if(q[4]===5){var an=Math.atan2(py-ly,px-lx), want=(p-.855-(j-4)*.012)/.02; if(want<=0)return; g.globalAlpha=clamp(want)}
+      if(j===3&&zoomed){tower(px,py,wide?1.5:1.1,n)} else {g.beginPath(); g.arc(px,py,hot&&zoomed?9:6,0,6.3); g.fillStyle=n>.5?'#ffd65a':'#8a3a17'; g.fill(); g.lineWidth=2.5; g.strokeStyle='#fff'; g.stroke()}
+      if(!zoomed&&j===2){g.globalAlpha=1;return}
+      var w=g.measureText(q[0]).width, side=q[3], tx=side>0?px+16:px-16-w; if(tx+w>W-8){tx=px-16-w} if(tx<vx0+8)tx=px+16; var ty=py; if(j===3&&zoomed){tx=Math.min(px-w/2,W-w-14);ty=py-(wide?78:62)} if(j===4){tx=Math.min(px-w/2+14,W-w-14);ty=py+28} if(step===5&&!wide&&(j===2||j===6||j===7)){tx=Math.max(vx0+8,px-w/2);ty=py+(j===2?-27:27)}
+      g.fillStyle=n>.5?'rgba(5,22,36,.82)':'rgba(255,255,255,.92)'; g.fillRect(tx-6,ty-fs*.8,w+12,fs*1.6); g.fillStyle=n>.5?'#fff':'#10202c'; g.fillText(q[0],tx,ty+1); g.globalAlpha=1 });
+  }
+  function tower(x,y,s,n){ g.save(); g.translate(x,y); g.scale(s,s); g.fillStyle=n>.5?'#e9eef0':'#fff'; g.strokeStyle='#071c2e'; g.lineWidth=1.5; g.beginPath(); g.moveTo(-8,4); g.lineTo(-5.5,-22); g.lineTo(5.5,-22); g.lineTo(8,4); g.closePath(); g.fill(); g.stroke(); g.fillStyle='#ffd65a'; g.fillRect(-4.500,-31,9,9); g.strokeRect(-4.500,-31,9,9); g.fillStyle='#8a3a17'; g.beginPath(); g.moveTo(-7,-31); g.lineTo(0,-38); g.lineTo(7,-31); g.closePath(); g.fill(); g.stroke(); g.restore() }
+  function stepAt(p){var n=0;AT.forEach(function(q,i){if(p>=q)n=i+1});return n}
+  function size(){var r=cv.getBoundingClientRect(); if(!r.width)return; D=Math.min(2,devicePixelRatio||1); W=r.width; H=r.height; cv.width=W*D; cv.height=H*D; last=-1; draw()}
+  function draw(){
+    var f=still.matches||low.matches||parseFloat(getComputedStyle(root).fontSize)>22; if(f!==flat){flat=f;root.classList.toggle('flat',f);size();return}
+    if(flat){big.style.transform=pic.style.transform='';paint(1);return}
+    var vh=innerHeight, hr=hero.getBoundingClientRect();
+    if(hr.bottom>0){var m=clamp(-hr.top/hr.height);big.style.transform='translateY('+m*70+'px)';pic.style.transform='translateY('+(-m*50)+'px)'}
+    var r=sec.getBoundingClientRect(); if(r.top>vh||r.bottom<0)return;
+    var p=clamp(-r.top/(r.height-vh)); if(p===last)return; last=p;
+    var n=stepAt(p); steps.forEach(function(x,i){x.classList.toggle('on',i===n)}); paint(p);
+  }
+  var q=false; function tick(){if(!q){q=true;requestAnimationFrame(function(){q=false;draw()})}}
+  addEventListener('scroll',tick,{passive:true}); addEventListener('resize',size); still.addEventListener('change',draw); low.addEventListener('change',draw);
+  draw(); size(); if(document.fonts)document.fonts.ready.then(function(){last=-1;draw()});
+  $('send').addEventListener('click',function(){var d=$('done');d.textContent='Nothing was sent, because this is a preview. On the finished site this goes straight to Fiona. To reach her today, call 0418 401 031.';d.classList.add('on');d.focus()});
+})();
+</script>
+</body>
+</html>
