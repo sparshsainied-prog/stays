@@ -80,20 +80,23 @@ figcaption{font-size:1rem;line-height:1.4;color:var(--soft);padding:.5rem 0 .9re
 
 .out{background:var(--roof);color:#fff}
 .out .wrap{display:grid;gap:1.75rem}
-.out .wide{width:100vw;max-width:none;margin-left:calc(50% - 50vw);aspect-ratio:4/3;object-fit:cover;object-position:40% 100%}
+.out{padding-top:0}
+.out .wide{width:100%;margin-bottom:2.5rem;aspect-ratio:4/3;object-fit:cover;object-position:40% 100%}
 .out .two{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
 .out .two img{width:100%;aspect-ratio:4/5;object-fit:cover}
 
-.said .wrap{display:grid;gap:2rem}
-.said blockquote{margin:0;padding:1.4rem 0;border-top:1.5px solid var(--rule)}
-.said blockquote p{font-family:var(--show);font-size:1.45rem;line-height:1.28;margin:0 0 .5rem}
+.said blockquote{margin:2rem 0 0}
+.said blockquote p{font-family:var(--show);font-size:clamp(1.6rem,6.2vw,2.6rem);line-height:1.15;margin:0 0 .5rem;max-width:18em;color:var(--dahlia);text-wrap:balance}
 .said cite{font-style:normal;color:var(--soft);font-size:1rem}
+.said .tally{margin:2.25rem 0 0}
 
-.book{background:var(--petal);position:relative;overflow:hidden}
-.book ol{margin:1.75rem 0 2rem;padding:0;list-style:none;display:grid;gap:1.2rem}
-.book li b{display:block;font-family:var(--show);font-weight:400;font-size:1.4rem;line-height:1.35}
-.book .row{display:flex;gap:0;margin:0 0 1.75rem -8px}
-.book .row img{width:76px;margin-right:-14px}
+.book{background:var(--petal)}
+.book .wrap{display:grid;gap:2.75rem}
+.book .btn{margin-top:.4rem}
+.packet{background:#fff;padding:1.1rem 1.1rem 1.4rem;outline:1.5px solid var(--ink);outline-offset:-8px;max-width:25rem}
+.packet img{width:100%}
+.packet h3{font-size:1.9rem;margin:1.3rem .5rem .7rem}
+.packet p{margin:0 .5rem .7rem}
 footer{background:var(--roof);color:#e6e8e9;padding:2rem 0;font-size:1rem}footer p{margin:0}
 .bar{position:fixed;inset:auto 0 0;z-index:9;display:flex;gap:.9rem;align-items:center;justify-content:space-between;background:var(--roof);color:#fff;padding:9px max(1.25rem,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom)) max(1.25rem,env(safe-area-inset-left))}
 .bar span{font-family:var(--show);font-size:1.2rem;line-height:1.05}
@@ -111,10 +114,10 @@ footer{background:var(--roof);color:#e6e8e9;padding:2rem 0;font-size:1rem}footer
 .plan .sheet{padding:2rem}
 .was .wrap{grid-template-columns:5fr 6fr;gap:4rem;align-items:center}
 .out .wrap{grid-template-columns:1fr 1fr;gap:3rem;align-items:end}
-.out .wide{grid-column:1/-1;aspect-ratio:21/9;object-position:50% 78%}
-.said .wrap{grid-template-columns:5fr 7fr;gap:4rem}
-.book ol{grid-template-columns:repeat(3,1fr);gap:2.5rem}
-.book .row img{width:120px;margin-right:-20px}
+.out .wide{margin-bottom:4rem;aspect-ratio:21/9;object-position:50% 78%}
+.said blockquote+blockquote{margin-left:30%}
+.book .wrap{grid-template-columns:7fr 5fr;gap:4rem;align-items:center}
+.packet{justify-self:end}
 }
 </style>
 </head>
@@ -140,9 +143,9 @@ footer{background:var(--roof);color:#e6e8e9;padding:2rem 0;font-size:1rem}footer
     <p class="lede">Downstairs is one long white room. The kitchen is at one end, the sofas and the fire are at the other, and the big table is in the middle.</p>
     <div class="grid">
       <figure><img src="img/kitchen.jpg" width="1100" height="1100" loading="lazy" alt="Long timber island bench with copper pans hanging from a ladder above it"><figcaption>The kitchen. There’s a Nespresso machine, and the pantry basics are kept in stock.</figcaption></figure>
-      <figure><img src="img/living.jpg" width="1000" height="1333" loading="lazy" alt="White sofa with aqua cushions, green pendant lights and the dining table behind" style="object-position:50% 88%"><figcaption>Looking back to the table</figcaption></figure>
+      <figure><img src="img/living.jpg" width="1000" height="1333" loading="lazy" alt="White sofa with aqua cushions, green pendant lights and the dining table behind" style="object-position:50% 88%"></figure>
       <figure><img src="img/king.jpg" width="1200" height="900" loading="lazy" alt="King bed with a pink bedhead and French doors to a balcony"><figcaption>The king room, which opens onto its own balcony</figcaption></figure>
-      <figure><img src="img/bunk.jpg" width="1000" height="669" loading="lazy" alt="Bunk bed with pink striped covers and a teddy bear"><figcaption>One of the bunks</figcaption></figure>
+      <figure><img src="img/bunk.jpg" width="1000" height="669" loading="lazy" alt="Bunk bed with pink striped covers and a teddy bear"></figure>
     </div>
   </div>
 </section>
@@ -168,15 +171,15 @@ footer{background:var(--roof);color:#e6e8e9;padding:2rem 0;font-size:1rem}footer
     <div>
       <h2>It wasn’t always white</h2>
       <p class="lede">Kristine worked in five-star hotels, then in fashion design and interiors. She’s had guests in the renovated barn since 2017.</p>
-        <p>She liked to have flowers there for them each weekend. That’s how she ended up growing dahlias, and selling their seeds and tubers.</p>
+        <p>She liked to have flowers there for them each weekend, which is how she ended up growing dahlias and selling their seeds and tubers. Jane’s review, from November 2022, mentions “stunning flowers in every vase”.</p>
     </div>
     <img src="img/before-after.jpg" width="1000" height="1279" loading="lazy" alt="Before: a brown timber barn with a green roof. After: the same barn painted white with a dark roof and pergola.">
   </div>
 </section>
 
 <section class="sec out">
+  <img class="wide" src="img/sheep.jpg" width="1200" height="1165" loading="lazy" alt="Sheep in a green paddock beyond a timber fence">
   <div class="wrap">
-    <img class="wide" src="img/sheep.jpg" width="1200" height="1165" loading="lazy" alt="Sheep in a green paddock beyond a timber fence">
     <div>
       <h2>Your neighbours are sheep</h2>
       <p class="lede">And cows. You can walk the whole barn paddock, past the olives and the vines and down to the dam. It’s a working farm, so leave each gate how you found it.</p>
@@ -189,30 +192,29 @@ footer{background:var(--roof);color:#e6e8e9;padding:2rem 0;font-size:1rem}footer
 <section class="sec said">
   <div class="wrap">
     <h2>People come back</h2>
-    <div>
-      <blockquote><p>“This was our second stay at this beautiful property.”</p><cite>Danielle, March 2026, Airbnb</cite></blockquote>
-      <blockquote><p>“We almost felt like we were transported to the South of France!”</p><cite>Sophie, November 2025, Airbnb</cite></blockquote>
-      <blockquote><p>“…stunning flowers in every vase…”</p><cite>Jane, November 2022, Airbnb</cite></blockquote>
-      <p style="margin:1rem 0 0">4.96 from 233 Airbnb reviews.</p>
-    </div>
+    <blockquote><p>“Our second stay at the Barn for our family.”</p><cite>Jarrod, December 2019, Airbnb</cite></blockquote>
+    <blockquote><p>“This was our second stay at this beautiful property.”</p><cite>Danielle, March 2026, Airbnb</cite></blockquote>
+    <p class="tally">The barn has 4.96 from 233 Airbnb reviews.</p>
   </div>
 </section>
 
 <section class="sec book" id="book">
   <div class="wrap">
-    <div class="row" aria-hidden="true"><img src="img/d/14.webp" width="420" height="420" alt="" loading="lazy"><img src="img/d/1.webp" width="420" height="420" alt="" loading="lazy"><img src="img/d/11.webp" width="420" height="420" alt="" loading="lazy"><img src="img/d/17.webp" width="420" height="420" alt="" loading="lazy"></div>
-    <h2>Come and while away a weekend</h2>
-    <ol>
-      <li><b>Pick your dates</b>Live dates and prices are on Airbnb for now. Your own booking page would sit here.</li>
-      <li><b>Pack the sheets</b>One king set, plus singles for the bunks you’ll use.</li>
-      <li><b>Let yourself in</b>Check in after 3 pm with the key safe. Check out before 10 am.</li>
-    </ol>
-    <a class="btn" href="https://www.airbnb.com.au/rooms/17688339">Check dates on Airbnb</a>
-    <p style="margin:1.5rem 0 0">Kristine doesn’t take weddings, or bookings for the night before one or the wedding night.</p>
+    <div>
+      <h2>Come and while away a weekend</h2>
+      <p class="lede">Kristine’s dates and prices are on Airbnb.</p>
+      <a class="btn" href="https://www.airbnb.com.au/rooms/17688339">Check dates on Airbnb</a>
+    </div>
+    <div class="packet">
+      <img src="img/packet.jpg" width="900" height="720" loading="lazy" alt="A peach and pink Breannon dahlia">
+      <h3>Planting notes</h3>
+      <p>Arrive after 3 pm. The key is in the key safe. Leave before 10 am on your last day.</p>
+      <p>Not suited to weddings, the night before one, or the wedding night.</p>
+    </div>
   </div>
 </section>
 </main>
-<footer><div class="wrap"><p>A preview made by Lampbound Studio for Whileaway Farm. Not affiliated, not live. Photos are from the farm’s Airbnb listing and its own dahlia shop. Reviews are from Airbnb.</p></div></footer>
+<footer><div class="wrap"><p>A preview made by Lampbound Studio for Whileaway Farm. Not affiliated, not live. Photos are from the farm’s Airbnb listing and its own dahlia shop. Reviews are from Airbnb. On the real site, guests would pick dates and pay here.</p></div></footer>
 <div class="bar"><span>Whileaway Barn</span><a class="btn" href="https://www.airbnb.com.au/rooms/17688339">Check dates</a></div>
 
 <script>
