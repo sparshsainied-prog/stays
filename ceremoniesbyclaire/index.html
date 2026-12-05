@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className="js"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ceremonies by Claire, Perth celebrant and MC (preview)</title>
+<meta name="description" content="A website idea made by Lampbound Studio for Ceremonies by Claire. Not her official site.">
+<meta property="og:title" content="Ceremonies by Claire, Perth celebrant and MC">
+<meta property="og:description" content="A website idea made by Lampbound Studio for Ceremonies by Claire. Not her official site.">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/ceremoniesbyclaire/img/og.jpg">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/ceremoniesbyclaire/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='50' fill='%23feb3a6'/%3E%3Cg fill='%2364103c'%3E%3Ccircle cx='24' cy='50' r='7'/%3E%3Ccircle cx='41' cy='36' r='7'/%3E%3Ccircle cx='41' cy='52' r='7'/%3E%3Ccircle cx='41' cy='68' r='7'/%3E%3Ccircle cx='59' cy='44' r='7'/%3E%3Ccircle cx='59' cy='60' r='7'/%3E%3Ccircle cx='76' cy='50' r='7'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;700&family=Shrikhand&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wall:#feb3a6; --blush:#fde6e2; --berry:#64103c; --orchid:#d4207c; --white:#fff; --floor:#f5ddd6;
+  --display:"Shrikhand","Cooper Black",Georgia,serif; --text:"Albert Sans",system-ui,sans-serif;
+  --gut:20px; --barh:calc(74px + env(safe-area-inset-bottom));
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--berry);font:400 1.1875rem/1.5 var(--text);overflow-x:clip;overflow-wrap:break-word}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--display);font-weight:400;line-height:1;text-wrap:balance}
+h2{font-size:min(11vw,4.6rem)}
+h3{font:700 1.375rem/1.2 var(--text)}
+p{text-wrap:pretty}
+p+p{margin-top:1em}
+.wrap{width:min(100% - 2*var(--gut),1120px);margin-inline:auto}
+.wrap>*,.grid>*{min-width:0}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:12px 16px;z-index:20}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--berry);outline-offset:2px;box-shadow:0 0 0 6px #fff}
+.strip{background:var(--berry);color:var(--blush);font-size:.95rem;line-height:1.35;padding:8px 16px;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:26px;border:2px solid var(--berry);background:var(--berry);color:#fff;font:700 1.0625rem/1.1 var(--text);text-decoration:none;text-align:center;cursor:pointer}
+.btn:hover{background:#85194f}
+.btn.alt{background:#fff;color:var(--berry)}
+.btn.alt:hover{background:var(--blush)}
+
+/* Without motion: portrait, then her hello as a still picture, then the wedding */
+.show{background:var(--wall);position:relative}
+.title{padding:28px var(--gut) 0}
+.title h1{font-size:min(13.9vw,10rem);line-height:.92}
+.title h1 span{display:block;white-space:nowrap}
+.title p{margin-top:14px;font-size:1.25rem;line-height:1.3;max-width:24ch}
+.set img{width:100%;max-width:820px;margin-inline:auto}
+.set .loose{display:none}
+.say{background:var(--berry);color:#fff;padding:60px var(--gut) 24px}
+.say p{max-width:44ch}
+.say h2+p{margin-top:12px}
+.say ul{list-style:none;margin:22px 0 0;padding:0}
+.say li{font:400 min(7vw,2.2rem)/1.1 var(--display);margin-top:16px}
+#bits{display:block;width:100%;height:80svh;background:var(--berry)}
+@media (min-aspect-ratio:1/1){#bits{height:min(64svh,38vw)}}
+.vine{width:100%;height:min(120vw,86svh);object-fit:cover;object-position:70% 50%}
+
+@media (prefers-reduced-motion:no-preference) and (min-height:521px){
+  .js .show{height:640svh}
+  .js .stage{position:sticky;top:0;height:100svh;overflow:hidden;background:var(--berry)}
+  .js .stage>*{position:absolute}
+  .js .wallbox{inset:0;background:var(--wall)}
+  .js .set{left:0;top:0;transform-origin:0 0}
+  .js .set::before{content:"";position:absolute;left:-100vw;right:-100vw;top:86.7%;bottom:0;background:linear-gradient(#f3c9bf,var(--floor) 8px)}
+  .js .set img{position:relative;width:100%;height:100%;max-width:none}
+  .js .set .whole{display:none}
+  .js .set .loose{display:block;-webkit-mask:linear-gradient(#0000,#000 14%);mask:linear-gradient(#0000,#000 14%)}
+  .js .title{left:0;right:0;top:0;z-index:1;padding-top:min(26px,3svh)}
+  .js .say,.js .vine{z-index:2}
+  .js #bits{z-index:3}
+  .js .say{inset:0;padding:22px var(--gut);background:none;opacity:0}
+  .js .say ul{position:absolute;left:var(--gut);right:var(--gut);top:22px;margin:0}
+  .js .say li{position:absolute;left:0;top:0;right:0;margin:0;opacity:0;font-size:min(8.6vw,4.2svh,3.2rem)}
+  .js .say h2{font-size:min(11vw,5.4svh)}
+  .js .say .lead{max-width:34ch;font-size:1.0625rem;line-height:1.35}
+  .js #bits{inset:0;width:100%;height:100%;background:none;pointer-events:none}
+  .js .vine{inset:0;width:100%;height:100%;clip-path:inset(0 50%)}
+}
+
+.sec{padding:76px 0}
+.grid{display:grid;gap:34px}
+.about .grid img{width:100%}
+.about p:first-of-type{margin-top:20px;font-size:1.375rem;line-height:1.4}
+.jobs{background:var(--orchid);color:#fff}
+.jobs dl{margin:34px 0 0}
+.jobs dt{font:400 min(12vw,3.6rem)/1 var(--display)}
+.jobs dd{margin:10px 0 0;max-width:40ch}
+.jobs dd+dt{margin-top:36px}
+.todo{border:2px dashed currentColor;padding:14px 16px}
+.jobs .todo{margin-top:38px;max-width:52ch}
+.aisle{width:100%;height:min(86vw,88svh);object-fit:cover;object-position:46% 60%}
+.places ul{list-style:none;margin:28px 0 0;padding:0}
+.places li{padding:20px 0;border-top:2px solid var(--wall)}
+.places li p{margin-top:4px}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 8px 8px}
+.pics img{width:100%;height:100%;object-fit:cover}
+.pics .w{grid-column:1/-1;aspect-ratio:3/2}
+.pics .t{aspect-ratio:3/4}
+.pod{background:var(--blush)}
+.pod ol{list-style:none;margin:30px 0 0;padding:0}
+.pod li{border-top:2px solid var(--wall)}
+.pod li:last-child{border-bottom:2px solid var(--wall)}
+.ep{display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:baseline;padding:18px 0}
+.ep p{grid-column:1/-1;margin:0}
+.ep b{font:400 1.375rem/1 var(--display);color:#a8145e;white-space:nowrap}
+.pod .btn{margin-top:28px}
+.enq{background:var(--wall)}
+.enq h2+p{margin-top:18px}
+.f{display:block;margin-bottom:18px;font-weight:700}
+.f input:not([type=range]),.f textarea,.f select{display:block;width:100%;margin-top:6px;min-height:52px;padding:10px 14px;border:2px solid var(--berry);border-radius:8px;background:#fff;color:var(--berry);font:400 1.125rem var(--text)}
+.f textarea{min-height:110px;resize:vertical}
+.mix{margin:0 0 24px}
+.mix label{font-weight:700}
+.mix input{appearance:none;-webkit-appearance:none;display:block;width:100%;height:56px;margin:4px 0 0;background:none;cursor:pointer}
+.mix input::-webkit-slider-runnable-track{height:14px;border-radius:7px;background:#fff}
+.mix input::-moz-range-track{height:14px;border-radius:7px;background:#fff}
+.mix input::-webkit-slider-thumb{-webkit-appearance:none;width:46px;height:46px;margin-top:-16px;border-radius:50%;background:var(--orchid);border:4px solid #fff}
+.mix input::-moz-range-thumb{width:38px;height:38px;border-radius:50%;background:var(--orchid);border:4px solid #fff}
+.ends{display:flex;justify-content:space-between}
+.mix output{display:block;margin-top:4px}
+.pn{margin-bottom:14px}
+.done{display:none;margin-top:16px;padding:14px;background:#fff}
+.done.show-it{display:block}
+footer{background:var(--berry);color:var(--blush);padding:32px 0 118px;font-size:1rem}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--blush)}
+.bar .btn{padding:0 6px;font-size:min(1.0625rem,5vw)}
+
+@media (min-width:700px){
+  .pics{grid-template-columns:1.5fr 1fr 1fr}
+  .pics .w{grid-column:auto;aspect-ratio:auto}
+  .pics .t{aspect-ratio:3/4.4}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+}
+@media (max-height:520px) and (orientation:landscape){.vine{height:auto}.set img{max-width:70vw}}
+@media (min-width:960px){
+  :root{--gut:max(40px,calc((100vw - 1240px)/2))}
+  .sec{padding:120px 0}
+  .title{padding-top:7svh}
+  .title h1{font-size:min(11.5vw,24svh)}
+  .title p{font-size:1.6rem}
+  .say{padding-bottom:40px}
+  .about .grid{grid-template-columns:1.25fr 1fr;gap:72px;align-items:center}
+  .jobs dl{display:grid;grid-template-columns:1.5fr 1fr;gap:14px 40px;margin-top:60px}
+  .jobs dt{font-size:min(9vw,7.6rem);grid-row:1}
+  .jobs dd{grid-row:2;margin:0;font-size:1.375rem}
+  .jobs dd+dt{margin-top:0}
+  .places .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:72px}
+  .places ul{margin:0}
+  .pod .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:72px;align-items:start}
+  .pod ol{margin:0}
+  .enq .grid{grid-template-columns:1fr 1.1fr;gap:72px}
+  .bar{left:auto;right:20px;bottom:20px;width:410px;padding:10px;border-radius:38px;border:2px solid var(--berry)}
+}
+@media (min-width:960px) and (prefers-reduced-motion:no-preference) and (min-height:521px){
+  .js .title{padding-top:13svh;right:auto}
+  .js .say{padding-top:7svh}
+  .js .say ul{top:7svh}
+  .js .say h2,.js .say li{font-size:min(5vw,8svh)}
+  .js .say .lead{font-size:1.25rem;max-width:52ch}
+  .js .vine{object-position:50% 50%}
+  .js .set .loose{-webkit-mask:linear-gradient(90deg,#0000,#000 9%,#000 93%,#0000);mask:linear-gradient(90deg,#0000,#000 9%,#000 93%,#0000)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (forced-colors:active){.mix input{appearance:auto;-webkit-appearance:auto}}
+</style>
+<noscript><style>#bits,.loud{display:none!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<div class="strip">A website idea made by Lampbound Studio for Ceremonies by Claire. Not her official site.</div>
+<main>
+<section class="show" id="show" aria-label="Claire says hello">
+  <div class="stage">
+    <div class="wallbox" id="wall"></div>
+    <div class="title" id="title">
+      <h1><span>Ceremonies</span> <span>by Claire</span></h1>
+      <p>Perth celebrant and MC. Bubbly, easygoing, usually holding a microphone.</p>
+    </div>
+    <div class="set" id="set">
+      <img class="loose" src="img/claire.jpg" width="1600" height="2000" alt="Claire in a pale pink blazer, sitting against a coral wall, laughing up at the confetti she’s thrown" fetchpriority="high">
+      <img class="whole" src="img/claire-whole.jpg" width="1200" height="1500" alt="Claire in a pale pink blazer, sitting against a coral wall, laughing up at the confetti she’s thrown" loading="lazy">
+    </div>
+    <div class="say" id="say">
+      <div id="hello"><h2>This is Claire saying hello</h2>
+      <p class="lead">It’s the 47 second intro to The Love Buzz, her podcast. <span class="loud">The more confetti, the louder it gets.</span></p></div>
+      <ul id="lines">
+        <li>“Oh hey! Welcome to the Love Buzz podcast!”</li>
+        <li>“I am a marriage celebrant, MC, and lover of love and banter.”</li>
+        <li>“Think of me as your hype girl, your sidekick.”</li>
+      </ul>
+    </div>
+    <canvas id="bits" aria-hidden="true"></canvas>
+    <img class="vine" id="vine" src="img/vineyard.jpg" width="1600" height="1067" alt="Claire on the microphone in front of a vineyard, marrying a couple among bright pink and orange flowers while the bride’s veil blows sideways">
+  </div>
+</section>
+
+<section class="sec about" id="about" aria-labelledby="about-h">
+  <div class="wrap grid">
+    <img src="img/laugh.jpg" width="1400" height="1032" alt="Claire in a floral dress, laughing with the microphone in her hand between a bride and groom" loading="lazy">
+    <div>
+      <h2 id="about-h">Banter, then the heartfelt bit</h2>
+      <p>Claire’s ceremonies are personal and lighthearted, with “the perfect mix of humour and heartfelt moments”.</p>
+      <p>She gets to know you really well along the way, and works with you on a ceremony that’s unique to the two of you.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec jobs" aria-labelledby="jobs-h">
+  <div class="wrap">
+    <h2 id="jobs-h">Two jobs, one microphone</h2>
+    <dl>
+      <dt>Celebrant</dt><dd>She marries you, using the ceremony you’ve made together.</dd>
+      <dt>MC</dt><dd>She can host the rest of the day too.</dd>
+    </dl>
+    <p class="todo">On the finished site, Claire’s packages go here, with what’s in each one and what it costs.</p>
+  </div>
+</section>
+
+<img class="aisle" src="img/aisle.jpg" width="1400" height="934" alt="Guests on white chairs either side of a brick aisle under tall gum trees, with Claire and a couple at the end" loading="lazy">
+
+<section class="sec places" aria-labelledby="pl-h">
+  <div class="wrap">
+    <div><h2 id="pl-h">Perth, the South West and further</h2>
+    <p style="margin-top:18px">Claire’s based in Perth’s northern suburbs and travels all over for weddings.</p></div>
+    <ul>
+      <li><h3>Barrett Lane, Swan Valley</h3><p>Rachael and Nicholas, in the courtyard in May. See it on <a href="https://www.redeclectic.com.au/post/rachael-and-nicholas-a-barrett-lane-wedding" rel="noopener">Red Eclectic’s blog</a>.</p></li>
+      <li><h3>Fremantle Maritime Museum</h3><p>Lucy and Killian, at the windows over the port. See it on <a href="https://www.photographybyemmapointon.com.au/blog/coast-port-beach-wedding-photographer" rel="noopener">Emma Pointon’s blog</a>.</p></li>
+    </ul>
+  </div>
+</section>
+
+<div class="pics">
+  <img class="w" src="img/sun.jpg" width="1400" height="933" alt="Claire reading between a smiling bride and groom, with the sun coming through the trees" loading="lazy">
+  <img class="t" src="img/bridge.jpg" width="1000" height="1333" alt="Claire in pink with a laughing couple, in front of a white footbridge over water" loading="lazy">
+  <img class="t" src="img/lawn.jpg" width="1000" height="1500" alt="Claire in a long green skirt on a wide lawn, with a bride and groom facing each other" loading="lazy">
+</div>
+
+<section class="sec pod" aria-labelledby="pod-h">
+  <div class="wrap">
+    <div><h2 id="pod-h">Wedding homework for the car</h2>
+    <p style="margin-top:18px">Claire made 21 episodes of The Love Buzz between 2023 and 2024. These four are handy while you’re planning.</p>
+    <a class="btn" href="https://open.spotify.com/show/6EoT6LRNq4rZURhdbpdv5l" rel="noopener">Listen on Spotify</a></div>
+    <ol>
+      <li class="ep"><h3>Ten questions to ask your wedding venue</h3><b>15 min</b><p>Claire’s checklist for before you book, or after.</p></li>
+      <li class="ep"><h3>Managing family expectations</h3><b>34 min</b><p>With fellow celebrant Love by Larissa.</p></li>
+      <li class="ep"><h3>Fun and meaningful ways to personalise your ceremony</h3><b>55 min</b><p>With Jess from Ceremonies by Jess. Pets come up.</p></li>
+      <li class="ep"><h3>How to nail your first dance</h3><b>30 min</b><p>With The Living Room Waltz.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec enq" id="enquire" aria-labelledby="enq-h">
+  <div class="wrap grid">
+    <div>
+      <h2 id="enq-h">Say hello back</h2>
+      <p>Tell Claire when and where, and how you’d like it to feel. You can also message <a href="https://www.instagram.com/ceremoniesbyclaire/" rel="noopener">@ceremoniesbyclaire</a> on Instagram.</p>
+    </div>
+    <form id="enq-form" novalidate>
+      <div class="two">
+        <label class="f">Your names<input name="names" autocomplete="name"></label>
+        <label class="f">Phone or email<input name="contact"></label>
+        <label class="f">Date, if you have one<input name="date" type="date"></label>
+        <label class="f">Venue or suburb<input name="place"></label>
+      </div>
+      <label class="f">What do you need Claire for?<select name="job"><option>The ceremony</option><option>The ceremony and MC</option><option>MC only</option><option>Not sure yet</option></select></label>
+      <div class="mix">
+        <label for="mix">Your mix</label>
+        <input id="mix" type="range" min="0" max="4" step="1" value="2" aria-describedby="mixo">
+        <div class="ends" aria-hidden="true"><span>All laughs</span><span>Bring tissues</span></div>
+        <output id="mixo" for="mix">Half laughs, half tissues.</output>
+      </div>
+      <label class="f">Anything else?<textarea name="msg"></textarea></label>
+      <p class="pn">This is a preview, so the form doesn’t send anything.</p>
+      <button class="btn" type="button" id="send">Send to Claire</button>
+      <div class="done" id="done" role="status" tabindex="-1">Preview only, so nothing was sent. On the finished site this goes straight to Claire.</div>
+    </form>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <p>A preview made by Lampbound Studio for Ceremonies by Claire. Not affiliated, not live.</p>
+  <p>Photos and facts come from <a href="https://www.weddingexposaustralia.com/wedding-vendors/celebrant/ceremonies-by-claire" rel="noopener">her Wedding Expos Australia page</a> and <a href="https://podcasts.apple.com/us/podcast/the-love-buzz/id1714725142" rel="noopener">The Love Buzz</a>. The quotes are from the intro’s episode notes.</p>
+</div></footer>
+<div class="bar"><a class="btn alt" href="https://www.instagram.com/ceremoniesbyclaire/" rel="noopener">Instagram</a><a class="btn" href="#enquire">Ask about your date</a></div>
+
+<script>
+(function(){
+  var id=function(s){return document.getElementById(s)}, root=document.documentElement;
+  id('send').addEventListener('click',function(){id('done').classList.add('show-it');id('done').focus()});
+  var MIX=['Keep it funny.','Mostly laughs, one soft bit.','Half laughs, half tissues.','Mostly heart, a few jokes.','Make everyone cry.'];
+  id('mix').addEventListener('input',function(){id('mixo').textContent=MIX[this.value];this.setAttribute('aria-valuetext',MIX[this.value])});
+  id('mix').setAttribute('aria-valuetext',MIX[2]);
+  // Very large text gets the plain version, so the words always fit
+  if(parseFloat(getComputedStyle(root).fontSize)>22) root.className='';
+
+  // D.cols: loudness of each of the 47 seconds of her podcast intro. D.pos: where each piece sits in her portrait.
+  var D={"cols":[2,2,2,2,4,15,16,15,13,6,11,6,5,8,5,7,5,5,8,7,4,7,5,6,8,7,6,4,7,8,8,7,6,6,6,7,7,7,3,15,8,7,7,5,21,14,3],"pos":[[0.452,0.0636],[0.355,0.1516],[0.538,0.0404],[0.307,0.0808],[0.2195,0.2088],[0.4775,0.134],[0.328,0.1752],[0.508,0.0568],[0.4195,0.1676],[0.4165,0.0464],[0.7075,0.4976],[0.4665,0.0148],[0.2055,0.1308],[0.1175,0.1976],[0.3655,0.088],[0.1295,0.2136],[0.5855,0.3224],[0.502,0.2556],[0.2565,0.2292],[0.3145,0.3108],[0.954,0.614],[0.365,0.33],[0.585,0.3596],[0.1405,0.1252],[0.295,0.1372],[0.341,0.38],[0.3525,0.2772],[0.231,0.0404],[0.2115,0.044],[0.185,0.1176],[0.4015,0.3288],[0.6615,0.0448],[0.5165,0.1132],[0.581,0.1388],[0.3475,0.1296],[0.238,0.1576],[0.662,0.076],[0.325,0.2476],[0.224,0.3456],[0.3875,0.4664],[0.439,0.366],[0.295,0.1156],[0.4455,0.1016],[0.266,0.3788],[0.398,0.3896],[0.602,0.194],[0.389,0.4304],[0.2785,0.088],[0.608,0.2828],[0.415,0.2824],[0.249,0.406],[0.3945,0.0708],[0.537,0.1636],[0.63,0.3184],[0.244,0.2128],[0.473,0.0924],[0.2805,0.0672],[0.543,0.1756],[0.271,0.2612],[0.3115,0.48],[0.6105,0.3988],[0.493,0.3408],[0.2795,0.4428],[0.436,0.1392],[0.3155,0.2144],[0.306,0.3328],[0.5155,0.1432],[0.55,0.3188],[0.8535,0.4704],[0.4775,0.1868],[0.547,0.3252],[0.388,0.37],[0.499,0.1476],[0.487,0.1124],[0.4325,0.082],[0.233,0.5148],[0.398,0.1368],[0.318,0.398],[0.7385,0.4548],[0.586,0.2276],[0.4565,0.102],[0.2405,0.2092],[0.709,0.4452],[0.385,0.3836]],"grid":10};
+  var ROUND=[14,15,16,17,18,19,20,21,23,24,25,30,31,32,33,36,37,38,40,41,43,44];
+  var sec=id('show'), stage=sec.querySelector('.stage'), cv=id('bits'), cx=cv.getContext('2d'), set=id('set'), title=id('title'), wall=id('wall'), say=id('say'), hello=id('hello'), li=[].slice.call(id('lines').children), vine=id('vine');
+  var live=matchMedia('(prefers-reduced-motion:no-preference) and (min-height:521px)');
+  var w=0,h=0,dpr=1,P={},raf=0,last=-1,bits=[],sheet=new Image(),ready=false;
+  var seed=7; function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647}
+  function cl(x){return x<0?0:x>1?1:x}
+  function seg(p,a,b){return cl((p-a)/(b-a))}
+  function io(t){return t*t*(3-2*t)}
+  function mix(a,b,t){return a+(b-a)*t}
+  // every place in the wave, shuffled, then the portrait's own pieces take the first ones
+  var slots=[]; D.cols.forEach(function(n,c){for(var k=0;k<n;k++) slots.push([c,k-(n-1)/2])});
+  for(var i=slots.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=slots[i];slots[i]=slots[j];slots[j]=t}
+  slots.forEach(function(s,n){
+    var own=n<D.pos.length;
+    bits.push({c:s[0],k:s[1],s:own?n:ROUND[Math.floor(rnd()*ROUND.length)],own:own?D.pos[n]:null,x:rnd(),y:rnd(),r:rnd()*6.28,spin:(rnd()-.5)*9,d:rnd(),sw:rnd()*6.28,late:rnd()<.22});
+  });
+  function size(){
+    w=stage.clientWidth; h=live.matches&&root.className?stage.clientHeight:cv.clientHeight; dpr=Math.min(2,devicePixelRatio||1);
+    cv.width=Math.round(w*dpr); cv.height=Math.round(h*dpr);
+    var still=!live.matches||!root.className, wide=still?w>h:w>=960, bar=still?0:wide?0:74, th=title.offsetHeight;
+    var pw=wide?Math.min(h*.86,w*.56):Math.max(w*1.01,Math.min(w*1.16,(h-th+14)/1.1625)), ph=pw*1.25;
+    P={wide:wide,pw:pw,ph:ph,px:wide?w*.97-pw:(w-pw)/2-w*.01,py:h-ph+(wide?h*.02:ph*.07)};
+    // phones: time runs down the screen. Wide screens: left to right.
+    if(wide){P.step=w*.88/47;P.a0=w*.06+P.step/2;P.mid=h*(still?.5:.6);P.pk=Math.min(P.step*.86,h*(still?.9:.5)/21)}
+    else{var top=still?10:Math.max(h*.225,hello.offsetHeight+38,li[0].offsetHeight+38,li[1].offsetHeight+38);P.step=(h-top-bar-18)/47;P.a0=top+P.step/2;P.mid=w/2;P.pk=Math.min(P.step*1.2,w*.94/21)}
+    P.z=Math.max(P.step,P.pk)*1.75;
+    set.style.width=pw+'px'; set.style.height=ph+'px';
+    last=-1;
+  }
+  function piece(b,x,y,z,r,al){
+    if(al<=0||x<-40||y<-40||x>w+40||y>h+40) return;
+    var c=Math.cos(r)*z*dpr/64, s=Math.sin(r)*z*dpr/64;
+    cx.globalAlpha=al; cx.setTransform(c,s,-s,c,x*dpr,y*dpr);
+    cx.drawImage(sheet,(b.s%D.grid)*64,Math.floor(b.s/D.grid)*64,64,64,-32,-32,64,64);
+  }
+  function draw(p){
+    cx.setTransform(1,0,0,1,0,0); cx.clearRect(0,0,cv.width,cv.height);
+    var still=!live.matches||!root.className;
+    if(still) p=.75;
+    var away=io(seg(p,.07,.27)), night=io(seg(p,.17,.29)), play=seg(p,.37,.73), head=play*47, open=io(seg(p,.77,.93));
+    if(!still){
+      set.style.transform='translate('+P.px+'px,'+(P.py+away*(h-P.py+40))+'px)';
+      set.style.opacity=1-seg(p,.15,.18);
+      title.style.transform='translateY('+(-io(seg(p,.05,.2))*h*.62)+'px)';
+      title.style.opacity=p>.22?0:1;
+      wall.style.opacity=1-night;
+      say.style.opacity=p<.26||open>.5?0:1;
+      hello.style.opacity=io(seg(p,.28,.33))*(1-seg(p,.43,.455));
+      li.forEach(function(e,n){var a=.46+n*.1;e.style.opacity=io(seg(p,a,a+.02))*(1-(n<2?seg(p,a+.08,a+.1):seg(p,.765,.785)))});
+      var o=50-50*open; vine.style.clipPath=P.wide?'inset('+o*(P.mid/h*2)+'% 0 '+o*((h-P.mid)/h*2)+'% 0)':'inset(0 '+o+'%)';
+    }
+    if(!ready) return;
+    var big=P.pw*.046;
+    for(var i=0;i<bits.length;i++){
+      var b=bits[i], a=P.a0+b.c*P.step, o2=b.k*P.pk, lit=still?1:cl(head-b.c+.5), near=still?0:Math.max(0,1-Math.abs(head-b.c)/2.4)*(play>0&&play<1?1:0);
+      o2*=1+near*.22;
+      var sx=P.wide?a:P.mid+o2, sy=P.wide?P.mid+o2:a, x=sx,y=sy,r=b.r,z=P.z*(1+near*.3), al=mix(.42,1,lit);
+      if(still){piece(b,x,y,z,r,1);continue}
+      // the fall: from where the camera froze it, or from above the frame, into its place in the wave
+      var t=seg(p,.02+b.d*.1,.2+b.d*.12);
+      if(t<1){
+        var e=io(t), fx,fy;
+        if(b.own){fx=P.px+b.own[0]*P.pw;fy=P.py+b.own[1]*P.ph}
+        else{fx=b.x*w;fy=-60-b.y*h*.9}
+        x=mix(fx,sx,e)+Math.sin(t*7+b.sw)*Math.sin(t*3.14)*w*.05; y=mix(fy,sy,e)+Math.sin(t*3.14)*h*.06;
+        z=mix(big,P.z,e); r=mix(b.own?0:b.r-b.spin,b.r,e)+Math.sin(t*3.14)*b.spin*.6; al=mix(1,al,seg(t,.7,1));
+      }
+      // the wave parts, and some of it comes down over the couple
+      var q=seg(p,.765+b.d*.02,.92);
+      if(q>0){
+        var dir=b.k>=0?1:-1, u=q*q*(P.wide?h:w)*(.7+b.x*.5)*dir;
+        if(P.wide) y+=u; else x+=u;
+        r+=q*b.spin;
+        if(b.late){var f=seg(p,.83+b.d*.05,1.04);if(f>0){x=b.x*w+Math.sin(f*8+b.sw)*w*.04;y=-40+f*(h*1.25)*(.45+b.y*.75);z=big*1.15;r=b.r+f*b.spin*1.5;al=1}}
+      }
+      piece(b,x,y,z,r,al);
+    }
+    cx.setTransform(1,0,0,1,0,0); cx.globalAlpha=1;
+  }
+  function go(){if(!raf) raf=requestAnimationFrame(function(){
+    raf=0; var r=sec.getBoundingClientRect(); if(r.bottom<-50||r.top>innerHeight+50) return;
+    var p=cl(-r.top/Math.max(1,r.height-h)); if(p===last) return; last=p; draw(p);
+  })}
+  function reset(){
+    if(!live.matches||!root.className)[set,title,wall,say,hello,vine].concat(li).forEach(function(e){e.style.cssText=''});
+    size(); if(!live.matches||!root.className){set.style.cssText='';draw(1)} else go();
+  }
+  sheet.onload=function(){ready=true;reset()}; sheet.src='img/confetti.webp';
+  addEventListener('scroll',function(){if(live.matches) go()},{passive:true});
+  var lw=0,lh=0; addEventListener('resize',function(){if(stage.clientWidth===lw&&cv.clientHeight===lh) return;lw=stage.clientWidth;lh=cv.clientHeight;reset()});
+  if(live.addEventListener) live.addEventListener('change',reset);
+  reset();
+})();
+</script>
+</body>
+</html>
