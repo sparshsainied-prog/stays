@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Autarky Farm Stay, Bowraville, on the Nambucca River</title>
+<meta name="description" content="An off-grid house for four on a certified organic market garden at Bowraville NSW, with a swimming hole a short walk away and a platypus in it.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Autarky Farm Stay">
+<meta property="og:description" content="An off-grid house for four at Bowraville, with a platypus in the swimming hole.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/autarkyfarm/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/autarkyfarm/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&family=Federo&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#0f3128;--pool:#2c5d49;--shallow:#5c7e5b;--tile:#d5e3dd;--ink:#17241f;--soft:#43544d;--dahlia:#f0825f;--rule:#9db3aa;
+--show:"Federo","Gill Sans",sans-serif;--text:"Commissioner",system-ui,sans-serif;--bar:calc(68px + env(safe-area-inset-bottom))}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--deep)}
+body{margin:0;background:var(--tile);color:var(--ink);font:400 1.0625rem/1.6 var(--text);padding-bottom:var(--bar)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--show);font-weight:400;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.5rem,9.5vw,4.75rem)}
+h3{font-size:1.75rem;line-height:1.15}
+p{margin:0 0 1em;text-wrap:pretty;max-width:60ch}
+:focus-visible{outline:3px solid #1d4fd0;outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.strip{margin:0;max-width:none;background:var(--deep);color:#fff;font-size:.875rem;line-height:1.35;padding:.6rem 1.25rem;text-align:center}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.7rem 1.5rem;font-weight:600;text-decoration:none;background:var(--dahlia);color:#1c120d;border-radius:26px 26px 26px 6px}
+.btn:hover{background:#ff9a78}
+
+/* the swimming hole */
+.dive{position:relative;background:var(--deep)}
+.stage{position:relative;height:100svh;min-height:520px;overflow:hidden;color:#fff;isolation:isolate;--pw:116vw}
+.stage>*{position:absolute}
+.view{inset:0}
+.view img{width:100%;height:100%;object-fit:cover}
+.view::after{content:"";position:absolute;inset:0;background:linear-gradient(#071a14d9,#071a1499 30%,#071a1400 56%)}
+.hole img{object-position:45% 100%}
+.home img{height:122%}
+.water,.swim,.home{display:none}
+.say{left:1.25rem;right:1.25rem;top:clamp(1.75rem,7svh,4.5rem)}
+.say p{margin:1rem 0 0;font-weight:600;font-size:1.125rem;line-height:1.45;max-width:21em}
+.say h1{font-size:clamp(4.6rem,24vw,11rem);line-height:.84}
+.say .line{font-family:var(--show);font-weight:400;font-size:clamp(2.5rem,11.5vw,4.4rem);line-height:1.03;margin:0;max-width:9em;text-wrap:balance}
+.beat{display:none}
+.go .dive{height:640svh}
+.go .stage{position:sticky;top:0}
+.go .beat{display:block;opacity:0}
+.go .home{display:block;opacity:0}
+.go .water{display:block;left:-4%;width:108%;top:0;height:124svh;transform:translate3d(0,100svh,0);will-change:transform}
+.go .swim{display:block;inset:0;opacity:0;overflow:hidden}
+.water .lip{position:absolute;left:-5%;bottom:calc(100% - 1px);width:110%;height:34px}
+.water .body{position:absolute;inset:0;background:linear-gradient(#5c7e5b,#3c6b50 16%,#22503f 48%,#0f3128 84%)}
+.shafts{position:absolute;inset:0;width:100%;height:100%}
+.beast{position:absolute;left:0;top:43svh;width:var(--pw);will-change:transform}
+.beast>img{position:relative;width:100%}
+.beast .ft{position:absolute;width:21%;height:auto;top:62%;left:27%;transform-origin:45% 4%}
+.beast .hd{width:15%;left:62%;top:60%}
+.bub{position:absolute;inset:0;width:100%;height:140%;will-change:transform}
+.bed{position:absolute;left:-4%;bottom:-2%;width:108%;height:26svh;will-change:transform}
+
+.sec{padding:clamp(3.75rem,10vw,7.5rem) 0}
+.lede{font-size:1.1875rem;line-height:1.55;margin-top:1.4rem}
+
+.house .top{display:grid;gap:1.25rem}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:2.25rem}
+.gal figure{margin:0}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.gal .wide{grid-column:1/-1}.gal .wide img{aspect-ratio:3/2}
+figcaption{font-size:.9375rem;line-height:1.4;color:var(--soft);padding:.5rem 0 .7rem}
+.facts{margin:2rem 0 0;display:grid;gap:0}
+.facts div{display:grid;grid-template-columns:6.5rem 1fr;gap:1rem;padding:.85rem 0;border-top:1px solid var(--rule)}
+.facts dt{font-family:var(--show);font-size:1.2rem;line-height:1.4}
+.facts dd{margin:0}
+
+.fridge{background:var(--pool);color:#fff}
+.fridge .wrap{display:grid;gap:2rem}
+.fridge img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 78%}
+.fridge q,.road q{font-family:var(--show);font-size:1.6rem;line-height:1.25;quotes:"\201C" "\201D";display:block}
+.who{display:block;font-size:.9375rem;margin-top:.5rem}
+
+.mob .lead{width:100vw;margin-left:calc(50% - 50vw);max-width:none;margin-top:2rem;aspect-ratio:4/3;object-fit:cover;object-position:78% 50%}
+.mob .pair{display:grid;gap:2rem;margin-top:2rem}
+.mob .pair img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.mob .pair p{margin:.8rem 0 0}
+
+.road{background:#fff}
+.road .wrap{display:grid;gap:2rem}
+.road li{padding:1.2rem 0;border-top:1px solid var(--rule)}
+.road ul{list-style:none;margin:0;padding:0}
+
+.fam{position:relative;background:#101a16;color:#fff}
+.fam img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.fam .txt{padding:2.25rem 1.25rem 3.5rem}
+
+.book ol{margin:1.75rem 0 2rem;padding:0;list-style:none;display:grid;gap:1.2rem}
+.book li b{display:block;font-family:var(--show);font-weight:400;font-size:1.5rem;line-height:1.3}
+footer{background:var(--deep);color:#e4ece8;padding:2rem 0;font-size:.9375rem}footer p{margin:0}
+.bar{position:fixed;inset:auto 0 0;z-index:9;display:flex;gap:.9rem;align-items:center;justify-content:space-between;background:var(--deep);color:#fff;padding:9px max(1.25rem,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom)) max(1.25rem,env(safe-area-inset-left))}
+.bar span{font-family:var(--show);font-size:1.4rem;line-height:1}
+
+@media(min-width:800px){
+.stage{--pw:max(62vw,900px)}
+.say{left:max(2rem,calc(50vw - 560px));top:clamp(2rem,9svh,6rem)}
+.say h1{font-size:clamp(7rem,min(15vw,30svh),14rem)}
+.say .line{font-size:clamp(3rem,min(5.6vw,10svh),5.25rem)}
+.beast{top:40svh}
+.hole img{object-position:50% 60%}
+.house .top{grid-template-columns:6fr 5fr;gap:4rem;align-items:end}
+.gal{grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3.5rem}
+.gal .wide{grid-column:span 2}.gal img,.gal .wide img{aspect-ratio:auto;height:clamp(260px,25vw,360px)}
+.fridge .wrap{grid-template-columns:5fr 6fr;gap:4rem;align-items:center}
+.mob .lead{aspect-ratio:21/9;object-position:50% 60%}
+.mob .pair{grid-template-columns:7fr 5fr;gap:3rem}
+.mob .pair img{aspect-ratio:auto;height:400px}
+.road .wrap{grid-template-columns:1fr 1fr;gap:4rem}
+.fam{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.fam img{aspect-ratio:auto;height:min(80vh,720px)}
+.fam .txt{padding:3rem clamp(2rem,6vw,6rem)}
+.book ol{grid-template-columns:repeat(3,1fr);gap:2.5rem}
+}
+</style>
+</head>
+<body>
+<p class="strip">A website idea made by Lampbound Studio for Bryce and Camilla at Autarky Farm. Not their official site.</p>
+
+<main>
+<section class="dive" aria-label="Autarky Farm and its swimming hole">
+  <div class="stage">
+    <div class="view hole"><picture><source media="(min-width:800px)" srcset="img/hole-wide.jpg"><img src="img/hole.jpg" width="1440" height="1679" alt="The green swimming hole at Autarky Farm, with trees down to the bank" fetchpriority="high"></picture></div>
+    <div class="view home"><picture><source media="(min-width:800px)" srcset="img/house-dusk.jpg"><img src="img/house-dusk-tall.jpg" width="1280" height="1704" alt=""></picture></div>
+    <div class="water" aria-hidden="true">
+      <svg class="lip" viewBox="0 0 1200 34" preserveAspectRatio="none"><path fill="#5c7e5b" d="M0 34V20C60 6 110 8 170 18S290 30 350 17S470 4 540 16S660 31 730 18S850 5 920 17S1050 30 1110 16S1180 10 1200 14V34Z"/></svg>
+      <div class="body"></div>
+      <svg class="shafts" viewBox="0 0 100 100" preserveAspectRatio="none"><defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf4cd" stop-opacity=".3"/><stop offset="1" stop-color="#eaf4cd" stop-opacity="0"/></linearGradient><filter id="haze" x="-30%" width="160%"><feGaussianBlur stdDeviation="2.2 1"/></filter></defs><g fill="url(#sun)" filter="url(#haze)"><path d="M22 0H30L14 62H-12Z"/><path d="M44 0H48L38 48H26Z"/><path d="M68 0H82L72 70H44Z"/><path d="M92 0H97L96 44H82Z"/></g></svg>
+    </div>
+    <div class="swim" aria-hidden="true">
+      <svg class="bub" viewBox="0 0 400 1000" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#e4f2e4" stroke-width="1.6" opacity=".6"><circle cx="70" cy="640" r="5"/><circle cx="82" cy="600" r="3"/><circle cx="64" cy="560" r="7"/><circle cx="150" cy="820" r="4"/><circle cx="160" cy="780" r="6"/><circle cx="300" cy="700" r="4"/><circle cx="312" cy="655" r="8"/><circle cx="296" cy="610" r="3"/><circle cx="345" cy="880" r="5"/><circle cx="230" cy="930" r="3"/></g></svg>
+      <div class="beast"><img class="ft" src="img/foot.webp" width="300" height="300" alt=""><img class="ft hd" src="img/foot.webp" width="300" height="300" alt=""><img src="img/platypus.webp" width="1300" height="460" alt=""></div>
+      <svg class="bed" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice"><path fill="#0d2b23" d="M0 260V150C50 128 130 132 176 158C214 118 330 108 402 152C440 138 486 140 512 160C566 112 742 104 806 156C850 134 930 136 968 160C1030 126 1140 126 1200 152V260Z"/><path fill="#071d17" d="M0 260V206C90 176 196 182 262 214C330 184 452 186 520 218C604 190 700 190 772 220C860 186 966 188 1030 214C1090 198 1150 196 1200 206V260Z"/></svg>
+    </div>
+    <div class="say" id="name"><h1>Autarky Farm</h1><p>A farm stay for four at Bowraville, NSW, with the Nambucca River along one side.</p></div>
+    <div class="say beat"><p class="line">There’s a swimming hole on the farm.</p></div>
+    <div class="say beat"><p class="line">You share it with a platypus.</p></div>
+    <div class="say beat"><p class="line">It hunts with its eyes shut.</p></div>
+    <div class="say beat"><p class="line">The house is a short walk back.</p></div>
+  </div>
+</section>
+
+<section class="sec house">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h2>A new house, built with the farm’s own timber</h2>
+        <p class="lede">It’s off the grid, running on solar and a battery. The dining table looks through folding doors to the verandah and the paddocks.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Sleeps</dt><dd>Four: a queen bed, and a queen fold-out couch in the lounge. Cots are available.</dd></div>
+        <div><dt>Warm</dt><dd>A wood fire, and air conditioning</dd></div>
+        <div><dt>Outside</dt><dd>A big verandah with a barbecue</dd></div>
+        <div><dt>Also</dt><dd>Full kitchen, Wi-Fi, washing machine, dryer. No TV.</dd></div>
+      </dl>
+    </div>
+    <div class="gal">
+      <figure class="wide"><img src="img/kitchen.jpg" width="1000" height="667" loading="lazy" alt="White kitchen island with three stools on a polished timber floor, pale green tiles behind"><figcaption>The kitchen</figcaption></figure>
+      <figure><img src="img/bath.jpg" width="1000" height="1500" loading="lazy" alt="Freestanding bath beside corner windows with trees outside"><figcaption>The bath. Zoe saw shooting stars from it.</figcaption></figure>
+      <figure><img src="img/fire.jpg" width="1000" height="1500" loading="lazy" alt="Black wood heater on a tiled hearth"><figcaption>The fire</figcaption></figure>
+      <figure><img src="img/bedroom.jpg" width="1000" height="1500" loading="lazy" alt="Queen bed in a white timber-lined room with morning sun on the wall"><figcaption>The bedroom</figcaption></figure>
+      <figure><img src="img/doors.jpg" width="1000" height="1500" loading="lazy" alt="Open folding doors onto a timber verandah, garden rows and hills beyond"><figcaption>From the table</figcaption></figure>
+      <figure class="wide"><img src="img/chairs.jpg" width="1000" height="1500" loading="lazy" alt="Two cane chairs with patterned cushions on the verandah" style="object-position:50% 82%"><figcaption>The verandah</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec fridge">
+  <div class="wrap">
+    <img src="img/veg.jpg" width="1000" height="1500" loading="lazy" alt="A bowl of ripe tomatoes and a row of garlic on the kitchen bench">
+    <div>
+      <h2>Look in the fridge first</h2>
+      <p class="lede">The farm is a certified organic market garden, so some of its vegetables are waiting when you arrive. Guests write about eggs and fresh milk too.</p>
+      <p>You can also ask about the farm’s sausages and steaks before you come. The barbecue is on the verandah.</p>
+      <q>We had preordered sausages for our dinner - absolutely delicious</q><span class="who">Susie, Airbnb review</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec mob">
+  <div class="wrap">
+    <h2>The alpacas come to you</h2>
+    <p class="lede">Susie’s family had two of them wander down during breakfast on the verandah. They roam the farm as they like.</p>
+    <img class="lead" src="img/alpacas.jpg" width="1600" height="739" loading="lazy" alt="A white alpaca and a brown alpaca on the lawn beside the house">
+    <div class="pair">
+      <div><img src="img/cows.jpg" width="1200" height="957" loading="lazy" alt="Belted cattle behind a steel farm gate"><p>There are cows, horses and chickens as well. Kids have helped feed the horses and collect the eggs.</p></div>
+      <div><img src="img/horse.jpg" width="1000" height="1250" loading="lazy" alt="A buckskin horse standing in long grass"><p>Stay two nights and you can have a farm tour. There’s a map in the house for finding your own way to the creeks, little bridges and orchards.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec road">
+  <div class="wrap">
+    <div>
+      <h2>Halfway up the coast, with a car charger</h2>
+      <p class="lede">Some guests book one night to break up the drive between Sydney and Queensland, then write that they wish they’d had longer.</p>
+      <p>There’s a Tesla charger at the house for electric cars.</p>
+    </div>
+    <ul>
+      <li><q>It was the perfect halfway stop on our drive from Queensland to the Central Coast.</q><span class="who">Christina, July 2026, Airbnb</span></li>
+      <li><q>One night is not nearly enough.</q><span class="who">Bec, November 2026, Airbnb</span></li>
+      <li><q>We went on bush walks, swam in the river and canoed with a platypus!</q><span class="who">Patrice, August 2026, Airbnb</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fam">
+  <img src="img/river-air.jpg" width="1400" height="1400" loading="lazy" alt="The river bending past green paddocks at sunset, seen from the air">
+  <div class="txt">
+    <h2>Bryce and Camilla’s place</h2>
+    <p class="lede">They’ve been market gardeners for more than 20 years and live here with their four boys. Camilla loves horses and farming. Bryce says he’s into just about anything.</p>
+    <p>Their 82 Airbnb reviews average 5.0.</p>
+  </div>
+</section>
+
+<section class="sec book" id="book">
+  <div class="wrap">
+    <h2>Come for a swim</h2>
+    <ol>
+      <li><b>Pick your dates</b>Live dates and prices are on Airbnb for now. Your own booking page would sit here.</li>
+      <li><b>Find the mailbox</b>The farm is on North Arm Road, Bowraville. Check in after 3 pm.</li>
+      <li><b>Bring swimmers</b>The house has the farm map. Check out before 10 am.</li>
+    </ol>
+    <a class="btn" href="https://www.airbnb.com.au/rooms/1578722848199647645">Check dates on Airbnb</a>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>A preview made by Lampbound Studio for Autarky Farm. Not affiliated, not live. Photos and reviews are from the Airbnb listing. The platypus is a drawing.</p></div></footer>
+<div class="bar"><span>Autarky Farm</span><a class="btn" href="https://www.airbnb.com.au/rooms/1578722848199647645">Check dates</a></div>
+
+<script>
+(function(){
+var root=document.documentElement,ok=matchMedia('(prefers-reduced-motion: no-preference)');
+function q(s){return document.querySelector(s)}
+var dive=q('.dive'),water=q('.water'),swim=q('.swim'),home=q('.home'),name=q('#name'),beast=q('.beast'),bub=q('.bub'),bed=q('.bed'),ft=q('.ft'),hd=q('.hd');
+var beats=[].slice.call(document.querySelectorAll('.beat')),when=[[.11,.22],[.33,.47],[.50,.65],[.85,2]],tick=false;
+function ramp(p,a,b){return Math.min(1,Math.max(0,(p-a)/(b-a)))}
+function ease(t){return t*t*(3-2*t)}
+function draw(){
+  tick=false;if(!root.classList.contains('go'))return;
+  var r=dive.getBoundingClientRect(),vh=q('.stage').offsetHeight,vw=innerWidth,p=Math.min(1,Math.max(0,-r.top/(r.height-vh)));
+  /* under: the water climbs the screen. up: it falls past you again */
+  var lvl=ease(ramp(p,.06,.31))-ease(ramp(p,.69,.84));
+  water.style.transform='translate3d('+Math.sin(p*40)*1.2+'vw,'+(vh*(1.02-1.2*lvl))+'px,0)';
+  home.style.opacity=p>.5?1:0;
+  var w=beast.offsetWidth,t=ramp(p,.30,.70);
+  swim.style.opacity=Math.min(ramp(p,.28,.33),1-ramp(p,.66,.70));
+  /* it coasts through the middle so you get a look at it */
+  var m=t+Math.sin(t*Math.PI*2)*.09;
+  beast.style.transform='translate3d('+(vw*1.02-(vw*1.02+w)*m)+'px,'+(Math.sin(t*9)*2.4)+'svh,0) rotate('+(Math.sin(t*9+1)*3.2)+'deg)';
+  ft.style.transform='rotate('+(8+Math.sin(t*44)*38)+'deg)';
+  hd.style.transform='rotate('+(-30+Math.sin(t*44+2)*16)+'deg)';
+  bub.style.transform='translate3d(0,'+(20-t*62)+'%,0)';
+  bed.style.transform='translate3d('+(t*-3)+'%,'+((1-ease(ramp(p,.28,.42)))*70)+'%,0)';
+  name.style.opacity=1-ramp(p,.07,.105);
+  beats.forEach(function(b,i){var k=when[i];b.style.opacity=Math.min(ramp(p,k[0],k[0]+.025),1-ramp(p,k[1]-.025,k[1]))});
+}
+function ask(){if(!tick){tick=true;requestAnimationFrame(draw)}}
+function mode(){
+  root.classList.toggle('go',ok.matches);
+  if(!ok.matches)[water,swim,home,name,beast,bub,bed,ft,hd].concat(beats).forEach(function(e){e.removeAttribute('style')});
+  ask();
+}
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);
+ok.addEventListener('change',mode);mode();
+})();
+</script>
+</body>
+</html>
