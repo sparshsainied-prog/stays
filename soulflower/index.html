@@ -56,7 +56,7 @@ a{color:inherit}
 /* the bubbles */
 .blow{position:relative;height:620svh;background:var(--sky)}
 .stage{position:sticky;top:0;height:100svh;overflow:hidden}
-.girls{position:absolute;left:50%;top:40%;width:min(84vw,24rem);transform:translate(-50%,-50%);border-radius:14px;box-shadow:0 12px 30px rgba(23,58,67,.2)}
+.girls{position:absolute;left:50%;top:40%;width:min(84vw,24rem,62svh);transform:translate(-50%,-50%);border-radius:14px;box-shadow:0 12px 30px rgba(23,58,67,.2)}
 .girls img{border-radius:14px}
 .blow-note{position:absolute;left:1.25rem;right:1.25rem;bottom:calc(var(--bar) + 1rem);font-size:1rem;max-width:30rem;transition:opacity .3s}
 .blow-note b{font-family:var(--display);font-weight:600;font-size:1.25rem;display:block;line-height:1.2}
@@ -83,16 +83,16 @@ a{color:inherit}
 }
 
 /* still version (reduced motion or no JS) */
-.still .blow{height:auto;padding:3rem 0}
-.still .stage{position:static;height:auto;overflow:visible;display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:center;padding:0 1.25rem}
-.still .girls,.still .blow-note,.still .win,.still .cap{position:static;transform:none;opacity:1}
-.still .girls{width:min(100%,24rem)}
-.still .blow-note{width:100%;max-width:34rem}
-.still .bub{display:none}
-.still .win{--d:min(40vw,13rem)}
-.still .cap{display:none}
-.still .swallow{position:relative;clip-path:none;width:100%;height:80svh;border-radius:14px;overflow:hidden}
-.still .swallow .q{opacity:1}
+.still .blow,html:not(.js) .blow{height:auto;padding:3rem 0}
+.still .stage,html:not(.js) .stage{position:static;height:auto;overflow:visible;display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:center;padding:0 1.25rem}
+.still .girls,.still .blow-note,.still .win,.still .cap,html:not(.js) .girls,html:not(.js) .blow-note,html:not(.js) .win,html:not(.js) .cap{position:static;transform:none;opacity:1}
+.still .girls,html:not(.js) .girls{width:min(100%,24rem)}
+.still .blow-note,html:not(.js) .blow-note{width:100%;max-width:34rem}
+.still .bub,html:not(.js) .bub{display:none}
+.still .win,html:not(.js) .win{--d:min(40vw,13rem)}
+.still .cap,html:not(.js) .cap{display:none}
+.still .swallow,html:not(.js) .swallow{position:relative;clip-path:none;width:100%;height:80svh;border-radius:14px;overflow:hidden}
+.still .swallow .q,html:not(.js) .swallow .q{opacity:1}
 
 /* nikki */
 .nikki{background:var(--sea);color:var(--sky);padding:4rem 0}
@@ -185,7 +185,7 @@ footer p{margin:0 0 .5em}
     <figure class="girls" id="girls" style="margin:0">
       <img src="img/bubbles.jpg" width="666" height="666" alt="Two girls in white lace dresses and flower crowns blowing bubbles at a wedding">
     </figure>
-    <p class="blow-note" id="note"><b>Bubbles, right on cue.</b>Nikki wrote about a little girl at Brendon and Tara’s ceremony who knew just when to blow bubbles, right on cue.</p>
+    <p class="blow-note" id="note"><b>Bubbles, right on cue.</b>Nikki wrote about a little girl at Brendon and Tara’s ceremony who knew just when to blow bubbles. These two blew theirs at another of her weddings.</p>
     <div class="win" style="--d:min(62vw,20rem)"><img src="img/rings.jpg" width="526" height="530" alt="Tara and Brendon exchanging rings in front of a curtain of white ribbons, Nikki reading beside them"></div>
     <p class="cap">“I ask that you accept this ring.”</p>
     <div class="win" style="--d:min(58vw,19rem)"><img src="img/signing.jpg" width="526" height="587" alt="The signing table with sunflowers, and Olive the dog in a yellow tutu"></div>
@@ -221,7 +221,7 @@ footer p{margin:0 0 .5em}
     <h2 id="c">Ceremonies</h2>
     <p class="intro">Weddings, and the other rites of passage in a family’s life.</p>
     <ul class="list">
-      <li><h3>Weddings</h3><span class="fee">Ask Nikki</span><p>Same sex ceremonies too. A $250 deposit on lodging your Notice of Intended Marriage holds your date, and the balance is due a month before.</p></li>
+      <li><h3>Weddings</h3><span class="fee">Ask Nikki</span><p>Same sex ceremonies too. A non-refundable $250 deposit on lodging your Notice of Intended Marriage holds your date, and the balance is due a month before.</p></li>
       <li><h3>Renewal of vows</h3><span class="fee">$850</span><p>A way for a married couple to reaffirm their commitment, with no legal paperwork to complete.</p></li>
       <li><h3>Naming ceremonies</h3><span class="fee">$850</span><p>For babies, older children, adults, or a blended family as part of a wedding.</p></li>
       <li><h3>Blessingways</h3><span class="fee">Ask Nikki</span><p>All about nurturing the mother as she awaits her baby. An alternative to a baby shower.</p></li>
@@ -256,8 +256,8 @@ footer p{margin:0 0 .5em}
 <section class="ask" id="ask" aria-labelledby="a">
   <div class="wrap">
     <h2 id="a">Ask about your date</h2>
-    <p>Tell Nikki a little about your story and she’ll be in touch.</p>
-    <form id="enq" novalidate>
+    <p>Tell Nikki a little about your story.</p>
+    <form id="enq" method="post" novalidate>
       <div><label for="f-name">Your names</label><input id="f-name" name="name" autocomplete="name" required></div>
       <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
       <div><label for="f-phone">Phone (optional)</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
