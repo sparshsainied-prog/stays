@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>The Lookout Cabin, Adventure Bay, Bruny Island</title>
+<meta name="description" content="An architect-designed cabin for two above the sea on Bruny Island. No TV and no wifi, but a wood heater, a king bed and a very big window.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Lookout Cabin, Bruny Island">
+<meta property="og:description" content="There’s no TV. Sea eagles and pademelons are on instead.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/lookoutcabin/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/lookoutcabin/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/view.jpg">
+<style>
+:root{--steel:#15181b;--rust:#a3421c;--concrete:#d3d8d9;--pane:#eef1f2;--sea:#26485a;--ink:#15181b;--soft:#4b5358;
+--face:"Schibsted Grotesk","Helvetica Neue",Helvetica,sans-serif;--bar:calc(70px + env(safe-area-inset-bottom))}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--steel)}
+body{margin:0;background:var(--pane);color:var(--ink);font:400 1.0625rem/1.6 var(--face);padding-bottom:var(--bar)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.35rem,9.6vw,4.4rem)}
+h3{font-size:1.4rem;line-height:1.15;letter-spacing:-.02em}
+p{margin:0 0 1em;max-width:60ch;text-wrap:pretty}
+:focus-visible{outline:3px solid #0b6bd6;outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.strip{background:var(--steel);color:#fff;font-size:.875rem;line-height:1.35;padding:.6rem 1.25rem;text-align:center;margin:0;max-width:none}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.7rem 1.4rem;font-weight:600;text-decoration:none;background:var(--rust);color:#fff}
+.btn:hover{background:#863312}
+.lede{font-size:1.1875rem;line-height:1.5}
+
+/* the window */
+.tv{background:var(--steel);color:#fff}
+.stage{position:relative;height:calc(100svh - var(--bar));min-height:520px;overflow:hidden;--u:calc((100svh - var(--bar))/1130)}
+.set{position:absolute;top:0;left:50%;width:calc(1500*var(--u));height:calc(1130*var(--u));margin-left:calc(-770*var(--u))}
+.set>img,.dim{position:absolute;inset:0;width:100%;height:100%}
+.glass{position:absolute;left:30%;width:43%;top:23%;height:54.5%;background:#040506;overflow:hidden;opacity:0}
+.glass>img,.glass .mob img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.dim{background:#05080d;opacity:0;-webkit-mask:url(img/plate.webp) 0 0/100% 100%;mask:url(img/plate.webp) 0 0/100% 100%}
+.mob{position:absolute;inset:0;opacity:0}
+.glass .mob img{opacity:1;object-position:50% 100%}
+.pad{position:absolute;fill:#17120f;overflow:visible;aspect-ratio:1}.rim{fill:#e8b98a}
+.mob .dusk{position:absolute;inset:0;background:linear-gradient(#8d93a3 0,#c9a892 34%,#e6b487 56%,#b98a62 68%);opacity:.8}
+.turf{position:absolute;left:0;bottom:0;height:42%;width:auto;min-width:100%;fill:#333a24}
+.mum{height:60%;left:24%;top:11.5%}.joey{height:31%;left:70%;top:36.5%}
+.beam{position:absolute;left:0;right:0;top:calc(165*var(--u));height:calc(97*var(--u));display:grid;place-items:center;text-align:center}
+.beam span{grid-area:1/1;font-weight:800;letter-spacing:-.02em;font-size:clamp(1.15rem,5.6vw,2.2rem);line-height:1;padding:0 1rem;opacity:0}
+.beam span:first-child{opacity:1}
+.name{position:absolute;left:50%;width:calc(300*var(--u));margin-left:calc(-220*var(--u));top:calc(296*var(--u));text-align:center;color:var(--steel)}
+.name h1{font-size:calc(70*var(--u));line-height:.88;letter-spacing:-.05em}
+.say{position:absolute;left:0;right:0;bottom:0;height:calc(250*var(--u));background:#101418;display:grid;place-items:start center;text-align:center;padding-top:calc(48*var(--u))}
+.say p{grid-area:1/1;margin:0;padding:0 1.5rem;max-width:25em;font-size:clamp(1.125rem,4.9vw,1.5rem);line-height:1.35;font-weight:600;opacity:0}
+.say p:first-child{opacity:1}
+.stills{list-style:none;margin:0;padding:2.5rem 1.25rem;display:grid;gap:2.25rem;max-width:560px;margin-inline:auto}
+.stills img{width:100%}.stills h2{font-size:1.6rem;margin:.9rem 0 .35rem}.stills p{margin:0}
+.go .tv{height:640svh}.go .stage{position:sticky;top:0}.go .stills{display:none}
+
+.sec{padding:clamp(3.75rem,10vw,7rem) 0}
+.cabin .wrap{display:grid;gap:2rem}
+
+/* the listings page */
+.guide{background:var(--concrete)}
+.guide ol{list-style:none;margin:2.25rem 0 0;padding:0;border-top:4px solid var(--steel)}
+.guide li{border-bottom:1px solid #7d888c;padding:1.25rem 0;display:grid;gap:.35rem}
+.guide li>b{font-size:1.0625rem;font-weight:600;color:#86320f}
+.guide blockquote{margin:.35rem 0 0}.guide blockquote p{margin:0}
+.guide cite{font-style:normal;color:#414a4e;font-size:.9375rem}
+.guide .top{background:var(--steel);color:#fff;padding:1.6rem 1.25rem;margin:0 -1.25rem;border:0}
+.guide .top h3{font-size:clamp(2rem,9vw,3.4rem);line-height:.95}
+.guide .top>b{color:#f2a27f}.guide .top cite{color:#c9d0d3}
+.guide .top p{font-size:1.1875rem}
+
+/* inside */
+.inside h2{margin-bottom:2rem}
+.hearth{display:grid;gap:1.25rem}
+.hearth img{width:100%}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:.75rem}
+.pair img{width:100%;aspect-ratio:3/4;object-fit:cover}
+
+.build{background:var(--rust);color:#fff}
+.build .wrap{display:grid;gap:2rem}
+.build img{width:100%}
+
+.near .wrap{display:grid;gap:2.75rem}
+.near dl{margin:1.75rem 0 0}
+.near dl div{display:grid;grid-template-columns:5.6rem 1fr;gap:1rem;align-items:baseline;padding:.4rem 0}
+.near dt{font-size:1.125rem;order:2}.near dd{margin:0;font-weight:800;font-size:1.5rem;letter-spacing:-.03em;white-space:nowrap}
+.near ul{margin:1.25rem 0 0;padding-left:1.1em;display:grid;gap:.7rem}
+
+.book{background:var(--sea);color:#fff}
+.book .wrap{display:grid;gap:2rem}
+.book img{width:100%}
+.book .btn{background:#fff;color:var(--ink)}.book .btn:hover{background:var(--concrete)}
+footer{background:var(--steel);color:#d5dadc;padding:2rem 0;font-size:.9375rem}footer p{margin:0;max-width:75ch}
+.bar{position:fixed;inset:auto 0 0;z-index:9;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:var(--pane);border-top:1px solid #9aa4a8;padding:9px max(1.25rem,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(1.25rem,env(safe-area-inset-left))}
+.bar span{font-weight:800;letter-spacing:-.03em;font-size:1.1rem;line-height:1}
+
+@media(min-aspect-ratio:29/50){.glass{left:14%;width:84%}.mum{left:24%}.joey{left:58%}}
+@media(min-aspect-ratio:1/1){
+.stage{--u:max(calc(100vw/1458),calc((100svh - var(--bar))/900))}
+.set{top:calc(50% - 575*var(--u))}
+.beam{top:calc(50% - 410*var(--u))}.name{top:calc(50% - 265*var(--u))}
+.say{height:auto;padding:1rem 0 2.9rem}.say p{max-width:none}
+}
+@media(min-width:800px){
+.cabin .wrap{grid-template-columns:1.1fr 1fr;gap:4rem;align-items:end}
+.guide li{grid-template-columns:10rem 1fr 1.25fr;gap:2rem;align-items:baseline;padding:1.5rem 0}
+.guide blockquote{margin:0}.guide .top{padding:2.5rem 1.25rem;margin:0 -1.25rem}
+.hearth{grid-template-columns:1.7fr 1fr;gap:3rem;align-items:end}
+.pair{grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1rem}
+.build .wrap,.near .wrap,.book .wrap{grid-template-columns:1fr 1fr;gap:4rem;align-items:center}.near .wrap{align-items:start}
+}
+@media(max-height:560px){.stage{min-height:0}}
+</style>
+</head>
+<body>
+<p class="strip">A website idea made by Lampbound Studio for Dana at The Lookout Cabin. Not their official site.</p>
+<main>
+<section class="tv" aria-label="What’s on at The Lookout Cabin">
+  <div class="stage">
+    <div class="set">
+      <img src="img/view.jpg" width="1500" height="1130" alt="A dim room with two timber chairs at a round table, facing a wall of glass, a lawn, gum trees and the sea" fetchpriority="high">
+      <div class="glass"><img src="img/sun.jpg" width="1300" height="1025" alt=""><img src="img/eagle.jpg" width="1300" height="1328" alt="" style="object-position:50% 62%"><img src="img/stars.jpg" width="1200" height="1350" alt="" style="object-position:50% 45%">
+        <div class="mob"><img src="img/grass.jpg" width="900" height="1282" alt=""><div class="dusk"></div>
+          <svg class="pad mum" viewBox="0 0 200 200" aria-hidden="true"><use href="#pad" class="rim" y="-1.6"/><use href="#pad"/><circle cx="164" cy="65" r="2.2" fill="#f0c79a"/></svg>
+          <svg class="pad joey" viewBox="0 0 200 200" aria-hidden="true"><use href="#pad" class="rim" y="-2.4"/><use href="#pad"/><circle cx="164" cy="65" r="2.6" fill="#f0c79a"/></svg>
+          <svg class="turf" viewBox="0 0 1600 400" preserveAspectRatio="xMinYMin slice" aria-hidden="true"><path d="M0 40H1600V400H0ZM-5 44Q-3 32 1 23Q0 32 2 44ZM5 44Q7 32 1 24Q10 32 12 44ZM10 44Q12 25 13 9Q15 25 17 44ZM25 44Q27 21 20 2Q30 21 32 44ZM28 44Q30 25 33 9Q33 25 35 44ZM37 44Q39 31 34 21Q42 31 44 44ZM46 44Q48 18 40 -4Q51 18 53 44ZM59 44Q61 21 61 1Q64 21 66 44ZM67 44Q69 30 66 20Q72 30 74 44ZM71 44Q73 23 76 6Q76 23 78 44ZM78 44Q80 24 82 7Q83 24 85 44ZM91 44Q93 25 92 10Q96 25 98 44ZM95 44Q97 26 97 11Q100 26 102 44ZM103 44Q105 19 114 -3Q108 19 110 44ZM118 44Q120 33 121 26Q123 33 125 44ZM124 44Q126 19 127 -2Q129 19 131 44ZM135 44Q137 25 135 10Q140 25 142 44ZM139 44Q141 24 142 7Q144 24 146 44ZM148 44Q150 31 149 21Q153 31 155 44ZM155 44Q157 20 150 0Q160 20 162 44ZM162 44Q164 26 164 12Q167 26 169 44ZM174 44Q176 23 183 6Q179 23 181 44ZM184 44Q186 31 184 22Q189 31 191 44ZM187 44Q189 19 187 -3Q192 19 194 44ZM200 44Q202 26 202 12Q205 26 207 44ZM205 44Q207 27 217 13Q210 27 212 44ZM215 44Q217 25 215 9Q220 25 222 44ZM228 44Q230 32 223 23Q233 32 235 44ZM234 44Q236 29 246 18Q239 29 241 44ZM242 44Q244 30 239 19Q247 30 249 44ZM248 44Q250 31 251 21Q253 31 255 44ZM258 44Q260 33 263 25Q263 33 265 44ZM268 44Q270 19 271 -2Q273 19 275 44ZM277 44Q279 18 281 -4Q282 18 284 44ZM279 44Q281 29 283 17Q284 29 286 44ZM295 44Q297 21 302 2Q300 21 302 44ZM303 44Q305 20 299 -1Q308 20 310 44ZM307 44Q309 30 315 20Q312 30 314 44ZM315 44Q317 29 321 18Q320 29 322 44ZM326 44Q328 31 330 21Q331 31 333 44ZM334 44Q336 28 329 15Q339 28 341 44ZM342 44Q344 28 347 15Q347 28 349 44ZM355 44Q357 24 352 8Q360 24 362 44ZM359 44Q361 30 366 20Q364 30 366 44ZM371 44Q373 32 366 23Q376 32 378 44ZM372 44Q374 22 371 3Q377 22 379 44ZM385 44Q387 31 380 22Q390 31 392 44ZM393 44Q395 24 394 8Q398 24 400 44ZM400 44Q402 33 397 25Q405 33 407 44ZM412 44Q414 29 419 17Q417 29 419 44ZM419 44Q421 30 428 20Q424 30 426 44ZM424 44Q426 26 431 12Q429 26 431 44ZM435 44Q437 30 442 19Q440 30 442 44ZM443 44Q445 23 450 6Q448 23 450 44ZM454 44Q456 26 454 11Q459 26 461 44ZM456 44Q458 29 458 18Q461 29 463 44ZM467 44Q469 30 468 20Q472 30 474 44ZM476 44Q478 29 474 18Q481 29 483 44ZM484 44Q486 19 488 -2Q489 19 491 44ZM494 44Q496 24 500 8Q499 24 501 44ZM506 44Q508 23 501 6Q511 23 513 44ZM511 44Q513 32 518 24Q516 32 518 44ZM517 44Q519 20 529 -1Q522 20 524 44ZM531 44Q533 19 530 -3Q536 19 538 44ZM535 44Q537 23 544 5Q540 23 542 44ZM547 44Q549 23 551 6Q552 23 554 44ZM555 44Q557 25 555 10Q560 25 562 44ZM562 44Q564 23 564 5Q567 23 569 44ZM568 44Q570 27 577 14Q573 27 575 44ZM575 44Q577 29 575 18Q580 29 582 44ZM583 44Q585 19 581 -2Q588 19 590 44ZM597 44Q599 29 592 18Q602 29 604 44ZM606 44Q608 22 614 4Q611 22 613 44ZM612 44Q614 22 618 3Q617 22 619 44ZM624 44Q626 30 618 20Q629 30 631 44ZM626 44Q628 31 620 21Q631 31 633 44ZM638 44Q640 29 635 18Q643 29 645 44ZM645 44Q647 21 651 2Q650 21 652 44ZM657 44Q659 25 652 9Q662 25 664 44ZM665 44Q667 30 664 20Q670 30 672 44ZM672 44Q674 28 683 16Q677 28 679 44ZM681 44Q683 26 691 11Q686 26 688 44ZM687 44Q689 32 682 24Q692 32 694 44ZM698 44Q700 32 707 23Q703 32 705 44ZM705 44Q707 29 703 18Q710 29 712 44ZM709 44Q711 32 719 24Q714 32 716 44ZM724 44Q726 29 729 17Q729 29 731 44ZM732 44Q734 32 743 24Q737 32 739 44ZM738 44Q740 30 741 20Q743 30 745 44ZM746 44Q748 21 755 2Q751 21 753 44ZM758 44Q760 27 755 14Q763 27 765 44ZM760 44Q762 19 765 -3Q765 19 767 44ZM772 44Q774 27 779 13Q777 27 779 44ZM783 44Q785 21 791 2Q788 21 790 44ZM785 44Q787 19 785 -2Q790 19 792 44ZM798 44Q800 19 807 -3Q803 19 805 44ZM805 44Q807 21 816 1Q810 21 812 44ZM811 44Q813 20 810 -1Q816 20 818 44ZM820 44Q822 31 824 22Q825 31 827 44ZM831 44Q833 28 833 16Q836 28 838 44ZM839 44Q841 19 833 -2Q844 19 846 44ZM849 44Q851 33 852 26Q854 33 856 44ZM853 44Q855 32 862 23Q858 32 860 44ZM867 44Q869 24 876 7Q872 24 874 44ZM873 44Q875 25 874 10Q878 25 880 44ZM880 44Q882 29 885 17Q885 29 887 44ZM887 44Q889 31 881 21Q892 31 894 44ZM899 44Q901 24 903 7Q904 24 906 44ZM907 44Q909 19 915 -3Q912 19 914 44ZM917 44Q919 24 920 8Q922 24 924 44ZM927 44Q929 25 935 10Q932 25 934 44ZM933 44Q935 26 939 12Q938 26 940 44ZM937 44Q939 21 942 2Q942 21 944 44ZM952 44Q954 28 950 16Q957 28 959 44ZM956 44Q958 24 954 7Q961 24 963 44ZM967 44Q969 24 966 7Q972 24 974 44ZM972 44Q974 18 977 -4Q977 18 979 44ZM980 44Q982 21 985 1Q985 21 987 44ZM992 44Q994 19 988 -2Q997 19 999 44ZM996 44Q998 23 995 6Q1001 23 1003 44ZM1006 44Q1008 28 1010 15Q1011 28 1013 44ZM1013 44Q1015 19 1007 -2Q1018 19 1020 44ZM1025 44Q1027 25 1021 10Q1030 25 1032 44ZM1035 44Q1037 21 1032 1Q1040 21 1042 44ZM1038 44Q1040 24 1047 8Q1043 24 1045 44ZM1051 44Q1053 18 1047 -4Q1056 18 1058 44ZM1060 44Q1062 18 1057 -4Q1065 18 1067 44ZM1064 44Q1066 26 1065 11Q1069 26 1071 44ZM1076 44Q1078 20 1079 0Q1081 20 1083 44ZM1086 44Q1088 22 1092 4Q1091 22 1093 44ZM1095 44Q1097 30 1104 19Q1100 30 1102 44ZM1102 44Q1104 29 1107 17Q1107 29 1109 44ZM1106 44Q1108 28 1117 16Q1111 28 1113 44ZM1118 44Q1120 26 1124 12Q1123 26 1125 44ZM1125 44Q1127 20 1129 0Q1130 20 1132 44ZM1132 44Q1134 27 1144 13Q1137 27 1139 44ZM1138 44Q1140 31 1149 21Q1143 31 1145 44ZM1150 44Q1152 25 1155 9Q1155 25 1157 44ZM1158 44Q1160 27 1152 14Q1163 27 1165 44ZM1165 44Q1167 32 1173 24Q1170 32 1172 44ZM1180 44Q1182 23 1185 6Q1185 23 1187 44ZM1185 44Q1187 29 1181 17Q1190 29 1192 44ZM1195 44Q1197 26 1196 11Q1200 26 1202 44ZM1202 44Q1204 26 1198 11Q1207 26 1209 44ZM1207 44Q1209 30 1203 19Q1212 30 1214 44ZM1216 44Q1218 18 1211 -4Q1221 18 1223 44ZM1224 44Q1226 21 1236 1Q1229 21 1231 44ZM1236 44Q1238 25 1247 9Q1241 25 1243 44ZM1241 44Q1243 25 1242 10Q1246 25 1248 44ZM1249 44Q1251 32 1249 23Q1254 32 1256 44ZM1256 44Q1258 28 1252 16Q1261 28 1263 44ZM1266 44Q1268 33 1269 25Q1271 33 1273 44ZM1278 44Q1280 23 1277 6Q1283 23 1285 44ZM1287 44Q1289 23 1294 6Q1292 23 1294 44ZM1297 44Q1299 19 1293 -2Q1302 19 1304 44ZM1303 44Q1305 22 1297 4Q1308 22 1310 44ZM1312 44Q1314 25 1310 9Q1317 25 1319 44ZM1319 44Q1321 31 1319 22Q1324 31 1326 44ZM1330 44Q1332 26 1340 11Q1335 26 1337 44ZM1332 44Q1334 31 1331 21Q1337 31 1339 44ZM1347 44Q1349 29 1357 18Q1352 29 1354 44ZM1352 44Q1354 23 1355 5Q1357 23 1359 44ZM1364 44Q1366 28 1363 16Q1369 28 1371 44ZM1369 44Q1371 27 1363 13Q1374 27 1376 44ZM1376 44Q1378 23 1370 5Q1381 23 1383 44ZM1385 44Q1387 21 1383 1Q1390 21 1392 44ZM1392 44Q1394 32 1386 23Q1397 32 1399 44ZM1401 44Q1403 25 1395 9Q1406 25 1408 44ZM1412 44Q1414 22 1423 4Q1417 22 1419 44ZM1418 44Q1420 20 1426 0Q1423 20 1425 44ZM1433 44Q1435 22 1439 4Q1438 22 1440 44ZM1436 44Q1438 31 1446 21Q1441 31 1443 44ZM1446 44Q1448 32 1455 23Q1451 32 1453 44ZM1455 44Q1457 19 1460 -3Q1460 19 1462 44ZM1461 44Q1463 23 1468 6Q1466 23 1468 44ZM1471 44Q1473 33 1471 25Q1476 33 1478 44ZM1477 44Q1479 20 1489 -1Q1482 20 1484 44ZM1486 44Q1488 19 1495 -2Q1491 19 1493 44ZM1497 44Q1499 28 1493 16Q1502 28 1504 44ZM1508 44Q1510 19 1512 -2Q1513 19 1515 44ZM1516 44Q1518 23 1511 5Q1521 23 1523 44ZM1522 44Q1524 25 1531 10Q1527 25 1529 44ZM1534 44Q1536 28 1530 15Q1539 28 1541 44ZM1535 44Q1537 33 1544 25Q1540 33 1542 44ZM1547 44Q1549 20 1548 0Q1552 20 1554 44ZM1551 44Q1553 23 1547 5Q1556 23 1558 44ZM1562 44Q1564 24 1560 7Q1567 24 1569 44ZM1573 44Q1575 32 1583 23Q1578 32 1580 44ZM1584 44Q1586 20 1594 0Q1589 20 1591 44ZM1591 44Q1593 32 1592 24Q1596 32 1598 44Z"/></svg>
+        </div></div>
+      <img class="plate" src="img/plate.webp" width="1500" height="1130" alt="">
+      <div class="dim"></div>
+    </div>
+    <div class="name"><h1>The<br> Lookout<br> Cabin</h1></div>
+    <div class="beam"><span>Adventure Bay, Bruny Island</span><span>Sunrise</span><span>The sea eagles</span><span>Pademelons</span><span>Stars</span></div>
+    <div class="say"><p>There’s no TV in the cabin. This is what’s on.</p><p>First thing. You can watch it from bed.</p><p>There’s a resident pair. They like the bare white trees.</p><p>At dusk, on the lawn. The chairs already face the right way.</p><p>On late. With a bit of luck you’ll get the southern lights too.</p></div>
+  </div>
+  <ol class="stills">
+    <li><img src="img/sun.jpg" width="1300" height="1025" loading="lazy" alt="Low sun making a silver path on a calm grey sea, between dark gum trees"><h2>Sunrise</h2><p>First thing. You can watch it from bed.</p></li>
+    <li><img src="img/eagle.jpg" width="1300" height="1328" loading="lazy" alt="A white-bellied sea eagle on a bare branch against blue sky"><h2>The sea eagles</h2><p>There’s a resident pair. They like the bare white trees.</p></li>
+    <li><img src="img/lawn.jpg" width="1000" height="750" loading="lazy" alt="Two wire chairs on the lawn, with gum trees and the sea behind"><h2>Pademelons</h2><p>At dusk, on the lawn. The chairs are already facing the right way.</p></li>
+    <li><img src="img/stars.jpg" width="1200" height="1350" loading="lazy" alt="Stars above a pale dead gum tree, lit from below"><h2>Stars</h2><p>On late. With a bit of luck you’ll get the southern lights too.</p></li>
+  </ol>
+</section>
+
+<section class="sec cabin">
+  <div class="wrap">
+    <div>
+      <h2>A cabin for two, up above Storm Bay</h2>
+      <p class="lede" style="margin:1.4rem 0 0">It’s high on the sea cliffs on Bruny’s east coast, looking over Storm Bay to Tasman Island and the Southern Ocean. One room, mostly window, with a fire in the middle.</p>
+    </div>
+    <p style="margin:0">There’s a king bed, a proper kitchen with an oven, and a floor that’s heated in the cooler months. The TV and the wifi were left out.</p>
+  </div>
+</section>
+
+<section class="sec guide">
+  <div class="wrap">
+    <h2>Tonight’s guide</h2>
+    <p style="margin:1rem 0 0">Reviewed by people who’ve watched it.</p>
+    <ol>
+      <li><b>Sunrise</b><h3>The sun, live</h3><blockquote><p>“Watching the sunrise from bed was a highlight!”</p><cite>Jess, October 2026</cite></blockquote></li>
+      <li><b>Late afternoon</b><h3>Sea eagles</h3><blockquote><p>“…majestic sea eagles that arrived late afternoon”</p><cite>Kristina, February 2026</cite></blockquote></li>
+      <li class="top"><b>Dusk</b><h3>Pademelon TV</h3><blockquote><p>“everything was very nice favourite was pademelon TV”</p><cite>Jarrett, November 2024</cite></blockquote></li>
+      <li><b>After dark</b><h3>The moon</h3><blockquote><p>“One night the moon felt like it was in the living room.”</p><cite>Harlan, August 2022</cite></blockquote></li>
+    </ol>
+    <p style="margin:1.5rem 0 0">4.95 from 551 reviews on Airbnb. There are binoculars in the cabin.</p>
+  </div>
+</section>
+
+<section class="sec inside">
+  <div class="wrap">
+    <h2>The fire’s on both sides</h2>
+    <div class="hearth">
+      <img src="img/fire.jpg" width="1000" height="750" loading="lazy" alt="A glass-sided wood heater burning on a concrete step, with the timber-lined bed behind it">
+      <p class="lede" style="margin:0">The wood heater sits between the bed and the living room, with glass on both faces. You can watch it from the couch, then go to bed and keep watching.</p>
+    </div>
+    <div class="pair">
+      <img src="img/bed.jpg" width="1000" height="1333" loading="lazy" alt="King bed with rust-coloured linen against a timber wall">
+      <img src="img/couch.jpg" width="1000" height="1333" loading="lazy" alt="Deep white couch with a rust throw on a patterned rug">
+      <img src="img/kitchen.jpg" width="1000" height="1333" loading="lazy" alt="Pale kitchen with a long low window onto the bush">
+      <img src="img/shower.jpg" width="1000" height="1333" loading="lazy" alt="Concrete-look shower with a staghorn fern on the wall and light from above">
+    </div>
+  </div>
+</section>
+
+<section class="sec build">
+  <div class="wrap">
+    <img src="img/door.jpg" width="1000" height="1333" loading="lazy" alt="The cabin’s orange weathered-steel wall, with a timber-lined doorway and one small window">
+    <div>
+      <h2>Steel that’s meant to rust</h2>
+      <p class="lede" style="margin-top:1.4rem">Dana McCarter Architecture designed the cabin, finished in 2021. Outside it’s concrete and weathered steel, left bare. Inside there’s more concrete, and recycled local timber.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec near">
+  <div class="wrap">
+    <div>
+      <h2>If you do go out</h2>
+      <dl>
+        <div><dt>Hansons Beach</dt><dd>3 min</dd></div>
+        <div><dt>Adventure Bay, beach and shop</dt><dd>6 min</dd></div>
+        <div><dt>Alonnah store</dt><dd>8 min</dd></div>
+        <div><dt>The ferry</dt><dd>25 min</dd></div>
+      </dl>
+      <p style="margin-top:1rem">All by car.</p>
+    </div>
+    <div>
+      <h3>Before the ferry</h3>
+      <ul>
+        <li>Shop first. There isn’t much choice on the island.</li>
+        <li>Skip the ice cream. There’s a fridge but no freezer.</li>
+        <li>Download your music. The phone works, but streaming’s patchy, and there’s a sound system to play it on.</li>
+        <li>The top windows have no curtains. Pack an eye mask if you’d like to miss the sunrise.</li>
+        <li>It isn’t suitable for children or infants.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec book" id="book">
+  <div class="wrap">
+    <div>
+      <h2>Come for two nights or more</h2>
+      <p class="lede" style="margin-top:1.4rem">Check in from 2 pm with the key safe, out before 11 am.</p>
+      <a class="btn" style="margin-top:.5rem" href="https://www.airbnb.com.au/rooms/45882451">Check dates on Airbnb</a>
+    </div>
+    <img src="img/night.jpg" width="1000" height="667" loading="lazy" alt="The cabin at night, its glass front glowing over the lawn">
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>A preview made by Lampbound Studio for The Lookout Cabin. Not affiliated, not live. Photos and reviews are from the Airbnb listing, and the pademelons in the window are drawn. Booking goes to Airbnb for now; a booking page of your own would go here.</p></div></footer>
+<div class="bar"><span>The Lookout Cabin</span><a class="btn" href="https://www.airbnb.com.au/rooms/45882451">Check dates</a></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="pad" d="M6 188C30 186 48 178 58 164 52 130 70 92 104 76c14-7 24-14 30-24-2-12 0-26 8-28 8-1 10 12 7 22 5-10 13-14 16-9 3 6-3 13-8 17 11 3 23 12 28 21 2 5-2 9-8 9-9 1-17 2-23 6-4 8-5 16-6 22 6 4 13 9 16 15 2 5-2 8-6 5-6-5-12-7-18-8 0 12-3 24-9 33-2 8-7 15-13 20 14 1 30 3 40 6 6 2 5 8-1 8H92c-10 0-16-3-19-7-15 8-39 11-61 11-8 0-10-6-6-7z"/></defs></svg>
+<script>
+(function(){
+var root=document.documentElement,ok=matchMedia('(prefers-reduced-motion: no-preference)'),$=function(s){return document.querySelector(s)},all=function(s){return [].slice.call(document.querySelectorAll(s))};
+var sec=$('.tv'),stage=$('.stage'),glass=$('.glass'),pics=all('.glass img'),dim=$('.dim'),mob=$('.mob'),pads=all('.pad'),name=$('.name'),beam=all('.beam span'),say=all('.say p'),tick=false;
+function ramp(p,a,b){return Math.min(1,Math.max(0,(p-a)/(b-a)))}
+/* five programmes; pademelons (3) gets the longest run */
+var cut=[0,.13,.32,.50,.80,1.01],sw=.022,room=[0,.3,.05,.4,.72],pic=[null,0,1,3,2];
+function draw(){
+  tick=false;if(!root.classList.contains('go'))return;
+  var r=sec.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-stage.offsetHeight))),n=0,i;
+  for(i=0;i<5;i++)if(p>=cut[i])n=i;
+  /* like an old set: the picture folds to a line, the next one opens out of it */
+  var open=n?ramp(p,cut[n],cut[n]+sw):1,shut=n<4?1-ramp(p,cut[n+1]-sw,cut[n+1]):1,y=Math.max(.008,Math.min(open,shut));
+  var own=pic[n]!==null,edge=y<1;
+  glass.style.opacity=own||edge?1:0;
+  pics.forEach(function(im,k){im.style.opacity=pic[n]===k?1:0;im.style.transform='scaleY('+y+')'});
+  if(!own)glass.style.opacity=edge?1-y:0;
+  var d=room[n];dim.style.opacity=d*Math.min(open,shut)+(1-Math.min(open,shut))*.45;
+  name.style.opacity=1-ramp(p,.07,.1);
+  beam.concat(say).forEach(function(e,k){e.style.opacity=k%5===n?Math.min(open,shut):0});
+  /* mum hops in and stops to look at you, then the joey catches up */
+  mob.style.opacity=n===3?1:0;mob.style.transform='scaleY('+y+')';
+  pads.forEach(function(e,k){
+    var q=ramp(p,k?.63:.535,k?.73:.635),c=k?4:3,h=Math.floor(q*c),f=q*c-h,x=(h+f*f*(3-2*f))/c;
+    e.style.transform='translate('+(k?330:-190)*(1-x)+'%,'+(-Math.sin(Math.PI*(q<1?f:0))*(k?34:22))+'%) scaleX('+(k?-1:1)+')';
+  });
+}
+function ask(){if(!tick){tick=true;requestAnimationFrame(draw)}}
+function mode(){
+  var go=ok.matches;root.classList.toggle('go',go);
+  if(!go)[glass,dim,mob,name].concat(pics,pads,beam,say).forEach(function(e){e.style.opacity='';e.style.transform=''});
+  ask();
+}
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);ok.addEventListener('change',mode);mode();
+})();
+</script>
+</body>
+</html>
