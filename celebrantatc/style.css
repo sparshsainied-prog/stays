@@ -61,31 +61,80 @@ a { color: inherit; }
 .btn-light:hover { background: #E7F1EF; }
 .btn-line:hover { background: rgba(255,255,255,.1); }
 
-/* hero */
-.hero {
-  background: var(--green); color: var(--on-green);
-  padding: 1.5rem var(--gap) 2.5rem;
-  display: grid; gap: 1.75rem;
+/* hero: his logo's diamond as a window onto his gazebo ceremony.
+   Planes: green frame with the diamond cut out (near, opens fast), drawn facets (fade first),
+   the photo (far, settles slowly), the words (lift a little). */
+.hero { background: var(--green); color: var(--on-green); }
+.hero-stage {
+  padding: 1.25rem var(--gap) 2rem;
+  display: grid; gap: 1.25rem;
 }
-.h1-name {
-  display: block; font-weight: 300; text-transform: uppercase; /* slop-ok: echoes his logo lettering */
-  font-size: min(max(1.6rem, 9vw), 10.5vw, 4.6rem); letter-spacing: .02em; line-height: 1.02;
-  overflow-wrap: break-word;
-}
-.hero > *, .enquire > *, .ceremonies > *, .enq-form > *, .field-row > *, .field > * { min-width: 0; }
+.hero-stage > * { min-width: 0; }
+.enquire > *, .ceremonies > *, .enq-form > *, .field-row > *, .field > * { min-width: 0; }
 .enq-form, .field label, .form-preview, .foot, .btn { overflow-wrap: anywhere; }
 .btn { max-width: 100%; text-align: center; }
-.h1-who { display: block; font-family: var(--text); font-weight: 500; font-size: clamp(1.05rem, 3.6vw, 1.3rem); margin-top: .9rem; color: var(--on-green-soft); }
-.hero-lede { margin-top: 1.1rem; max-width: 34ch; font-size: 1.125rem; }
-.hero-actions { margin-top: 1.6rem; display: flex; flex-wrap: wrap; gap: .75rem; }
-.hero-photo { margin: 0; }
-.hero-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% 60%; border-radius: 2px; }
-.hero-photo figcaption { font-size: .875rem; color: var(--on-green-soft); margin-top: .5rem; }
+.h1-name {
+  display: block; font-weight: 300; text-transform: uppercase; /* slop-ok: echoes his logo lettering */
+  font-size: min(max(1.6rem, 9vw), 4.6rem); letter-spacing: .02em; line-height: 1.02;
+  overflow-wrap: break-word;
+}
+.h1-who { display: block; font-family: var(--text); font-weight: 500; font-size: clamp(1.05rem, 3.6vw, 1.3rem); margin-top: .7rem; color: var(--on-green-soft); }
+.hero-where { margin-top: .35rem; color: var(--on-green-soft); max-width: 34ch; }
+.hero-actions { margin-top: 1.4rem; display: flex; flex-wrap: wrap; gap: .75rem; }
+
+.hero-window { margin: 0; position: relative; width: min(100%, 85svh * .75); justify-self: center; display: flex; flex-direction: column; }
+.hero-view { position: relative; overflow: hidden; aspect-ratio: 3 / 4; background: var(--green); }
+.hero-photo { position: absolute; inset: 0; transform-origin: 50% 50%; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.hero-frame { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.frame-fill { fill: var(--green); }
+.facets path, .gem-edge { fill: none; stroke: #fff; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.facets path { stroke-width: 1; opacity: .7; }
+.gem-edge { stroke-width: 2.5; }
+.hero-window figcaption { padding: .8rem 0 0; font-size: .9375rem; color: #fff; }
+.js-hero .hero-window figcaption {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  padding: 2.5rem .9rem .8rem;
+  background: linear-gradient(to top, rgba(6, 40, 35, .88) 0, rgba(6, 40, 35, .88) 62%, rgba(6, 40, 35, 0) 100%); /* scrim under the caption only */
+}
+.hero-tag { display: block; font-style: italic; font-size: 1.05rem; }
+.hero-cap { display: block; font-size: .8125rem; color: var(--on-green-soft); margin-top: .15rem; }
+/* Still version (no script, or reduced motion): the couple at the centre of the diamond, the photo held where the scroll would start. */
+.hero-photo { transform: translate(-14%, 10%) scale(1.3); }
+.hero-window figcaption { opacity: 1; }
+
+@media (max-width: 899px) {
+  .top { display: none; }
+  .hero-actions { display: none; } /* the bar at the thumb carries Call and Ask on phones */
+  .hero-window { order: -1; } /* diamond above the name, as in his logo */
+}
+
+/* With the script: pin the stage for half a screen while the diamond opens. */
+.js-hero .hero-track { height: 150svh; }
+.js-hero .hero-stage {
+  position: sticky; top: 0; height: 100svh;
+  grid-template-rows: 1fr auto;
+  padding-bottom: calc(var(--bar-h) + 1rem);
+}
+.js-hero .hero-window { min-height: 0; width: 100%; }
+.js-hero .hero-view { aspect-ratio: auto; flex: 1; min-height: 0; }
+.js-hero .hero-photo { will-change: transform; }
+.js-hero .hero-words { will-change: transform; }
+
+/* Landscape phones: words beside the window, so the diamond still has room. */
+@media (max-width: 899px) and (orientation: landscape) {
+  .hero-stage { grid-template-columns: 1fr 1fr; align-items: center; column-gap: 1.5rem; }
+  .hero-window { order: 0; width: min(100%, 80svh * .75); justify-self: center; }
+  .h1-name { font-size: 2rem; }
+  .js-hero .hero-stage { grid-template-rows: 1fr; }
+  .js-hero .hero-window { width: 100%; height: calc(100svh - var(--bar-h) - 2.25rem); }
+}
 
 @media (min-width: 900px) {
-  .hero { grid-template-columns: 1.15fr .85fr; align-items: end; padding: 3rem var(--gap) 4rem; column-gap: 4rem; }
-  .hero-words { padding-bottom: 2rem; }
-  .hero-photo img { aspect-ratio: 3 / 4; }
+  .hero-stage { grid-template-columns: 1.1fr .9fr; align-items: center; column-gap: 4rem; padding: 2rem var(--gap) 3rem; }
+  .js-hero .hero-track { height: 140svh; }
+  .js-hero .hero-stage { grid-template-rows: 1fr; padding: 1.5rem var(--gap) 2rem; }
+  .js-hero .hero-window { height: calc(100svh - 3.5rem); align-self: center; }
 }
 
 /* route: the signature */
