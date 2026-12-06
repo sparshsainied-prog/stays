@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className="js"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Natalie Rose Celebrant, Pottsville (preview)</title>
+<meta name="description" content="A website idea made by Lampbound Studio for Natalie Rose Celebrant, Pottsville and the Northern Rivers. Not her official site.">
+<meta property="og:title" content="Natalie Rose Celebrant">
+<meta property="og:description" content="A website idea made by Lampbound Studio for Natalie Rose Celebrant. Not her official site.">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/natalierose/img/og.jpg">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/natalierose/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23d9c3b5'/%3E%3Ccircle cx='50' cy='58' r='22' fill='%23b8643c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Mulish:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* Colours from her logo card (sand and rose-brown) and the light in her own photos (dawn blue, gold). Bellefair follows the spaced roman capitals of her logo. */
+:root{
+  --sand:#e7d8cc; --sand2:#d9c3b5; --brown:#6e4334; --ink:#2b211c; --soft:#5f5048;
+  --dawn:#3b4a63; --gold:#b8643c; --cream:#f8f1ea;
+  --display:"Bellefair",Georgia,serif; --text:"Mulish",system-ui,sans-serif;
+  --bar:calc(68px + env(safe-area-inset-bottom));
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 1.0625rem/1.65 var(--text);overflow-x:clip;overflow-wrap:break-word;padding-bottom:var(--bar)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3,p,ul,figure,blockquote{margin:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 14px;z-index:20}
+.skip:focus{left:8px}
+.wrap{width:min(100% - 40px,1080px);margin-inline:auto}
+h2{font:400 clamp(2rem,7.5vw,3.5rem)/1.08 var(--display);text-wrap:balance;color:var(--brown)}
+
+/* hero */
+.hero{background:var(--sand2);padding:24px 0 56px}
+.hero .top{display:flex;justify-content:space-between;align-items:center}
+.hero .top img{width:72px;height:72px;border-radius:50%}
+.hero .top a{font-weight:700;min-height:44px;display:inline-flex;align-items:center;padding:0 4px}
+.hero h1{font:400 clamp(2.8rem,13vw,6.6rem)/.95 var(--display);color:var(--brown);margin-top:30px;letter-spacing:.01em}
+.hero .sub{font-weight:700;margin-top:14px;max-width:30ch}
+.hero .photo{margin-top:28px;position:relative}
+.hero .photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;border-radius:2px}
+.hero .photo figcaption{position:absolute;left:14px;bottom:14px;right:14px;color:#fff;font-weight:700;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+@media (min-width:900px){
+  .hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end}
+  .hero .photo{margin-top:0}
+}
+
+/* signature: first light */
+.sun-sec{position:relative;background:var(--dawn);color:#fff}
+.sun-head{padding:70px 0 10px}
+.sun-head h2{color:#fff}
+.sun-head p{margin-top:12px;max-width:40ch;color:#e4e7ef}
+.sun-track{height:400vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.sky{position:absolute;inset:0;background:linear-gradient(180deg,#26324a 0%,#4a5677 55%,#8a7f8f 100%)}
+.sky.warm{background:linear-gradient(180deg,#e9b98a 0%,#f1cf9e 45%,#f7e3c4 100%);opacity:var(--w,0)}
+.sun{position:absolute;left:50%;width:min(46vw,280px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff3d6 0%,#f6c477 55%,rgba(246,196,119,0) 72%);transform:translate(-50%,calc((1 - var(--s,0)) * 62vh));top:6vh}
+.pic{position:absolute;left:50%;bottom:calc(var(--bar) + 84px);width:min(74vw,400px);aspect-ratio:4/5;transform:translateX(-50%);border-radius:2px;overflow:hidden;box-shadow:0 14px 30px rgba(20,16,30,.35)}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s ease-out;filter:saturate(calc(.15 + var(--w,0) * .85)) brightness(calc(.62 + var(--w,0) * .38))}
+.pic img.on{opacity:1}
+.line{position:absolute;left:0;right:0;bottom:calc(var(--bar) + 16px);text-align:center;padding:0 20px;font:400 clamp(1.3rem,5vw,1.8rem)/1.2 var(--display);color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.35)}
+.line span{display:none;background:rgba(43,33,28,.72);padding:4px 14px;border-radius:2px}.line span.on{display:inline-block}
+html:not(.js) .sun-track{height:auto}
+html:not(.js) .stage{position:relative;height:90vh}
+
+/* about */
+.about{padding:84px 0}
+.about .grid{display:grid;gap:30px}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.about p+p{margin-top:14px}
+.about .towns{margin-top:22px;font-weight:700;color:var(--brown)}
+@media (min-width:860px){.about .grid{grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}}
+
+/* pricing */
+.price{background:var(--sand);padding:84px 0}
+.opts{display:grid;gap:18px;margin-top:32px}
+.opt{background:var(--cream);padding:26px 22px}
+.opt h3{font:400 1.8rem/1.1 var(--display);color:var(--brown)}
+.opt .pr{font:800 1.6rem/1 var(--text);margin:10px 0 4px;font-variant-numeric:tabular-nums}
+.opt .dep{font-size:.95rem;color:var(--soft);margin-bottom:14px}
+.opt ul{padding-left:1.1em}.opt li+li{margin-top:6px}
+.price .note{margin-top:18px;font-size:.95rem}
+@media (min-width:860px){.opts{grid-template-columns:1.2fr 1fr;align-items:start}}
+
+/* words + gallery */
+.words{padding:84px 0}
+.q{display:grid;gap:30px;margin-top:30px}
+.q blockquote p{font:400 1.35rem/1.35 var(--display);color:var(--brown)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:48px}
+.gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.gal img.w{grid-column:span 2;aspect-ratio:3/2}
+@media (min-width:860px){.q{grid-template-columns:1fr 1fr}.gal{grid-template-columns:repeat(4,1fr)}.gal img.w{aspect-ratio:auto}}
+
+/* enquire */
+.enq{background:var(--brown);color:var(--cream);padding:84px 0}
+.enq h2{color:var(--cream)}
+.enq .grid{display:grid;gap:30px}
+form{display:grid;gap:16px;margin-top:20px}
+label{font-weight:700;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px 14px;border:0;border-radius:2px;background:#fff;color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:120px}
+button{font:800 1.05rem var(--text);background:var(--sand2);color:var(--ink);border:0;padding:14px 22px;min-height:52px;border-radius:2px;cursor:pointer}
+.pn{font-size:.95rem;color:#ecdcd2}
+.done{display:none;padding:14px;background:var(--sand);color:var(--ink);font-weight:700}
+.done.show{display:block}
+.enq .side p+p{margin-top:8px}
+.enq .side a{font-weight:700}
+@media (min-width:860px){.enq .grid{grid-template-columns:1.1fr .9fr;gap:64px}}
+footer{background:var(--ink);color:#d8cbc2;padding:32px 0;font-size:.95rem}
+
+.bar{position:fixed;left:0;right:0;bottom:0;height:var(--bar);padding:10px 16px env(safe-area-inset-bottom);background:var(--cream);display:flex;gap:10px;z-index:10;border-top:1px solid #d6c4b7}
+.bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:2px;font-weight:800;text-decoration:none}
+.bar .a1{background:var(--brown);color:var(--cream)}
+.bar .a2{border:1.5px solid var(--brown);color:var(--brown)}
+@media (min-width:900px){.bar{left:auto;right:24px;bottom:24px;height:auto;padding:0;background:none;border:0}.bar a{flex:none;white-space:nowrap;padding:0 24px;box-shadow:0 6px 18px rgba(0,0,0,.2)}.bar .a2{background:var(--cream)}body{padding-bottom:0}.pic{bottom:96px}.line{bottom:28px}}
+
+@media (prefers-reduced-motion:reduce){
+  .sun-track{height:auto}
+  .stage{position:relative;height:90vh}
+  .pic img{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#enquire">Skip to the enquiry form</a>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <img src="img/logo.png" alt="Natalie Rose Celebrant logo, a line-drawn rose" width="500" height="500">
+      <a href="#enquire">Enquire</a>
+    </div>
+    <div class="grid">
+      <div>
+        <h1>Natalie Rose Celebrant</h1>
+        <p class="sub">Relaxed, heartfelt wedding ceremonies from Pottsville, across the Northern Rivers and the Gold Coast.</p>
+      </div>
+      <figure class="photo">
+        <img src="img/ranges.jpg" alt="A ceremony on a deck with the ranges behind the couple" width="1200" height="1501" fetchpriority="high">
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="sun-sec" aria-labelledby="sun-h">
+  <div class="wrap sun-head">
+    <h2 id="sun-h">From first light to golden hour</h2>
+    <p>Natalie loves sunrises and sunsets. Scroll, and the sun comes up over her weddings.</p>
+  </div>
+  <div class="sun-track" id="track">
+    <div class="stage" id="stage">
+      <div class="sky"></div>
+      <div class="sky warm"></div>
+      <div class="sun"></div>
+      <div class="pic">
+        <img class="on" src="img/arch.jpg" alt="A ceremony under a timber arch beside a pond" width="1066" height="1600" loading="lazy">
+        <img aria-hidden="true" src="img/paddock.jpg" alt="A bride running through a golden paddock" width="853" height="1280" loading="lazy">
+        <img aria-hidden="true" src="img/golden-hour.jpg" alt="A couple at sunset on a hilltop, her veil catching the light" width="853" height="1280" loading="lazy">
+      </div>
+      <p class="line" aria-hidden="true"><span class="on">First light</span><span>Mid-morning</span><span>Golden hour</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="about" aria-labelledby="ab-h">
+  <div class="wrap grid">
+    <img src="img/natalie.jpg" alt="Natalie smiling as she reads from her ceremony folder" width="1064" height="1600" loading="lazy">
+    <div>
+      <h2 id="ab-h">Hi, I'm Natalie</h2>
+      <p style="margin-top:16px">I'm an Authorised Civil Celebrant, specialising in weddings, and I've been a celebrant since 2017. I grew up on the Gold Coast and trained with Rose Training in Brisbane, which I was drawn to because of my name.</p>
+      <p>I'll guide you through the legal process and write a ceremony around your story, the way you want it told. I will always be smiling (or crying) with you on your day.</p>
+      <p class="towns">Pottsville, Tweed Heads, Cabarita Beach, Casuarina, Byron Bay, Lennox Head, Ballina and the Gold Coast.</p>
+    </div>
+  </div>
+</section>
+
+<section class="price" id="pricing" aria-labelledby="pr-h">
+  <div class="wrap">
+    <h2 id="pr-h">Pricing</h2>
+    <div class="opts">
+      <article class="opt">
+        <h3>Full Ceremony</h3>
+        <p class="pr">$1000</p>
+        <p class="dep">$100 security deposit, $900 before the ceremony</p>
+        <ul>
+          <li>An initial meeting first, if you'd like one</li>
+          <li>All legal paperwork, and a catch-up to sign your NOIM</li>
+          <li>A ceremony script tailored to your story and style</li>
+          <li>Help writing your vows</li>
+          <li>A rehearsal if you'd like one, and a PA system</li>
+          <li>Your presentation certificate</li>
+        </ul>
+      </article>
+      <article class="opt">
+        <h3>Legals Only</h3>
+        <p class="pr">$800</p>
+        <p class="dep">$100 security deposit, $700 before the ceremony</p>
+        <ul>
+          <li>Classic and simple, or for when a friend or family member leads your ceremony</li>
+          <li>All paperwork prepared, lodged and registered</li>
+          <li>On the day: a brief story, the monitum, legal vows and signing</li>
+        </ul>
+      </article>
+    </div>
+    <p class="note">An extra $100 travel fee applies over 50 km from the Tweed Coast.</p>
+  </div>
+</section>
+
+<section class="words" aria-labelledby="wd-h">
+  <div class="wrap">
+    <h2 id="wd-h">From her couples</h2>
+    <div class="q">
+      <blockquote><p>"Nat was a calming presence on what can feel like the quickest day of your life."</p></blockquote>
+      <blockquote><p>"Her laid back but attentive approach worked for us and complimented our style perfectly."</p></blockquote>
+    </div>
+    <div class="gal">
+      <img class="w" src="img/beach-cheer.jpg" alt="A couple cheering on the beach after their ceremony" width="1200" height="798" loading="lazy">
+      <img src="img/confetti.jpg" alt="A couple kissing as guests throw confetti" width="853" height="1280" loading="lazy">
+      <img src="img/signing.jpg" alt="A couple signing their marriage paperwork" width="640" height="960" loading="lazy">
+      <img src="img/barn.jpg" alt="A ceremony inside a tall-windowed barn" width="853" height="1280" loading="lazy">
+      <img src="img/sunset-kiss.jpg" alt="A couple kissing at sunset" width="1061" height="1600" loading="lazy">
+      <img class="w" src="img/pines.jpg" alt="A couple kissing in a pine forest" width="1200" height="800" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="enq" id="enquire" aria-labelledby="en-h">
+  <div class="wrap grid">
+    <div>
+      <h2 id="en-h">Tell Natalie about your day</h2>
+      <form id="enq-form" method="post">
+        <label>Your names<input name="names" autocomplete="name" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Wedding date (if you know it)<input name="date" type="date"></label>
+        <label>Where are you getting married?<input name="place"></label>
+        <label>Full ceremony or legals only?
+          <select name="kind"><option>Full ceremony</option><option>Legals only</option><option>Not sure yet</option></select>
+        </label>
+        <label>Anything else<textarea name="msg"></textarea></label>
+        <button type="submit">Send enquiry</button>
+        <p class="pn">This is a preview, so the form doesn't send anything.</p>
+        <div class="done" id="done" role="status" tabindex="-1">Preview only, so nothing was sent. Call Natalie on 0431 555 814 or email natalierosecelebrant@outlook.com.</div>
+      </form>
+    </div>
+    <div class="side">
+      <p>Call <a href="tel:+61431555814">0431 555 814</a></p>
+      <p>Email <a href="mailto:natalierosecelebrant@outlook.com">natalierosecelebrant@outlook.com</a></p>
+      <p>Based in Pottsville, NSW</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Natalie Rose Celebrant, Pottsville, NSW.</p>
+    <p style="margin-top:8px">A preview made by Lampbound Studio for Natalie. Not her official site, and not live.</p>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Quick actions">
+  <a class="a1" href="tel:+61431555814">Call Natalie</a>
+  <a class="a2" href="#enquire">Enquire</a>
+</nav>
+
+<script>
+(function(){
+  var f=document.getElementById('enq-form'),d=document.getElementById('done');
+  f.addEventListener('submit',function(e){e.preventDefault();d.classList.add('show');d.focus();});
+  var track=document.getElementById('track'),stage=document.getElementById('stage');
+  var imgs=[].slice.call(document.querySelectorAll('.pic img')),words=[].slice.call(document.querySelectorAll('.line span'));
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+  if(reduce.matches){stage.style.setProperty('--s',.8);stage.style.setProperty('--w',1);imgs.forEach(function(im,i){im.classList.toggle('on',i===2);im.setAttribute('aria-hidden',i===2?'false':'true')});words.forEach(function(w,i){w.classList.toggle('on',i===2)});return;}
+  var cur=0,ticking=false;
+  function frame(){
+    ticking=false;
+    var r=track.getBoundingClientRect(),span=r.height-window.innerHeight,p=Math.min(1,Math.max(0,-r.top/span));
+    stage.style.setProperty('--s',Math.min(1,p*1.1).toFixed(3));
+    stage.style.setProperty('--w',Math.min(1,Math.max(0,(p-.08)/.75)).toFixed(3));
+    var idx=Math.min(2,Math.floor(p*3));
+    if(idx!==cur){cur=idx;imgs.forEach(function(im,i){im.classList.toggle('on',i===idx);im.setAttribute('aria-hidden',i===idx?'false':'true')});words.forEach(function(w,i){w.classList.toggle('on',i===idx)});}
+  }
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(frame)}}
+  window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);frame();
+})();
+</script>
+</body>
+</html>
