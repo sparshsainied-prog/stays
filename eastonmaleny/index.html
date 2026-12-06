@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>The Easton, Maleny</title>
+<meta name="description" content="A four-bedroom Hamptons-style house on three quarters of an acre in Maleny, fronting the dairy fields, with a salt pool, a barrel sauna and a fire pit.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Easton, Maleny">
+<meta property="og:description" content="Look out the kitchen window and it's the Maleny dairy fields. Four kings, a salt pool, a sauna and the fire pit.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/eastonmaleny/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/eastonmaleny/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--black:#161816;--white:#fbfbf8;--field:#4d7a2c;--stone:#8a8378;--gum:#9c6236;--soft:#4b4d49;--line:#d9dbd5;
+--head:"Libre Caslon Display",Georgia,serif;--text:"Figtree",Verdana,sans-serif;--bar:calc(70px + env(safe-area-inset-bottom))}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--black)}
+body{margin:0;background:var(--white);color:var(--black);font:400 1.125rem/1.55 var(--text);padding-bottom:var(--bar)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.6rem,11vw,5rem)}
+h3{font-size:1.6rem;line-height:1.1}
+p{margin:0 0 1em;max-width:60ch;text-wrap:pretty}
+:focus-visible{outline:3px solid #1f6fd1;outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.strip{background:var(--black);color:#fff;font-size:.875rem;line-height:1.35;padding:.6rem 1.25rem;text-align:center;margin:0;max-width:none}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.7rem 1.4rem;border-radius:2px;font-weight:600;text-decoration:none;background:var(--black);color:#fff}
+.btn:hover{background:#30332f}
+.lede{font-size:1.25rem;line-height:1.5}
+
+/* the window */
+.win{background:var(--black);color:#fff}
+.stage{position:relative;height:calc(100svh - var(--bar));min-height:520px;overflow:hidden}
+.stage .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph.sink{object-position:50% 40%;transform-origin:50% 34%}
+.ph.lawn{object-position:50% 50%;opacity:0}
+.ph.dusk{object-position:50% 40%;opacity:0}
+.name{position:absolute;left:1.25rem;right:1.25rem;bottom:7%;pointer-events:none}
+.name h1{font-size:min(17vw,12svh);line-height:.92;color:var(--black)}
+.name p{font-size:1.0625rem;margin:.6rem 0 0;max-width:24ch;color:var(--black);font-weight:600}
+.name .pad{display:inline-block;background:rgba(251,251,248,.93);padding:.9rem 1rem 1rem;border-radius:2px}
+.cap{position:absolute;left:.75rem;right:.75rem;bottom:6%;margin:0;max-width:15em;font:400 clamp(1.7rem,7.4vw,3rem)/1.1 var(--head);opacity:0;background:rgba(22,24,22,.72);padding:.6rem .8rem .7rem;border-radius:2px;pointer-events:none}
+.rule{position:absolute;left:1.25rem;right:1.25rem;top:1.25rem;height:2px;background:rgba(255,255,255,.4);pointer-events:none}
+.rule i{position:absolute;left:0;top:0;height:2px;width:100%;background:#fff;transform-origin:0 50%;transform:scaleX(0)}
+.still{padding:2.5rem 1.25rem;max-width:560px;margin:auto}.still p{font:400 1.75rem/1.15 var(--head);margin:0 0 1rem}.still img{width:100%;margin-bottom:1.25rem}
+.stage{display:none}.go .stage{display:block}
+.go .win{height:520svh}.go .stage{position:sticky;top:0}.go .still{display:none}
+
+.sec{padding:clamp(3.75rem,10vw,7rem) 0}
+.house .wrap{display:grid;gap:2rem}
+.house img{width:100%;border-radius:2px}
+.plain{list-style:none;margin:0;padding:0}
+.plain li{padding:.6rem 0;border-top:1px solid var(--line)}
+
+.rooms{background:#fff}
+.rooms ul{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:1.75rem}
+.rooms img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+.rooms h3{margin-top:.8rem}.rooms li p{margin:.35rem 0 0}
+
+.out{background:var(--field);color:#fff}
+.out .wrap{display:grid;gap:2rem}
+.out .pics{order:0;display:grid;grid-template-columns:3fr 2fr;gap:.75rem;align-items:start}
+.out .pics img{width:100%;border-radius:2px;object-fit:cover}
+.out .pics img:first-child{aspect-ratio:3/4}.out .pics img:last-child{aspect-ratio:3/4;margin-top:3rem}
+.out dl{margin:1.5rem 0 0}.out dt{font:400 1.5rem/1.1 var(--head)}.out dd{margin:.25rem 0 1.1rem}
+
+.near .wrap{display:grid;gap:2rem}
+.near table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.near td{padding:.55rem 0;border-top:1px solid var(--line);vertical-align:top}
+.near td:last-child{text-align:right;white-space:nowrap;padding-left:1rem;color:var(--soft)}
+.near img{width:100%;border-radius:2px}
+
+.said{background:var(--black);color:#fff}
+.said ul{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:2rem}
+.said li p{font:400 clamp(1.45rem,5.8vw,2.1rem)/1.18 var(--head);margin:0 0 .5rem;max-width:30ch}
+cite{font-style:normal;font-size:1rem;color:#cfd1cb}
+
+.know .wrap{display:grid;gap:2rem}
+.know h3{margin-top:1.5rem}.know h3:first-child{margin-top:0}
+.know p{margin-top:.5rem}
+
+.book{background:#fff;border-top:1px solid var(--line)}
+.book .wrap{display:grid;gap:2rem}
+.book img{width:100%;border-radius:2px}
+footer{background:var(--black);color:#cfd1cb;padding:2rem 0;font-size:.9375rem}footer p{margin:0;max-width:75ch}
+.bar{position:fixed;inset:auto 0 0;z-index:9;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:var(--white);border-top:1px solid var(--line);padding:9px max(1.25rem,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(1.25rem,env(safe-area-inset-left))}
+.bar span{font:400 1.35rem/1 var(--head)}
+
+@media(min-aspect-ratio:1/1){
+.name{left:max(1.25rem,calc(50vw - 560px));right:auto;bottom:8%}.name h1{font-size:min(7vw,16svh)}
+.cap{left:max(1.25rem,calc(50vw - 560px));right:auto;bottom:8%;font-size:clamp(2rem,3.2vw,3.2rem)}
+.ph.dusk{object-position:50% 30%}
+}
+@media(min-width:800px){
+.out .pics{order:-1}
+.house .wrap,.out .wrap,.near .wrap,.know .wrap,.book .wrap{grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.house .wrap,.know .wrap{align-items:start}
+.rooms ul{grid-template-columns:1fr 1fr;gap:2rem 2.5rem}.rooms li:first-child{grid-column:1/-1}.rooms li:first-child img{aspect-ratio:16/7}
+.said ul{grid-template-columns:1fr 1fr;gap:3rem 4rem}
+}
+@media(max-height:600px){.stage{min-height:0}}
+</style>
+</head>
+<body>
+<p class="strip">A website idea made by Lampbound Studio for Olivia at The Easton. Not their official site.</p>
+<main>
+<section class="win" aria-label="Through the kitchen window to the dairy fields, past the pool to the fields">
+  <div class="stage">
+    <img class="ph sink" src="img/cows.jpg" width="1440" height="849" alt="The kitchen sink under a wide black-framed window, open to green dairy fields and a blue sky" fetchpriority="high">
+    <img class="ph lawn" src="img/lawn.jpg" width="1440" height="1080" alt="Two day beds on the pool deck above the salt pool, with the lawn and green paddocks beyond">
+    <img class="ph dusk" src="img/yard1.jpg" width="1440" height="1920" alt="An orange sky over the dairy fields behind the house, seen past the pool and the lawn">
+    <div class="rule" aria-hidden="true"><i></i></div>
+    <div class="name"><div class="pad"><h1>The Easton</h1><p>A Hamptons-style house fronting the Maleny dairy fields</p></div></div>
+    <p class="cap">Over the kitchen sink, the dairy fields.</p>
+    <p class="cap">Past the salt pool, the lawn runs down to the paddocks.</p>
+    <p class="cap">Out the back, the sky goes orange over the fields.</p>
+  </div>
+  <div class="still">
+    <h1 style="font-size:3rem;margin-bottom:1rem">The Easton</h1>
+    <p>Over the kitchen sink, the dairy fields.</p>
+    <img src="img/cows.jpg" width="1440" height="849" alt="The kitchen sink under a wide black-framed window, open to green dairy fields and a blue sky">
+    <p>Out the back, the sky goes orange over the fields.</p>
+    <img src="img/yard1.jpg" width="1440" height="1920" loading="lazy" alt="An orange sky over the dairy fields behind the house, seen past the pool and the lawn">
+  </div>
+</section>
+
+<section class="sec house">
+  <div class="wrap">
+    <div>
+      <h2>Four kings and a lot of room</h2>
+      <p class="lede" style="margin-top:1.4rem">The Easton is a 500 square metre house on three quarters of an acre of gardens, fronting the Maleny dairy fields. The view runs out towards Mount Beerwah and the Glass House Mountains.</p>
+      <p>Room for eight, in four king bedrooms. It runs off-grid on 45,000 litres of rainwater tanks and 15 kW of solar and batteries.</p>
+    </div>
+    <ul class="plain">
+      <li>A SMEG kitchen and a butler's pantry, with 50 or so spices</li>
+      <li>A cellar of over 100 wines. Pay for what you open, and one bottle is on the house</li>
+      <li>A big stone fireplace, with ironbark firewood supplied</li>
+      <li>A reading room, and a private office for work calls</li>
+      <li>Ducted heating and cooling, zoned room by room</li>
+      <li>Three metre ceilings and fans throughout</li>
+    </ul>
+    <img src="img/hero.jpg" width="1440" height="848" loading="lazy" alt="Long outdoor dining table on the timber deck under a chandelier, looking over green fields">
+  </div>
+</section>
+
+<section class="sec rooms">
+  <div class="wrap">
+    <h2>Inside</h2>
+    <ul>
+      <li><img src="img/living.jpg" width="1440" height="853" loading="lazy" alt="The main living room with a stacked stone fireplace, a tan leather sofa and glass doors to the deck"><h3>The living room</h3><p>Raked ceilings, the fireplace, and doors straight out to the deck.</p></li>
+      <li><img src="img/kitchen.jpg" width="1440" height="849" loading="lazy" alt="White kitchen with a black island bench, a pendant light and stacking windows"><h3>The kitchen</h3><p>Open the stacking windows and cook with the fields in view.</p></li>
+      <li><img src="img/master.jpg" width="1440" height="960" loading="lazy" alt="Main bedroom with a king bed, a grey bedhead and glass doors to a balcony"><h3>The main bedroom</h3><p>A king, an ensuite, and its own balcony over the garden and the dairy. Sunrise comes up in front of you.</p></li>
+      <li><img src="img/bed2.jpg" width="1440" height="1080" loading="lazy" alt="Guest bedroom with a king bed, a checked throw and French doors"><h3>Three guest kings</h3><p>French doors onto the garden balcony, built-in robes and French linen.</p></li>
+      <li><img src="img/reading.jpg" width="1440" height="982" loading="lazy" alt="Second living room with white sofas and tall French doors"><h3>The reading room</h3><p>The quiet one, with two sets of French doors to the balcony.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec out">
+  <div class="wrap">
+    <div>
+      <h2>Outside</h2>
+      <dl>
+        <dt>The salt pool</dt><dd>A 40 square metre magnesium salt pool, with three deck areas and six day beds.</dd>
+        <dt>The sauna</dt><dd>A hot stone Swedish barrel sauna for six, looking over the pool and the fields.</dd>
+        <dt>The lawn</dt><dd>Room for croquet or bocce, and a fire pit built into the ground with seats for everyone.</dd>
+        <dt>The orchard</dt><dd>Lemons, limes and mandarins.</dd>
+        <dt>The trail</dt><dd>Straight from the property to the Maleny Dairy and the Platypus bench on Walkers Creek.</dd>
+      </dl>
+    </div>
+    <div class="pics">
+      <img src="img/pool.jpg" width="1440" height="1920" loading="lazy" alt="The long blue salt pool with day beds and umbrellas along the deck">
+      <img src="img/pool2.jpg" width="1440" height="1080" loading="lazy" alt="The timber barrel sauna beside the pool fence">
+    </div>
+  </div>
+</section>
+
+<section class="sec near">
+  <div class="wrap">
+    <div>
+      <h2>How far it is</h2>
+      <table style="margin-top:1.5rem"><caption class="sr">Drive times from The Easton</caption><tr class="sr"><th scope="col">Place</th><th scope="col">Drive</th></tr>
+        <tr><td>Maleny township</td><td>4 min</td></tr>
+        <tr><td>Gardners Falls</td><td>8 min</td></tr>
+        <tr><td>Clouds Vineyard</td><td>9 min</td></tr>
+        <tr><td>Montville</td><td>15 min</td></tr>
+        <tr><td>Lake Baroon</td><td>22 min</td></tr>
+        <tr><td>Glass House Mountains</td><td>25 min</td></tr>
+        <tr><td>Sunshine Coast beaches</td><td>32 min</td></tr>
+        <tr><td>Sunshine Coast Airport</td><td>39 min</td></tr>
+        <tr><td>Brisbane Airport</td><td>67 min</td></tr>
+      </table>
+      <p style="margin-top:1rem;color:var(--soft)">Drive times from the listing.</p>
+    </div>
+    <img src="img/pancakes.jpg" width="1440" height="1430" loading="lazy" alt="A breakfast bench at the open kitchen window, with stools and green paddocks outside">
+  </div>
+</section>
+
+<section class="sec said">
+  <div class="wrap">
+    <h2>What guests noticed</h2>
+    <ul>
+      <li><p>“Even with the rainy weather we made the most of the pool, sauna and misty outlook.”</p><cite>Kerri-Anne, October 2026, Airbnb</cite></li>
+      <li><p>“Really exceptional quality that matches the pictures.”</p><cite>Sam, September 2026, Airbnb</cite></li>
+      <li><p>“walking tracks nearby where you can look for platypus.”</p><cite>Jacqueline, July 2026, Airbnb</cite></li>
+      <li><p>“loved the fire place inside and out as well as our own Orchard to pick fruit from.”</p><cite>Brett, May 2026, Airbnb</cite></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec know">
+  <div class="wrap">
+    <div>
+      <h2>Good to know</h2>
+      <p style="margin-top:1.2rem">The listing asks for no loud music outside, no pool parties and no visitors without asking first.</p>
+    </div>
+    <div>
+      <h3>Numbers</h3>
+      <p>Up to eight guests after 8 pm, unless Olivia has said yes to more. Four cars at most, a council rule.</p>
+      <h3>Visitors</h3>
+      <p>Ask first. The house runs off-grid, and a small daily fee applies per visitor.</p>
+      <h3>Into town</h3>
+      <p>Tallowwood Street is long and hilly. It's three minutes to Maleny by car.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec book" id="book">
+  <div class="wrap">
+    <div>
+      <h2>Book a weekend</h2>
+      <p class="lede" style="margin-top:1.4rem">4.96 from 146 reviews on Airbnb. Check your dates on the listing.</p>
+      <a class="btn" style="margin-top:.5rem" href="https://www.airbnb.com.au/rooms/583806955133095417">Check dates on Airbnb</a>
+    </div>
+    <img src="img/firepit.jpg" width="1440" height="1080" loading="lazy" alt="The balcony with potted herbs, looking down on the lawn and the fire pit at the bottom of the garden">
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>A preview made by Lampbound Studio for The Easton. Not affiliated, not live. Photos and reviews are from the Airbnb listing. Booking goes to Airbnb for now; a booking page of your own would go here.</p></div></footer>
+<div class="bar"><span>The Easton</span><a class="btn" href="https://www.airbnb.com.au/rooms/583806955133095417">Check dates</a></div>
+
+<script>
+(function(){
+var root=document.documentElement,ok=matchMedia('(prefers-reduced-motion: no-preference)'),$=function(s){return document.querySelector(s)};
+var sec=$('.win'),stage=$('.stage'),sink=$('.ph.sink'),lawn=$('.ph.lawn'),dusk=$('.ph.dusk'),name=$('.name'),bar=$('.rule i'),caps=[].slice.call(document.querySelectorAll('.cap')),tick=false;
+function ramp(p,a,b){return Math.min(1,Math.max(0,(p-a)/(b-a)))}
+function ease(t){return t*t*(3-2*t)}
+function draw(){
+  tick=false;if(!root.classList.contains('go'))return;
+  var r=sec.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-stage.offsetHeight)));
+  var z=ease(ramp(p,.08,.46)),a=ease(ramp(p,.36,.48)),b=ease(ramp(p,.66,.78));
+  sink.style.transform='scale('+(1+1.9*z)+')';
+  lawn.style.opacity=a*(1-b);lawn.style.transform='scale('+(1.16-.16*ease(ramp(p,.36,.72)))+')';
+  dusk.style.opacity=b;dusk.style.transform='scale('+(1.1-.1*ease(ramp(p,.66,1)))+') translateY('+(2-2*ramp(p,.66,1))+'%)';
+  name.style.opacity=1-ramp(p,.05,.11);
+  bar.style.transform='scaleX('+p+')';
+  [[.12,.16,.32,.36],[.48,.52,.62,.66],[.80,.84,2,3]].forEach(function(w,i){caps[i].style.opacity=ramp(p,w[0],w[1])*(1-ramp(p,w[2],w[3]))});
+}
+function ask(){if(!tick){tick=true;requestAnimationFrame(draw)}}
+function mode(){
+  var go=ok.matches;root.classList.toggle('go',go);
+  if(go)ask();else[sink,lawn,dusk,name,bar].concat(caps).forEach(function(e){e.style.opacity='';e.style.transform=''});
+}
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);ok.addEventListener('change',mode);mode();
+})();
+</script>
+</body>
+</html>
