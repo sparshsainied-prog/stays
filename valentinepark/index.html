@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Valentine Park Farmstay, a studio on a horse property by the Gnangara pines</title>
+<meta name="description" content="A studio for two on Eileen and Chris's horse property north of Perth, beside the Gnangara pine plantation, with ponies, alpacas, a donkey and geese.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Valentine Park Farmstay, Gnangara">
+<meta property="og:description" content="A studio for two on a horse property beside the Gnangara pines.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/valentinepark/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/valentinepark/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
+<style>
+:root{--jarrah:#5a2417;--brick:#f7f6f2;--rug:#26378a;--paddock:#4d5e2a;--gold:#e2a33b;--ink:#231a16;--soft:#5b514b;--line:#d9d3cb;
+--head:"Zilla Slab",Rockwell,Georgia,serif;--text:"Public Sans","Helvetica Neue",Arial,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--brick);color:var(--ink);font:400 1.0625rem/1.6 var(--text);padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.2rem,9vw,4rem);letter-spacing:-.01em}
+h3{font-size:1.4rem;font-weight:600;line-height:1.15}
+p{margin:0 0 1em;max-width:62ch;text-wrap:pretty}
+:focus-visible{outline:3px solid var(--rug);outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.strip{background:#000;color:#fff;font-size:.875rem;line-height:1.35;padding:.6rem 1.25rem;text-align:center;margin:0;max-width:none}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.7rem 1.4rem;border-radius:3px;font:600 1rem/1 var(--text);text-decoration:none;background:var(--jarrah);color:#fff}
+.btn:hover{background:#43190f}
+.sec{padding:clamp(3.5rem,10vw,7rem) 0}
+
+/* hero: what, where, the button, photo at full strength */
+.hero{background:var(--jarrah);color:#fff}
+.hero img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:40% 60%}
+.hero .copy{padding:1.6rem 1.25rem 2.2rem}
+.hero h1{font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:-.015em}
+.hero p{font-size:1.15rem;margin:1rem 0 1.4rem;max-width:34ch;color:#f3e9e3}
+.hero .btn{background:#fff;color:var(--jarrah)}.hero .btn:hover{background:#f1e8e2}
+
+.intro .wrap{display:grid;gap:2rem}
+.intro .lede{font-size:1.25rem;line-height:1.5}
+.intro img{width:100%;border-radius:3px}
+
+/* the stables, 4 to 7: sticky picture, drawn clock, moving captions */
+.hour{position:relative;background:#1d1411}
+.hour-pic{position:relative}
+.hour-pic img{width:100%;height:auto}
+.hour-step{padding:1.1rem 1.25rem 2.2rem;color:#fff}
+.hour-step p{margin:0;font:600 clamp(1.35rem,5.6vw,2.1rem)/1.15 var(--head);max-width:22ch}
+.hour-step small{display:block;font:400 1rem/1.45 var(--text);margin-top:.5rem;max-width:34ch;color:#eadfd8}
+.clock,.gold{display:none}
+.hour-head{padding:3.5rem 1.25rem 1.5rem;color:#fff}
+.hour-head h2{color:#fff}
+.hour-head p{color:#eadfd8;margin-top:.9rem;max-width:36ch}
+/* still page: photo above caption, in order */
+.hour-body{display:flex;flex-direction:column}
+.hour-pic,.hour-steps{display:contents}
+.hour-pic img{order:calc(var(--i)*2)}
+.hour-step{order:calc(var(--i)*2 + 1)}
+/* motion on */
+.js:not(.rm) .hour-body{display:grid}
+.js:not(.rm) .hour-pic{display:block;position:sticky;top:0;height:100svh;grid-area:1/1;overflow:hidden}
+.js:not(.rm) .hour-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s var(--ease)}
+.js:not(.rm) .hour-pic img.on{opacity:1}
+.js:not(.rm) .gold{display:block;position:absolute;inset:0;background:var(--gold);mix-blend-mode:multiply;opacity:0;pointer-events:none}
+.js:not(.rm) .shade{position:absolute;inset:auto 0 0;height:55%;background:linear-gradient(to top,rgba(24,14,10,.85),rgba(24,14,10,0));pointer-events:none}
+.js:not(.rm) .clock{display:block;position:absolute;top:1rem;right:1rem;width:clamp(84px,22vw,168px);height:auto}
+.js:not(.rm) .hour-steps{display:block;grid-area:1/1;position:relative;z-index:1}
+.js:not(.rm) .hour-step{min-height:58svh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 1.25rem 14svh}
+.js:not(.rm) .hour-step:first-child{min-height:100svh}
+.js:not(.rm) .hour-step p,.js:not(.rm) .hour-step small{text-shadow:0 1px 2px rgba(0,0,0,.55)}
+.js:not(.rm) .hour-step>*{opacity:0;transition:opacity .45s var(--ease)}
+.js:not(.rm) .hour-step.on>*{opacity:1}
+@media(max-width:799px) and (orientation:portrait){
+.js:not(.rm) .hour-pic img,.js:not(.rm) .gold{bottom:auto;height:60svh}
+.js:not(.rm) .shade{display:none}
+.js:not(.rm) .hour-step{min-height:62svh;padding-bottom:9svh}
+.js:not(.rm) .hour-step p,.js:not(.rm) .hour-step small{text-shadow:none}
+.js:not(.rm) .hour-step .cap{background:#1d1411;margin:0 -1.25rem;padding:1rem 1.25rem}
+.js:not(.rm) .hour-pic img[style*="--i:2"]{object-position:12% 50%}
+}
+
+/* animals: native swipe row on phones */
+.animals{background:#fff}
+.row{list-style:none;margin:2rem 0 0;padding:0 1.25rem;display:grid;grid-auto-flow:column;grid-auto-columns:74%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:1.25rem}
+.row li{scroll-snap-align:start}
+.row img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px}
+.row h3{margin-top:.8rem}.row p{margin:.3rem 0 0;font-size:1rem}
+
+.studio ul{list-style:none;margin:2.25rem 0 0;padding:0;display:grid;gap:2.25rem}
+.studio img{width:100%;border-radius:3px}
+.studio h3{margin-top:.9rem}.studio li p{margin:.4rem 0 0}
+
+.pines{background:var(--paddock);color:#fff}
+.pines .wrap{display:grid;gap:2rem}
+.pines dl{margin:1.75rem 0 0}.pines dt{font:600 1.35rem/1.15 var(--head)}.pines dd{margin:.25rem 0 1.3rem;max-width:44ch}
+.pines img{width:100%;border-radius:3px}
+
+.said ul{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:2rem}
+.said li p{font:600 clamp(1.35rem,5.2vw,1.9rem)/1.22 var(--head);margin:0 0 .5rem;max-width:32ch}
+cite{font-style:normal;font-size:.95rem;color:var(--soft)}
+
+.know{background:#fff}
+.know .wrap{display:grid;gap:1.5rem}
+.know h3{margin-top:1.5rem}.know p{margin-top:.5rem}
+
+.book{background:var(--jarrah);color:#fff}
+.book .wrap{display:grid;gap:2rem}
+.book img{width:100%;border-radius:3px}
+.book .btn{background:#fff;color:var(--jarrah)}
+.book .lede{font-size:1.2rem;margin-top:1.2rem}
+footer{background:#000;color:#d6d0ca;padding:2rem 0;font-size:.9375rem}footer p{margin:0;max-width:75ch}
+.bar{position:fixed;inset:auto 0 0;z-index:9;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:var(--brick);border-top:1px solid var(--line);padding:8px max(1.25rem,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom)) max(1.25rem,env(safe-area-inset-left));transition:opacity .2s}
+.bar span{font:700 1.15rem/1 var(--head)}
+.bar.away{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
+
+@media(min-width:800px){
+body{padding-bottom:0}.bar{display:none}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;align-items:end}
+.hero img{height:100%;min-height:78svh;aspect-ratio:auto}
+.hero .copy{padding:3rem 3rem 4rem}
+.hero h1{font-size:min(6.2rem,5.4vw)}
+.intro .wrap,.pines .wrap,.book .wrap,.know .wrap{grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.know .wrap{align-items:start}
+.hour-head{width:min(1120px,100% - 2.5rem);margin:auto;padding:6rem 0 2.5rem}
+.js:not(.rm) .hour-step{min-height:80svh;padding-left:max(1.25rem,calc(50vw - 560px));padding-bottom:12svh}
+.js:not(.rm) .clock{top:2rem;right:max(1.25rem,calc(50vw - 560px))}
+.row{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;width:min(1120px,100% - 2.5rem);margin-inline:auto;padding:0}
+.studio ul{grid-template-columns:repeat(6,1fr);gap:2.5rem 2rem}
+.studio li{grid-column:span 2}.studio .wide{grid-column:span 4}
+.said ul{grid-template-columns:1fr 1fr;gap:3rem 4rem}
+}
+@media(orientation:landscape) and (max-height:500px){
+.js:not(.rm) .hour-pic{height:100svh}.js:not(.rm) .clock{width:70px}
+.js:not(.rm) .hour-step{min-height:70svh;padding-bottom:8svh}.hour-step p{font-size:1.3rem}
+}
+</style>
+</head>
+<body>
+<p class="strip">A website idea made by Lampbound Studio for Eileen at Valentine Park Farmstay. Not their official site.</p>
+<main>
+<header class="hero">
+  <img src="img/paddock.jpg" width="1400" height="788" alt="A small pale pony, dark alpacas and a donkey grazing a sunny paddock under big trees" fetchpriority="high">
+  <div class="copy">
+    <h1>Valentine Park Farmstay</h1>
+    <p>A studio for two on Eileen and Chris’s horse property north of Perth, right beside the Gnangara pines.</p>
+    <a class="btn" href="https://www.airbnb.com.au/rooms/24808964">Check dates on Airbnb</a>
+  </div>
+</header>
+
+<section class="sec intro">
+  <div class="wrap">
+    <div>
+      <h2>French doors onto the horses</h2>
+      <p class="lede" style="margin-top:1.4rem">The studio opens onto a verandah looking at the horses and the bush, for breakfast or a bottle of wine. Bread, milk, butter, jam, Vegemite, honey and cereal are in the fridge when you arrive.</p>
+      <p>Two bulldogs live in the houseyard. Eileen can close a gate to keep them on the other side of the fence, if you’d like.</p>
+    </div>
+    <img src="img/sewing.jpg" width="1400" height="789" loading="lazy" alt="The studio: a queen bed, a timber chest, three floral dress forms and an old sewing machine on a rustic table">
+  </div>
+</section>
+
+<section class="hour" data-hold aria-label="The stables between 4pm and 7pm">
+  <div class="hour-head">
+    <h2>Four till seven</h2>
+    <p>In Eileen’s words, the stables are a hive of activity between 4pm and 7pm.</p>
+  </div>
+  <div class="hour-body">
+    <div class="hour-pic">
+      <img class="on" style="--i:0" src="img/stables.jpg" width="1400" height="788" loading="lazy" alt="The green stables with timber half doors, a picnic table in front">
+      <img style="--i:1" src="img/tea.jpg" width="1400" height="788" loading="lazy" alt="Afternoon tea on a green table at the stables, white geese walking behind">
+      <img style="--i:2" src="img/pippin.jpg" width="1400" height="788" loading="lazy" alt="Pippin, a black alpaca, beside a tree trunk in the paddock">
+      <img style="--i:3" src="img/patio.jpg" width="1400" height="788" loading="lazy" alt="A long outdoor table under the patio roof, looking out to the paddock and trees">
+      <div class="gold" aria-hidden="true"></div>
+      <div class="shade" aria-hidden="true"></div>
+      <svg class="clock" viewBox="0 0 120 120" width="168" height="168" aria-hidden="true">
+        <circle cx="60" cy="60" r="56" fill="#f7f6f2" stroke="#5a2417" stroke-width="5"/>
+        <g stroke="#5a2417" stroke-width="3" stroke-linecap="round">
+          <line x1="60" y1="10" x2="60" y2="18"/><line x1="110" y1="60" x2="102" y2="60"/><line x1="60" y1="110" x2="60" y2="102"/><line x1="10" y1="60" x2="18" y2="60"/>
+        </g>
+        <text x="89" y="88" font-family="Zilla Slab,Georgia,serif" font-weight="700" font-size="15" fill="#26378a" text-anchor="middle">4</text>
+        <text x="35" y="96" font-family="Zilla Slab,Georgia,serif" font-weight="700" font-size="15" fill="#26378a" text-anchor="middle">7</text>
+        <g class="hand-h"><line x1="60" y1="60" x2="60" y2="30" stroke="#26378a" stroke-width="6" stroke-linecap="round"/></g>
+        <g class="hand-m"><line x1="60" y1="60" x2="60" y2="16" stroke="#26378a" stroke-width="3" stroke-linecap="round"/></g>
+        <circle cx="60" cy="60" r="4.5" fill="#5a2417"/>
+      </svg>
+    </div>
+    <div class="hour-steps">
+      <div class="hour-step" style="--i:0" data-i="0"><div class="cap"><p>Four o’clock, and the stables get busy.</p><small>Eileen introduced Grace to the animals, and to each of the 13 horses.</small></div></div>
+      <div class="hour-step" style="--i:1" data-i="1"><div class="cap"><p>Afternoon tea at the stables.</p><small>With the Sebastopol geese in the background, as Eileen puts it.</small></div></div>
+      <div class="hour-step" style="--i:2" data-i="2"><div class="cap"><p>An evening walk with the goats.</p><small>“Eileen took us to take the goats and horse for an evening walk,” Hana wrote in September.</small></div></div>
+      <div class="hour-step" style="--i:3" data-i="3"><div class="cap"><p>Seven, and dinner outside.</p><small>“Making dinner early each evening, sitting outside and watching the sunset while we ate.” Corinne, October 2026.</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec animals">
+  <div class="wrap"><h2>Who you’ll meet</h2><p style="margin-top:1rem">A miniature Irish donkey, two small alpacas, ducks, chickens, geese and the horses.</p></div>
+  <ul class="row" tabindex="0" aria-label="The animals, scroll sideways for more">
+    <li><img src="img/legs.jpg" width="787" height="1400" loading="lazy" alt="Legs, a small palomino pony, standing on the grass in front of bushes"><h3>Legs</h3><p>The pony.</p></li>
+    <li><img src="img/donkey.jpg" width="1050" height="1400" loading="lazy" alt="A shaggy brown donkey lying in the grass, eyes half closed"><h3>The donkey</h3><p>A miniature Irish donkey.</p></li>
+    <li><img src="img/rug.jpg" width="1400" height="788" loading="lazy" alt="The donkey in a blue rug by the paddock fence, tall gums behind"><h3>Rugged up</h3><p>By the fence line, gums behind.</p></li>
+    <li><img src="img/pond.jpg" width="787" height="1400" loading="lazy" alt="A small pond green with weed, edged with stones by a brick wall"><h3>The goldfish pond</h3><p>Every animal on the place thinks it’s the tastiest water there is.</p></li>
+  </ul>
+</section>
+
+<section class="sec studio">
+  <div class="wrap">
+    <h2>The studio</h2>
+    <ul>
+      <li class="wide"><img src="img/studio.jpg" width="1400" height="817" loading="lazy" alt="A queen bed with white linen against a white brick wall and dark timber panelling"><h3>One queen bed</h3><p>White brick, dark timber panelling and reverse cycle air conditioning.</p></li>
+      <li><img src="img/table.jpg" width="934" height="1400" loading="lazy" alt="A small white table for two with a bottle of wine, under a timber framed mirror"><h3>A table for two</h3><p>Coffee machine, kettle and toaster in the room.</p></li>
+      <li><img src="img/kitchenette.jpg" width="680" height="1400" loading="lazy" alt="A white bedside chest with a kettle and toaster, an air conditioner beside it"><h3>Breakfast things</h3><p>A barbecue and a fridge under the patio as well.</p></li>
+      <li><img src="img/bathroom.jpg" width="787" height="1400" loading="lazy" alt="A bathroom with two basins in a dark timber vanity and a large mirror"><h3>The bathroom</h3><p>Across the hall, for guests only, behind its own door.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec pines">
+  <div class="wrap">
+    <div>
+      <h2>The pines and the pool</h2>
+      <dl>
+        <dt>The Gnangara pine plantation</dt><dd>It runs along the property, with easy limestone roads to walk on, or you can cut through the middle.</dd>
+        <dt>A pool for guests</dt><dd>At the bottom of the garden. It isn’t open when it’s too cold to swim.</dd>
+        <dt>Not far from the city</dt><dd>“A fantastic way to spend some time in nature without having to drive hours out of Perth.” Susan, November 2026.</dd>
+      </dl>
+    </div>
+    <img src="img/pool.jpg" width="787" height="1400" loading="lazy" alt="A small stone-edged pool with blue-green water, a fenced paddock and trees beyond">
+  </div>
+</section>
+
+<section class="sec said">
+  <div class="wrap">
+    <h2>What guests wrote</h2>
+    <ul>
+      <li><p>“My 5-year-old daughter absolutely loved collecting the fresh eggs, seeing the horses and all the other animals.”</p><cite>Katie, September 2026, Airbnb</cite></li>
+      <li><p>“The llamas, mini ponies, horses and chickens all seemed to have their own individual personalities.”</p><cite>Corinne, October 2026, Airbnb</cite></li>
+      <li><p>“There was the sweetest cat ever.”</p><cite>Eunjo, on their honeymoon, November 2026, Airbnb</cite></li>
+      <li><p>“An active horse property with a wide range of animals.”</p><cite>Dan, August 2026, Airbnb</cite></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec know">
+  <div class="wrap">
+    <h2>Before you come</h2>
+    <div>
+      <h3 style="margin-top:0">Arriving and leaving</h3>
+      <p>Check in after 1 pm with the smart lock. Check out before 11 am.</p>
+      <h3>Finding the studio</h3>
+      <p>In through the entrance gate. The studio door is on your right at the end of the hall.</p>
+      <h3>Good to know</h3>
+      <p>Not suitable for babies under two. There’s a smoke alarm and no carbon monoxide alarm. Registration STRA6077HPVSH00X.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec book" id="book">
+  <div class="wrap">
+    <div>
+      <h2>Two guests, thirteen horses</h2>
+      <p class="lede">4.81 from 341 reviews on Airbnb, where the dates and prices are.</p>
+      <a class="btn" href="https://www.airbnb.com.au/rooms/24808964">Check dates on Airbnb</a>
+    </div>
+    <img src="img/loungers.jpg" width="1400" height="788" loading="lazy" alt="Two sun loungers under a pergola beside a stone path and garden">
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>A preview made by Lampbound Studio for Valentine Park Farmstay. Not affiliated, not live. Photos, words and reviews are from the Airbnb listing. Booking goes to Airbnb for now; a booking page of your own would go here.</p></div></footer>
+<div class="bar"><span>Valentine Park</span><a class="btn" href="https://www.airbnb.com.au/rooms/24808964">Check dates</a></div>
+<script>
+(function(){
+var root=document.documentElement;if(root.classList.contains('rm'))return;
+var sec=document.querySelector('.hour'),body=sec.querySelector('.hour-body'),pics=sec.querySelectorAll('.hour-pic img'),gold=sec.querySelector('.gold'),
+hh=sec.querySelector('.hand-h'),hm=sec.querySelector('.hand-m'),bar=document.querySelector('.bar'),steps=[].slice.call(sec.querySelectorAll('.hour-step')),tick=false;steps[0].classList.add('on');
+hh.style.transformOrigin=hm.style.transformOrigin='60px 60px';
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){pics.forEach(function(p,i){var on=i==e.target.dataset.i;p.classList.toggle('on',on);p.setAttribute('aria-hidden',on?'false':'true')});steps.forEach(function(st){st.classList.toggle('on',st===e.target)})}})},{rootMargin:'-'+Math.round(innerHeight*.45)+'px 0px -'+Math.round(innerHeight*.45)+'px 0px'});
+steps.forEach(function(s){io.observe(s)});
+new IntersectionObserver(function(e){bar.classList.toggle('away',e[0].isIntersecting)},{rootMargin:'-'+Math.round(innerHeight*.5)+'px 0px -'+Math.round(innerHeight*.5)+'px 0px'}).observe(body);
+function draw(){tick=false;var r=body.getBoundingClientRect(),h=innerHeight,p=Math.min(1,Math.max(0,-r.top/Math.max(1,r.height-h)));
+  var t=4+3*p; // 4 pm to 7 pm, linear with scroll
+  hh.style.transform='rotate('+(t*30).toFixed(2)+'deg)';hm.style.transform='rotate('+((t%1)*360).toFixed(2)+'deg)';
+  gold.style.opacity=(Math.max(0,(p-.35)/.65)*.42).toFixed(3);}
+function ask(){if(!tick){tick=true;requestAnimationFrame(draw)}}
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);draw();
+})();
+</script>
+</body>
+</html>
