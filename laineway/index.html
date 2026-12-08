@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Laineway Celebrant | Wedding celebrant in Tasmania (preview)</title>
+<meta name="description" content="A preview site for Laineway Celebrant, wedding ceremonies in Tasmania.">
+<meta property="og:title" content="Laineway Celebrant, a preview">
+<meta property="og:description" content="Your day, your way. A one-page site for Laineway Celebrant.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/laineway/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/laineway/img/logo.png">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Tokens from Laineway's own logo: its sage disc and black ruled lines. Josefin's geometric strokes echo the monogram's straight lines. */
+:root{
+  --ground:#fbfcf8; --sage:#a7c48f; --sage-deep:#5d7a4a; --sage-pale:#e3ecd9;
+  --ink:#111511; --ink-soft:#4a5548;
+  --display:"Josefin Sans", system-ui, sans-serif; --text:"Source Sans 3", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--ground);color:var(--ink);font:400 1.0625rem/1.6 var(--text)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--sage-deep)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--ink);color:#fff;font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:#fff}
+h1,h2{font-family:var(--display);font-weight:600;line-height:1.08;text-wrap:balance}
+p{text-wrap:pretty}
+.hero{padding:2rem 1.25rem 2.5rem;display:grid;gap:1.25rem}
+.hero .mark{width:9.5rem}
+.hero h1{font-size:clamp(2.4rem,11vw,4.8rem);letter-spacing:-.01em}
+.hero .who{font-size:1.15rem;color:var(--ink-soft);max-width:30ch}
+.hero blockquote{font:300 1.6rem/1.25 var(--display);border-left:0;margin:0;max-width:18ch}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:600;text-decoration:none;padding:.9rem 1.4rem;border-radius:2px;min-height:44px;justify-self:start}
+.btn:hover{background:var(--sage-deep)}
+
+/* Signature moment: the monogram draws itself, one line per phrase */
+.draw{position:relative;height:380vh;background:var(--sage-pale)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:grid;grid-template-rows:auto 1fr;padding:9vh 1.25rem 4vh;overflow:hidden}
+.phrase{position:relative;min-height:7.5rem}
+.phrase p{position:absolute;inset:0 0 auto 0;font:300 clamp(2rem,9vw,3.4rem)/1.1 var(--display);opacity:var(--o,0);transform:translateY(calc((1 - var(--o,0))*12px))}
+.phrase p b{font-weight:600}
+.logo-wrap{display:grid;place-items:center}
+.logo-wrap svg{width:min(78vw,420px,52svh);height:auto;overflow:visible}
+.logo-wrap .disc{fill:var(--sage);transform-origin:260px 222px;transform:scale(var(--disc,0))}
+.logo-wrap .ln{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:butt;opacity:calc(var(--d,0)*20);stroke-dasharray:var(--len);stroke-dashoffset:calc(var(--len)*(1 - var(--d,0)))}
+.logo-wrap .ring{fill:none;stroke:var(--ink);stroke-width:4;opacity:var(--d,0)}
+.static-words{display:none;padding:2.5rem 1.25rem;background:var(--sage-pale)}
+.static-words p{font:300 1.8rem/1.2 var(--display);margin-bottom:.6rem}
+.no-motion .draw{display:none}
+.no-motion .static-words{display:block}
+
+section.body{padding:3.5rem 1.25rem;max-width:44rem}
+section.body h2{font-size:clamp(1.8rem,7.5vw,2.8rem)}
+section.body p{margin-top:1rem}
+.check{background:#fff6d6;border:1px dashed #a07c00;padding:.2rem .4rem;font-size:.9rem}
+.frames{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:1.5rem}
+.frames div{aspect-ratio:3/4;border:2px solid var(--ink);display:grid;place-items:center;text-align:center;padding:.75rem;font-size:.9rem;color:var(--ink-soft);background:#fff}
+.frames div:first-child{grid-column:1/-1;aspect-ratio:3/2}
+form{margin-top:1.5rem;display:grid;gap:1rem}
+label{font-weight:600;display:block;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.75rem;border:1.5px solid #8d9a88;border-radius:2px;background:#fff;color:var(--ink)}
+textarea{min-height:7rem}
+button{font:inherit;font-weight:600;background:var(--ink);color:#fff;border:0;border-radius:2px;padding:.9rem 1.4rem;min-height:48px;cursor:pointer}
+.formmsg{min-height:1.5em;color:var(--sage-deep)}
+footer{padding:2rem 1.25rem 6rem;border-top:2px solid var(--ink);font-size:.9rem;color:var(--ink-soft)}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(251,252,248,.97);border-top:1px solid #d7dfcf;z-index:10;display:flex;justify-content:center}
+.bar a{background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:.8rem 1.4rem;border-radius:2px;width:100%;max-width:26rem;text-align:center;min-height:44px}
+@media (min-width:900px){
+  .hero{grid-template-columns:auto 1fr;align-items:center;column-gap:3rem;padding:4rem}
+  .hero .mark{width:16rem;grid-row:span 4}
+  .stage{grid-template-rows:1fr;grid-template-columns:1fr 1fr;align-items:center;padding:0 4rem}
+  .phrase{min-height:12rem}
+  section.body{padding:5rem 4rem}
+  .bar{display:none}
+  footer{padding-bottom:2rem}
+}
+@media (prefers-reduced-motion:reduce){.draw{display:none}.static-words{display:block}}
+</style>
+<noscript><style>.letters{display:none}.stack{display:block}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from public pages. It isn't Laineway's live site. <a href="#enquire">The form here sends nothing.</a></p>
+<main id="main">
+  <section class="hero">
+    <img class="mark" src="img/logo.png" width="500" height="500" alt="Laineway Celebrant logo: a ruled square monogram on a sage disc" fetchpriority="high">
+    <h1>Laineway Celebrant</h1>
+    <p class="who">Kate, wedding celebrant in Tasmania.</p>
+    <blockquote>Your wedding bestie.</blockquote>
+    <a class="btn" href="#enquire">Ask Kate about your day</a>
+  </section>
+
+  <section class="draw" aria-label="The Laineway monogram drawing itself">
+    <div class="stage">
+      <div class="phrase">
+        <p data-i="0"><b>Your day,</b></p>
+        <p data-i="1"><b>your way.</b></p>
+        <p data-i="2">All love ceremonies,</p>
+        <p data-i="3">styled exactly as you want it.</p>
+      </div>
+      <div class="logo-wrap" aria-hidden="true">
+        <svg viewBox="110 70 300 300">
+          <circle class="disc" cx="260" cy="222" r="145"/>
+          <path class="ln" data-g="0" style="--len:632" d="M180 142 H340 V300 H180 Z"/>
+          <path class="ln" data-g="1" style="--len:225" d="M180 142 L340 300"/>
+          <path class="ln" data-g="2" style="--len:78" d="M285 142 L250 212"/>
+          <path class="ln" data-g="2" style="--len:88" d="M180 233 H268"/>
+          <path class="ln" data-g="3" style="--len:111" d="M180 300 L268 233"/>
+          <circle class="ring" data-g="3" cx="177" cy="120" r="7"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+  <div class="static-words">
+    <p><b>Your day, your way.</b></p>
+    <p>All love ceremonies, styled exactly as you want it.</p>
+  </div>
+
+  <section class="body">
+    <h2>Kate's ceremonies</h2>
+    <p>Kate's own photos go here: a ceremony, a couple, a place in Tasmania she loves marrying people. <span class="check">Kate to send photos</span></p>
+    <div class="frames" aria-hidden="true"><div>Your favourite ceremony photo</div><div>A couple</div><div>A Tasmanian spot</div></div>
+  </section>
+
+  <section class="body">
+    <h2>What's included</h2>
+    <p>Kate's packages and where she travels go here, in her own words. <span class="check">Kate to fill in</span></p>
+    <p>For now the best way to reach her is Instagram, <a href="https://www.instagram.com/laineway_celebrant/" rel="noopener">@laineway_celebrant</a>.</p>
+  </section>
+
+  <section class="body" id="enquire">
+    <h2>Ask Kate about your day</h2>
+    <p>This is a preview, so this form doesn't send anything yet.</p>
+    <form method="post" action="#enquire" id="f">
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name" required></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="d">Date and place, if you know them</label><input id="d" name="date"></div>
+      <div><label for="m">How you'd like your day to go</label><textarea id="m" name="message"></textarea></div>
+      <button type="submit">Send to Kate (preview, sends nothing)</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Laineway Celebrant, Kate, Tasmania. Instagram <a href="https://www.instagram.com/laineway_celebrant/" rel="noopener">@laineway_celebrant</a>.</p>
+  <p>Preview by Lampbound Studio. Not indexed by search engines.</p>
+</footer>
+<div class="bar"><a href="#enquire">Ask Kate about your day</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.addEventListener('submit',function(ev){ev.preventDefault();f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('no-motion');return;}
+  var sec=document.querySelector('.draw'),svg=sec.querySelector('svg');
+  var words=[].slice.call(sec.querySelectorAll('.phrase p')),groups=[0,1,2,3].map(function(g){return [].slice.call(svg.querySelectorAll('[data-g="'+g+'"]'));});
+  function clamp(v){return v<0?0:v>1?1:v}
+  function ease(t){return 1-Math.pow(1-t,3)}
+  var ticking=false;
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),h=sec.offsetHeight-window.innerHeight,p=clamp(-r.top/h);
+    svg.querySelector('.disc').style.setProperty('--disc',ease(clamp(p/0.12)));
+    for(var g=0;g<4;g++){
+      var t=ease(clamp((p-0.08-g*0.2)/0.2));
+      groups[g].forEach(function(el){el.style.setProperty('--d',t);});
+      // phrases stack: 0 and 1 together, then 2 and 3 replace them
+      var o = g<2 ? t*(1-clamp((p-0.5)/0.06)) : t;
+      words[g].style.setProperty('--o',o);
+      words[g].style.top = (g%2)*1.15+'em';
+    }
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',draw);
+  draw();
+})();
+</script>
+</body>
+</html>

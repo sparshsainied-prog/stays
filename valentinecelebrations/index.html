@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Valentine Celebrations | Ally, wedding celebrant in Perth (preview)</title>
+<meta name="description" content="A preview site for Valentine Celebrations, Ally's wedding ceremonies in Perth.">
+<meta property="og:title" content="Valentine Celebrations, a preview">
+<meta property="og:description" content="Ally's ceremonies in Perth, as a one-page site.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/valentinecelebrations/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/valentinecelebrations/img/w31.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%238c1c2b'/%3E%3Ctext x='16' y='22' font-size='17' text-anchor='middle' fill='white' font-family='serif'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Tokens: an invitation envelope and its wax seal. Claret seal, garden green from Masonmill's hedges, white card stock. */
+:root{
+  --paper:#ffffff; --card:#f3efe9; --ink:#2a1418; --ink-soft:#6b5357;
+  --seal:#8c1c2b; --seal-dark:#5e0f1b; --hedge:#2f4a34;
+  --display:"Bodoni Moda", Georgia, serif; --text:"Karla", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--text)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--seal)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--seal);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--ink);color:#fff;font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:#fff}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem}
+.word{font:700 1.15rem/1 var(--display);letter-spacing:.01em;color:var(--ink);text-decoration:none}
+.top nav a{font-weight:600;font-size:.95rem;text-decoration:none;padding:.6rem .2rem}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;text-wrap:balance}
+p{text-wrap:pretty}
+.hero{padding:.5rem 1.25rem 2.5rem}
+.hero h1{font-size:clamp(2.3rem,10vw,4.6rem);max-width:12ch}
+.hero .lede{margin-top:1rem;max-width:34ch;color:var(--ink-soft);font-size:1.1rem}
+.hero figure{margin-top:1.5rem}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+figcaption{font-size:.85rem;color:var(--ink-soft);margin-top:.5rem}
+.btn{display:inline-block;margin-top:1.4rem;background:var(--seal);color:#fff;font-weight:600;text-decoration:none;padding:.9rem 1.4rem;border-radius:3px;min-height:44px}
+.btn:hover{background:var(--seal-dark)}
+
+/* Signature moment: the envelope */
+.letters{position:relative;height:420vh;background:var(--card)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:grid;place-items:center;overflow:hidden}
+.env{position:relative;width:min(86vw,420px);aspect-ratio:3/2;margin-top:28vh}
+.env .back{position:absolute;inset:0;background:#e4dbcf;border-radius:4px}
+.env .front{position:absolute;inset:0;z-index:4;pointer-events:none}
+.env .front svg{width:100%;height:100%;display:block}
+.env .flap{position:absolute;left:0;right:0;top:0;height:62%;z-index:5;transform-origin:50% 0;transform:rotateX(calc(var(--open,0)*180deg));transform-style:preserve-3d;perspective:900px}
+.env .flap svg{width:100%;height:100%;display:block}
+.env .seal{position:absolute;left:50%;top:62%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:var(--seal);color:#fff;display:grid;place-items:center;font:700 1.5rem/1 var(--display);z-index:6;opacity:calc(1 - var(--open,0)*1.6);box-shadow:0 2px 4px rgba(60,10,20,.35)}
+.photo{position:absolute;left:6%;right:6%;bottom:3%;z-index:2;background:#fff;padding:6px;box-shadow:0 6px 18px rgba(40,20,20,.18);transform:translateY(calc((1 - var(--rise,0))*0% - var(--rise,0)*122%));opacity:var(--show,0)}
+.photo img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 35%}
+.cap{position:absolute;left:1.25rem;right:1.25rem;top:6vh;z-index:7;max-width:30rem;margin:0 auto;opacity:var(--capshow,0)}
+.cap h2{font-size:clamp(1.6rem,7vw,2.6rem)}
+.cap p{color:var(--ink-soft);margin-top:.4rem}
+.cap.c0{opacity:var(--c0,1)}
+
+/* Static fallback for reduced motion or no JS */
+.stack{display:none;padding:2.5rem 1.25rem;background:var(--card)}
+.stack figure{margin:0 0 2rem}
+.stack img{width:100%;max-width:520px}
+.no-motion .letters{display:none}
+.no-motion .stack{display:block}
+
+section.body{padding:3.5rem 1.25rem;max-width:44rem}
+section.body h2{font-size:clamp(1.8rem,7vw,2.8rem)}
+section.body p{margin-top:1rem}
+.pair{display:grid;gap:.75rem;grid-template-columns:1fr 1fr;margin-top:1.5rem}
+.pair img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.check{background:#fff6d6;border:1px dashed #b38b00;padding:.2rem .4rem;font-size:.9rem}
+
+form{margin-top:1.5rem;display:grid;gap:1rem}
+label{font-weight:600;display:block;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid #b9a9a3;border-radius:3px;background:#fff;color:var(--ink)}
+textarea{min-height:7rem}
+button{font:inherit;font-weight:600;background:var(--seal);color:#fff;border:0;border-radius:3px;padding:.9rem 1.4rem;min-height:48px;cursor:pointer}
+.formmsg{font-size:.95rem;color:var(--hedge);min-height:1.5em}
+footer{padding:2rem 1.25rem 6rem;border-top:1px solid #e8e0d8;font-size:.9rem;color:var(--ink-soft)}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid #e8e0d8;z-index:10}
+.bar a{background:var(--seal);color:#fff;text-decoration:none;font-weight:600;padding:.8rem 1.4rem;border-radius:3px;min-height:44px;width:100%;max-width:26rem;text-align:center}
+@media (min-width:900px){
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:end;padding:2rem 4rem 4rem}
+  .hero figure{margin:0}
+  section.body{padding:5rem 4rem}
+  .env{margin-top:24vh}
+  .cap{left:4rem;right:auto;top:20vh;max-width:22rem}
+  .bar{display:none}
+  footer{padding-bottom:2rem}
+}
+@media (prefers-reduced-motion:reduce){.letters{display:none}.stack{display:block}}
+</style>
+<noscript><style>.letters{display:none}.stack{display:block}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from public pages. It isn't Ally's live site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main">Valentine Celebrations</a>
+  <nav aria-label="Page"><a href="#enquire">Enquire</a></nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <div>
+      <h1>Wedding ceremonies with Ally, in Perth</h1>
+      <p class="lede">Valentine Celebrations is Ally, a civil marriage celebrant. She guided Poulami and Joel's ceremony among the roses at Masonmill in the Perth Hills.</p>
+      <a class="btn" href="#enquire">Ask Ally about your date</a>
+    </div>
+    <figure>
+      <img src="img/w31.jpg" width="880" height="1100" alt="Poulami and Joel kiss under the white pergola at Masonmill after their ceremony" fetchpriority="high">
+      <figcaption>Poulami and Joel at Masonmill, Perth Hills. Photo: Tracey, Love Your Story Photography.</figcaption>
+    </figure>
+  </section>
+
+  <section class="letters" aria-label="Poulami and Joel's ceremony, opened like a letter">
+    <div class="stage">
+      <div class="cap c0"><h2>A letter from Masonmill</h2><p>Poulami and Joel's ceremony. Scroll to open it.</p></div>
+      <div class="cap" data-cap="1"><h2>The aisle at Masonmill</h2><p>Guests along the aisle in the gardens of the Perth Hills.</p></div>
+      <div class="cap" data-cap="2"><h2>Two families, one ceremony</h2><p>Poulami's Indian heritage beside a modern Western ceremony, with Ally guiding it.</p></div>
+      <div class="cap" data-cap="3"><h2>The vows</h2><p>To the Aisle called it "heartfelt and meaningful".</p></div>
+      <div class="env" aria-hidden="true">
+        <div class="back"></div>
+        <figure class="photo" data-photo="1"><img src="img/w18.jpg" alt="" loading="lazy" width="880" height="587"></figure>
+        <figure class="photo" data-photo="2"><img src="img/w27.jpg" alt="" loading="lazy"></figure>
+        <figure class="photo" data-photo="3"><img src="img/w25.jpg" alt="" loading="lazy"></figure>
+        <div class="front"><svg viewBox="0 0 300 200" preserveAspectRatio="none"><path d="M0 0 L150 112 L300 0 L300 200 L0 200 Z" fill="#efe7dc"/><path d="M0 200 L150 100 L300 200" fill="none" stroke="#d8ccbc" stroke-width="1.5"/></svg></div>
+        <div class="flap"><svg viewBox="0 0 300 124" preserveAspectRatio="none"><path d="M0 0 L300 0 L150 124 Z" fill="#e7ddd0" stroke="#d8ccbc" stroke-width="1.5"/></svg></div>
+        <div class="seal">V</div>
+      </div>
+    </div>
+  </section>
+  <div class="stack">
+    <figure><img src="img/w18.jpg" alt="Guests seated along the garden aisle at Masonmill during the ceremony" loading="lazy"><figcaption>The aisle at Masonmill.</figcaption></figure>
+    <figure><img src="img/w27.jpg" alt="Poulami and Joel during a traditional Indian ritual in their ceremony" loading="lazy"><figcaption>Two families, one ceremony.</figcaption></figure>
+    <figure><img src="img/w25.jpg" alt="Poulami and Joel's hands during the ceremony" loading="lazy"><figcaption>The vows.</figcaption></figure>
+  </div>
+
+  <section class="body">
+    <h2>Poulami and Joel, Masonmill</h2>
+    <p>Poulami and Joel met in Melbourne and married among the roses and hedges of Masonmill in the Perth Hills. Their wedding blended Poulami's Indian heritage with a modern Western wedding, and Ally of Valentine Celebrations guided the ceremony.</p>
+    <div class="pair">
+      <img src="img/w24.jpg" alt="The ceremony under the white pergola, guests watching from the garden" loading="lazy">
+      <img src="img/w37.jpg" alt="Poulami and Joel among the roses at Masonmill" loading="lazy">
+    </div>
+    <p><small>Photos by Tracey of Love Your Story Photography, from To the Aisle's feature on the wedding.</small></p>
+  </section>
+
+  <section class="body">
+    <h2>Your ceremony</h2>
+    <p>Packages, what's included and where Ally travels go here, in her own words. <span class="check">Ally to fill in: packages and inclusions</span></p>
+    <p>Until then, the quickest way to reach her is Instagram, <a href="https://www.instagram.com/valentinecelebrations/" rel="noopener">@valentinecelebrations</a>.</p>
+  </section>
+
+  <section class="body" id="enquire">
+    <h2>Ask Ally about your date</h2>
+    <p>This is a preview, so this form doesn't send anything yet.</p>
+    <form method="post" action="#enquire" id="f">
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name" required></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="d">Wedding date and place</label><input id="d" name="date"></div>
+      <div><label for="m">Tell Ally about the two of you</label><textarea id="m" name="message"></textarea></div>
+      <button type="submit">Send to Ally (preview, sends nothing)</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Valentine Celebrations, Ally, wedding celebrant in Perth. Instagram <a href="https://www.instagram.com/valentinecelebrations/" rel="noopener">@valentinecelebrations</a>.</p>
+  <p>Preview by Lampbound Studio. Not indexed by search engines.</p>
+</footer>
+<div class="bar"><a href="#enquire">Ask Ally about your date</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.addEventListener('submit',function(ev){ev.preventDefault();f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)');
+  if(rm.matches){document.documentElement.classList.add('no-motion');return;}
+  var sec=document.querySelector('.letters'),env=sec.querySelector('.env');
+  var photos=[].slice.call(sec.querySelectorAll('.photo')),caps=[].slice.call(sec.querySelectorAll('[data-cap]')),c0=sec.querySelector('.c0');
+  function clamp(v){return v<0?0:v>1?1:v}
+  function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+  var ticking=false;
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),h=sec.offsetHeight-window.innerHeight;
+    var p=clamp(-r.top/h);
+    var open=ease(clamp(p/0.18));
+    env.style.setProperty("--open",open); env.querySelector(".flap").style.zIndex=open>0.5?1:5;
+    c0.style.setProperty('--c0',1-clamp(p/0.12));
+    // three letters, each rises then sinks back as the next rises
+    photos.forEach(function(ph,i){
+      var a=0.14+i*0.27, t=clamp((p-a)/0.3);
+      var rise=ease(clamp(t/0.4))-(i<2?ease(clamp((t-0.8)/0.2)):0);
+      ph.style.setProperty('--rise',rise);
+      ph.style.setProperty('--show',t>0&&rise>0.02?1:0);
+      ph.style.zIndex=t>0&&rise>0.02?3:2;
+      caps[i].style.setProperty('--capshow',clamp(rise*1.4-0.2));
+    });
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',draw);
+  draw();
+})();
+</script>
+</body>
+</html>
