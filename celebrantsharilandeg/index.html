@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Shari Landeg | Marriage celebrant in Tasmania (preview)</title>
+<meta name="description" content="A preview site for Shari Landeg, a marriage celebrant in Tasmania.">
+<meta property="og:title" content="Shari Landeg, celebrant: a preview">
+<meta property="og:description" content="Your hopes, dreams and requirements, met and reflected in your ceremony.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/celebrantsharilandeg/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/celebrantsharilandeg/img/shari.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='5' y='3' width='22' height='26' rx='3' fill='%231c1b1d'/%3E%3Crect x='9' y='9' width='14' height='2' fill='%23d9a35a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Tokens, all from Shari's one photo: the dusk hills behind her (ground), the last of the sun on her face
+   (the amber accent), her black folder and white shirt (the folder and its page). Spectral because the
+   moment is a printed ceremony script; Karla for plain reading on a phone. */
+:root{
+  --dusk:#27231d; --dusk-2:#332d25; --ink:#f3efe8; --ink-soft:#cfc6b8; --rule:#4a4237;
+  --sun:#d9a35a; --sun-ink:#1d1812;
+  --folder:#1c1b1d; --folder-edge:#38363a; --page:#fbfaf7; --page-ink:#1f1c18; --page-soft:#5d554b;
+  --display:"Spectral", Georgia, serif; --text:"Karla", system-ui, sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--dusk);color:var(--ink);font:400 1.0625rem/1.6 var(--text)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--sun)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--page);color:var(--page-ink);padding:.6rem 1rem}
+.skip:focus{left:0;z-index:30}
+.note{background:var(--page);color:var(--page-ink);font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:var(--page-ink)}
+.note a:focus-visible,.skip:focus-visible{outline-color:var(--page-ink)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem}
+.word{font:700 1.1rem/1 var(--display);color:var(--ink);text-decoration:none}
+.top nav a{font-weight:700;text-decoration:none;padding:.7rem .2rem;display:inline-block}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;text-wrap:balance}
+p{text-wrap:pretty}
+
+.hero{display:grid;gap:1.5rem;padding:.5rem 1.25rem 3rem}
+.hero h1{font-size:clamp(2.3rem,10vw,4.4rem);max-width:12ch}
+.hero .lede{margin-top:1rem;max-width:34ch;color:var(--ink-soft);font-size:1.12rem}
+.btn{display:inline-block;margin-top:1.4rem;background:var(--sun);color:var(--sun-ink);font-weight:700;text-decoration:none;padding:.9rem 1.4rem;border-radius:2px;min-height:48px}
+.btn:hover{background:#e7b56f}
+.hero figure img{width:100%;max-width:600px;border-radius:2px}
+.hero figcaption{font-size:.85rem;color:var(--ink-soft);margin-top:.45rem}
+
+/* Signature moment: Shari's black folder opens on her ceremony script, and her own words underline themselves. */
+.folder-sec{position:relative;height:200vh;height:200svh;background:var(--dusk-2)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:grid;place-items:center;overflow:hidden;padding:1.25rem;perspective:1400px}
+.folder{position:relative;width:min(88vw,30rem,62svh);aspect-ratio:3/4;transform-style:preserve-3d}
+.folder .back{position:absolute;inset:0;background:var(--folder);border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.sheet{position:absolute;inset:5% 6%;background:var(--page);color:var(--page-ink);border-radius:2px;padding:9% 9%;display:flex;flex-direction:column;justify-content:center;gap:.7em;font:500 clamp(1.05rem,4.6vw,1.5rem)/1.3 var(--display)}
+.sheet .head{font:700 .72rem/1.2 var(--text);color:var(--page-soft);letter-spacing:.02em}
+.sheet .line{display:block}
+.sheet u{text-decoration:none;background:linear-gradient(var(--sun),var(--sun)) 0 92%/var(--u,0%) 3px no-repeat;padding-bottom:2px}
+.sheet .met{opacity:var(--met,0);transform:translateY(calc((1 - var(--met,0))*8px))}
+.sheet .sig{font:400 .85rem/1.3 var(--text);color:var(--page-soft);opacity:var(--met,0)}
+.cover{position:absolute;inset:0;transform-origin:50% 0;transform:rotateX(var(--rx,0deg));transform-style:preserve-3d;z-index:2}
+.cover .face{position:absolute;inset:0;border-radius:10px;background:radial-gradient(120% 90% at 30% 20%,#3a383c 0,var(--folder) 55%);border:1px solid var(--folder-edge);display:grid;place-items:center}
+.cover.past .face{background:#141315}
+.cover.past .face span{visibility:hidden}
+.cover .face span{font:700 clamp(1.1rem,5vw,1.5rem)/1.2 var(--display);color:#bdb5aa;text-align:center;padding:0 1rem}
+.cover .face span small{display:block;font:400 .8rem/1.4 var(--text);color:#8f877d;margin-top:.4rem}
+.stage .hint{position:absolute;left:1.25rem;right:1.25rem;top:1rem;text-align:center;color:var(--ink-soft);font-size:.95rem;opacity:calc(1 - var(--rxp,0))}
+.no-motion .folder-sec,.static .folder-sec{height:auto}
+.no-motion .stage,.static .stage{position:static;height:auto;padding:3rem 1.25rem}
+.no-motion .cover,.static .cover{display:none}
+.no-motion .sheet,.static .sheet{--u:100%;--met:1}
+.no-motion .hint,.static .hint{display:none}
+
+section.block{padding:3.5rem 1.25rem;max-width:44rem}
+section.block h2{font-size:clamp(1.9rem,8vw,3rem)}
+section.block p{margin-top:1rem}
+.check{background:#fff3c4;border:1px dashed #8a6d00;padding:.15rem .4rem;font-size:.9rem;color:#3d3000}
+.split{border-top:1px solid var(--rule)}
+form{margin-top:1.5rem;display:grid;gap:1rem}
+label{font-weight:700;display:block;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid #8b8172;border-radius:2px;background:#fff;color:#1f1c18}
+textarea{min-height:7rem}
+button{font:inherit;font-weight:700;background:var(--sun);color:var(--sun-ink);border:0;border-radius:2px;padding:.9rem 1.4rem;min-height:48px;cursor:pointer}
+button:hover{background:#e7b56f}
+.formmsg{font-size:.95rem;min-height:1.5em}
+footer{padding:2rem 1.25rem 6.5rem;border-top:1px solid var(--rule);font-size:.9rem;color:var(--ink-soft)}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(39,35,29,.97);border-top:1px solid var(--rule);z-index:10;transition:transform .25s ease}
+.bar.away{transform:translateY(110%)}
+.bar a{background:var(--sun);color:var(--sun-ink);text-decoration:none;font-weight:700;padding:.8rem 1.4rem;border-radius:2px;min-height:48px;width:100%;max-width:26rem;text-align:center}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+@media (min-width:900px){
+  .hero{grid-template-columns:1fr 1fr;align-items:center;padding:2rem 4rem 4rem}
+  section.block{padding:5rem 4rem}
+  .bar{display:none}
+  footer{padding:2rem 4rem}
+}
+@media (max-height:520px) and (orientation:landscape){.bar{display:none}.hero{grid-template-columns:1fr 1fr;align-items:center}.hero h1{font-size:2.3rem}.hero figure img{max-height:85vh;width:auto}.folder{width:min(60vw,22rem)}}
+</style>
+<noscript><style>.folder-sec{height:auto}.stage{position:static;height:auto;padding:3rem 1.25rem}.cover,.hint{display:none}.sheet{--u:100%;--met:1}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from Shari's public listing. It isn't her live site, and <a href="#enquire">the form here sends nothing</a>.</p>
+<header class="top">
+  <a class="word" href="#main">Shari Landeg, celebrant</a>
+  <nav aria-label="Page"><a href="#enquire">Enquire</a></nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <div>
+      <h1>Shari Landeg, marriage celebrant in Tasmania</h1>
+      <p class="lede">Shari works closely with the couples she marries, on a ceremony that's theirs.</p>
+      <a class="btn" href="#enquire">Ask Shari about your date</a>
+    </div>
+    <figure>
+      <img src="img/shari.jpg" width="1200" height="1186" alt="Shari in a black jacket and white shirt, holding a black folder, smiling in late afternoon sun with hills behind her" fetchpriority="high">
+    </figure>
+  </section>
+
+  <section class="folder-sec" id="folder" aria-labelledby="script-h">
+    <div class="stage">
+      <p class="hint" aria-hidden="true">The black folder from Shari's portrait</p>
+      <div class="folder">
+        <div class="back"></div>
+        <div class="sheet">
+          <h2 class="head" id="script-h">Your ceremony</h2>
+          <span class="line">All of <u class="u1">your hopes</u>,</span>
+          <span class="line"><u class="u2">your dreams</u></span>
+          <span class="line">and <u class="u3">your requirements</u> for the day,</span>
+          <span class="line met">met and reflected in your ceremony.</span>
+          <span class="sig">Shari Landeg, celebrant</span>
+        </div>
+        <div class="cover" aria-hidden="true">
+          <div class="face"><span>Shari Landeg<small>Marriage celebrant, Tasmania</small></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>In Shari's words</h2>
+    <p>"It's an honor and privilege to work closely with clients to ensure all of their hopes, dreams and requirements for their special day, are met and reflected in their ceremony."</p>
+    <p><small>From Shari's listing on the Tasmanian Wedding Directory.</small></p>
+  </section>
+
+  <section class="block split">
+    <h2>Your ceremony with Shari</h2>
+    <p>This part is for Shari's own words: where she travels, what her ceremonies include and how to book. <span class="check">Shari to fill in: ceremonies, areas and a few words about herself</span></p>
+    <p><span class="check">Shari to add: photos from ceremonies she has led, with the couples' and photographers' permission</span></p>
+    <p>Until then, you can reach her on Instagram, <a href="https://www.instagram.com/celebrantsharilandeg/" rel="noopener">@celebrantsharilandeg</a>.</p>
+  </section>
+
+  <section class="block split" id="enquire">
+    <h2>Ask Shari about your date</h2>
+    <p>This is a preview, so this form doesn't send anything yet.</p>
+    <form id="f" novalidate>
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name" required></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="d">Wedding date and place</label><input id="d" name="date"></div>
+      <div><label for="m">Your hopes for the day</label><textarea id="m" name="message"></textarea></div>
+      <button type="submit" disabled>Send to Shari (preview, sends nothing)</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Shari Landeg, marriage celebrant in Tasmania. Instagram <a href="https://www.instagram.com/celebrantsharilandeg/" rel="noopener">@celebrantsharilandeg</a>.</p>
+  <p>Preview by Lampbound Studio. Not indexed by search engines.</p>
+</footer>
+<div class="bar"><a href="#enquire">Ask Shari about your date</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');f.querySelector('button').disabled=false;
+  f.addEventListener('submit',function(ev){ev.preventDefault();
+    var n=document.getElementById('n'),e=document.getElementById('e'),msg=f.querySelector('.formmsg');
+    if(!n.value.trim()){msg.textContent='Please add your names.';n.focus();return;}
+    if(!e.value.trim()||!e.checkValidity()){msg.textContent='Please add an email address Shari can reply to.';e.focus();return;}
+    msg.textContent='Thanks. This is a preview, so nothing was sent.';});
+  var root=document.documentElement,bar=document.querySelector('.bar');
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),land=window.matchMedia('(max-height:520px) and (orientation:landscape)');
+  var sec=document.getElementById('folder'),cover=sec.querySelector('.cover'),sheet=sec.querySelector('.sheet'),stage=sec.querySelector('.stage');
+  var us=[sec.querySelector('.u1'),sec.querySelector('.u2'),sec.querySelector('.u3')];
+  function c(v){return v<0?0:v>1?1:v}
+  function mode(){root.classList.toggle('no-motion',rm.matches);root.classList.toggle('static',land.matches);draw();}
+  var ticking=false;
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var away=r.top<vh*0.5&&r.bottom>vh*0.5;bar.classList.toggle('away',away);bar.inert=away;
+    if(rm.matches||land.matches){for(var k=0;k<3;k++)us[k].style.removeProperty('--u');sheet.style.removeProperty('--met');return;}
+    var h=sec.offsetHeight-vh,p=h>0?c(-r.top/h):0;
+    var open=c((p-0.04)/0.34),e=1-Math.pow(1-open,3);
+    cover.style.setProperty('--rx',(172*e)+'deg');cover.classList.toggle('past',e>0.52);stage.style.setProperty('--rxp',open);
+    for(var i=0;i<3;i++){us[i].style.setProperty('--u',(c((p-0.42-i*0.13)/0.13)*100)+'%');}
+    sheet.style.setProperty('--met',c((p-0.82)/0.12));
+  }
+  mode();
+  rm.addEventListener&&rm.addEventListener('change',mode);land.addEventListener&&land.addEventListener('change',mode);
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',draw);
+})();
+</script>
+</body>
+</html>

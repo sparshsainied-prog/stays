@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Patricia Jamieson | Marriage celebrant on Phillip Island (preview)</title>
+<meta name="description" content="A preview site for Patricia Jamieson, civil marriage celebrant on Phillip Island and the Bass Coast.">
+<meta property="og:title" content="Patricia Jamieson, celebrant on Phillip Island: a preview">
+<meta property="og:description" content="Five ways to marry on Phillip Island, from 124 words with two witnesses to the whole shebang.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/patriciajamieson/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/patriciajamieson/img/beach.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%23a2431d' stroke-width='3'/%3E%3Ccircle cx='12.5' cy='16' r='3' fill='%2310252d'/%3E%3Ccircle cx='19.5' cy='16' r='3' fill='%2310252d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@112,700;125,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Tokens, taken from Patricia's own photos: the grey-blue of Bass Strait on an overcast day (ground and ink)
+   and the rust of the bridesmaids' dresses in her party photo (the one accent). Anybody, set wide, because the
+   island is all horizon; Source Sans 3 for reading on a phone. */
+:root{
+  --mist:#e4eaeb; --paper:#f3f6f6; --ink:#10252d; --ink-soft:#43565d; --rule:#c3cfd2;
+  --rust:#a2431d; --rust-dark:#7f3213;
+  --display:"Anybody", system-ui, sans-serif; --text:"Source Sans 3", system-ui, sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--mist);color:var(--ink);font:400 1.0625rem/1.6 var(--text)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--rust-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem}
+.skip:focus{left:0;z-index:30}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.note{background:var(--ink);color:#fff;font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:#fff}
+.note a:focus-visible{outline-color:#fff}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.25rem}
+.word{font:700 1.05rem/1.1 var(--display);font-stretch:112%;color:var(--ink);text-decoration:none}
+.top nav a{font-weight:700;text-decoration:none;padding:.7rem .2rem;display:inline-block;margin-left:1rem}
+.top nav .wide{display:none}
+h1,h2,h3{font-family:var(--display);font-weight:800;font-stretch:125%;line-height:1.02;letter-spacing:-.015em;text-wrap:balance}
+p{text-wrap:pretty}
+.num{font-variant-numeric:tabular-nums}
+
+.hero{display:grid;gap:1.5rem;padding:.5rem 1.25rem 3rem}
+.hero h1{font-size:clamp(2.1rem,9.4vw,4.6rem);max-width:13ch}
+.hero .lede{margin-top:1rem;max-width:36ch;color:var(--ink-soft);font-size:1.12rem}
+.btn{display:inline-block;margin-top:1.4rem;background:var(--rust);color:#fff;font-weight:700;text-decoration:none;padding:.9rem 1.4rem;border-radius:3px;min-height:48px}
+.btn:hover{background:var(--rust-dark)}
+.hero figure img{width:100%;max-height:72svh;object-fit:cover;object-position:50% 60%;border-radius:3px}
+figcaption,.credit{font-size:.85rem;color:var(--ink-soft);margin-top:.45rem}
+
+.local{padding:1rem 1.25rem 3.5rem;max-width:46rem}
+.local p.big{font:700 clamp(1.35rem,5.4vw,2.1rem)/1.22 var(--display);font-stretch:112%}
+.local p.big + p{margin-top:.8rem;color:var(--ink-soft)}
+
+/* Signature moment: the circle widens. Two dots and Patricia at the centre; each package adds its own ring of guests. */
+.circle{position:relative;height:200vh;height:200svh;background:var(--paper);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto;align-content:start;row-gap:.4rem;overflow:hidden;padding:1.25rem}
+.stage > *{min-width:0}
+.stage h2{font-size:clamp(1.6rem,7vw,3rem)}
+.drawing{width:min(100%,50svh,560px);margin:.2rem auto 0;aspect-ratio:1}
+.drawing svg{width:100%;height:100%;overflow:visible}
+.drawing .ring circle{fill:var(--ink)}
+.drawing .ring{opacity:0;transform:scale(.86);transform-origin:200px 200px;transition:opacity .55s var(--ease),transform .7s var(--ease)}
+.drawing .ring.on{opacity:.22;transform:none}
+.drawing .ring.now{opacity:1}
+.drawing .ring.now circle{fill:var(--rust)}
+.drawing .core circle{fill:var(--ink)}
+.drawing .core .pj{fill:none;stroke:var(--rust);stroke-width:2.4}
+.drawing .sea path,.drawing .arbor path{fill:none;stroke:var(--ink-soft);stroke-width:2;stroke-linecap:round}
+.drawing .sea,.drawing .arbor{opacity:0;transition:opacity .55s var(--ease)}
+.drawing .sea.now,.drawing .arbor.now{opacity:.8}
+.caps{position:relative;min-height:11.5rem;max-width:30rem;margin:0 auto;width:100%}
+.cap{position:absolute;inset:0 0 auto 0;opacity:0;transform:translateY(10px);transition:opacity .4s var(--ease),transform .5s var(--ease)}
+.cap{visibility:hidden}
+.cap.now{opacity:1;transform:none;visibility:visible}
+.cap h3{font-size:1.45rem;font-stretch:112%}
+.cap .who{font-weight:700;margin-top:.2rem}
+.cap p{margin-top:.35rem;color:var(--ink-soft)}
+.cap .price{color:var(--ink);font-weight:700}
+.legend{font-size:.85rem;color:var(--ink-soft);text-align:center;margin-top:.3rem}
+.legend b{color:var(--rust-dark)}
+.still-caps{display:none}
+.no-motion .circle,.static .circle{height:auto}
+.no-motion .stage,.static .stage{position:static;height:auto}
+.no-motion .drawing .ring,.static .drawing .ring{opacity:1;transform:none}
+.no-motion .caps,.static .caps{display:none}
+.no-motion .still-caps,.static .still-caps{display:block;text-align:center;color:var(--ink-soft);margin:.6rem auto 0;max-width:30rem}
+
+section.block{padding:3.5rem 1.25rem;max-width:62rem}
+section.block > h2{font-size:clamp(1.9rem,8vw,3.2rem)}
+section.block > p.intro{margin-top:1rem;max-width:40rem;color:var(--ink-soft)}
+.pkgs{list-style:none;padding:0;margin-top:2rem;border-top:2px solid var(--ink)}
+.pkgs li{display:grid;grid-template-columns:1fr auto;gap:.3rem 1rem;padding:1.3rem 0;border-bottom:1px solid var(--rule)}
+.pkgs h3{font-size:1.35rem;font-stretch:112%}
+.pkgs .p{font:800 1.5rem/1 var(--display);font-stretch:112%;font-variant-numeric:tabular-nums;color:var(--rust-dark);text-align:right}
+.pkgs .d{grid-column:1/-1;font-size:.92rem;font-weight:600;color:var(--ink-soft)}
+.pkgs .q{grid-column:1/-1;max-width:44rem}
+.incl{margin-top:1.5rem;max-width:44rem;background:var(--paper);padding:1rem 1.1rem;border-radius:3px}
+.check{background:#fff3c4;border:1px dashed #8a6d00;padding:.15rem .4rem;font-size:.9rem;color:#3d3000}
+
+.photos{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 1.25rem 1rem;-webkit-overflow-scrolling:touch}
+.photos figure{flex:0 0 auto;scroll-snap-align:start;margin:0}
+.photos img{height:min(62svh,460px);width:auto;border-radius:3px}
+.photos-head{padding:3rem 1.25rem 1rem}
+.photos-head h2{font-size:clamp(1.9rem,8vw,3.2rem)}
+.photos-head p{margin-top:.6rem;color:var(--ink-soft)}
+
+blockquote{margin-top:1.4rem;font:700 clamp(1.25rem,5vw,1.8rem)/1.3 var(--display);font-stretch:112%;max-width:40rem}
+blockquote + p{margin-top:.6rem;color:var(--ink-soft)}
+
+form{margin-top:1.5rem;display:grid;gap:1rem;max-width:36rem}
+label{font-weight:700;display:block;margin-bottom:.3rem}
+input,textarea,select{width:100%;font:inherit;padding:.75rem;border:1px solid #6d7c81;border-radius:3px;background:#fff;color:var(--ink)}
+textarea{min-height:7rem}
+button{font:inherit;font-weight:700;background:var(--rust);color:#fff;border:0;border-radius:3px;padding:.9rem 1.4rem;min-height:48px;cursor:pointer}
+button:hover{background:var(--rust-dark)}
+.formmsg{font-size:.95rem;min-height:1.5em}
+.direct{margin-top:1rem}
+.direct a{font-weight:700}
+footer{padding:2rem 1.25rem 6.5rem;border-top:1px solid var(--rule);font-size:.9rem;color:var(--ink-soft)}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:.6rem;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(243,246,246,.97);border-top:1px solid var(--rule);z-index:10;transition:transform .25s ease}
+.bar.away{transform:translateY(110%)}
+.bar a{flex:1;max-width:16rem;text-align:center;font-weight:700;text-decoration:none;padding:.8rem 1rem;border-radius:3px;min-height:48px}
+.bar .call{border:2px solid var(--ink);color:var(--ink)}
+.bar .ask{background:var(--rust);color:#fff}
+@media (min-width:900px){
+  .hero{grid-template-columns:1.1fr .9fr;align-items:end;padding:2rem 4rem 4rem}
+  .hero figure img{max-height:78vh}
+  .local{padding:1rem 4rem 4.5rem}
+  .circle{height:250vh}
+  .stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;column-gap:3rem;padding:3rem 4rem;align-content:center}
+  .stage h2{grid-column:1/-1}
+  .drawing{grid-row:2;width:min(100%,64vh)}
+  .caps{grid-row:2;align-self:center;margin:0;min-height:14rem}
+  .cap h3{font-size:2rem}
+  .cap p{font-size:1.15rem}
+  .legend{grid-column:1;grid-row:3}
+  section.block{padding:5rem 4rem}
+  .photos{padding:0 4rem 1rem}
+  .photos-head{padding:4rem 4rem 1rem}
+  .bar{display:none}
+  .top nav .wide{display:inline-block}
+  footer{padding:2rem 4rem}
+}
+@media (max-height:520px) and (orientation:landscape){.bar{display:none}.hero{grid-template-columns:1.2fr .8fr;align-items:center}.hero h1{font-size:2.4rem}.hero figure img{max-height:85vh}}
+@media (prefers-reduced-motion:reduce){.drawing .ring,.cap,.bar{transition:none}}
+</style>
+<noscript><style>.circle{height:auto}.stage{position:static;height:auto}.drawing .ring{opacity:1;transform:none}.caps{display:none}.still-caps{display:block;text-align:center;margin:.6rem auto 0}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from Patricia's public pages. It isn't her live site, and <a href="#enquire">the form here sends nothing</a>.</p>
+<header class="top">
+  <a class="word" href="#main">Patricia Jamieson, celebrant</a>
+  <nav aria-label="Page"><a class="wide" href="#ways">Ceremonies</a> <a href="#enquire">Enquire</a></nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <div>
+      <h1>Get married on Phillip Island, with Patricia</h1>
+      <p class="lede">Patricia Jamieson is a civil marriage celebrant who has lived on the island for 35 years. Marry on a bay beach or a clifftop, in a little chapel, or with the whole shebang.</p>
+      <a class="btn" href="#enquire">Ask Patricia about your date</a>
+    </div>
+    <figure>
+      <img src="img/jetty.jpg" width="900" height="1400" alt="A bride and groom on a timber jetty over the water, with a grey sky behind them" fetchpriority="high">
+    </figure>
+  </section>
+
+  <section class="local" aria-labelledby="why-h">
+    <h2 id="why-h" class="vh">Why Patricia</h2>
+    <p class="big">"Local knowledge of some of the most gorgeous hidden gems, connected to other superstars in the industry."</p>
+    <p>From Patricia's own page. The island is only 90 minutes from Melbourne, with gentle bay beaches, rugged cliffs over big surf, wineries, golf clubs and foreshore pubs.</p>
+  </section>
+
+  <section class="circle" id="circle" aria-labelledby="circle-h">
+    <div class="stage">
+      <h2 id="circle-h">How big is your circle?</h2>
+      <div class="drawing">
+        <svg viewBox="0 0 400 400" role="img" aria-label="Two dots for the couple with Patricia beside them, and rings of guests that widen from two witnesses to a crowd">
+<g class="sea s2"><path d="M-20 330 q25 -9 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0"/><path d="M-20 350 q25 -9 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0"/><path d="M-20 370 q25 -9 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0"/></g>
+<g class="arbor s3"><path d="M150 232 V176 A50 50 0 0 1 250 176 V232"/></g>
+<g class="ring w" data-from="1"><circle cx="246.0" cy="200.0" r="4.6"/><circle cx="154.0" cy="200.0" r="4.6"/></g>
+<g class="ring" data-from="3"><circle cx="275.8" cy="231.4" r="4.2"/><circle cx="231.4" cy="275.8" r="4.2"/><circle cx="168.6" cy="275.8" r="4.2"/><circle cx="124.2" cy="231.4" r="4.2"/><circle cx="124.2" cy="168.6" r="4.2"/><circle cx="168.6" cy="124.2" r="4.2"/><circle cx="231.4" cy="124.2" r="4.2"/><circle cx="275.8" cy="168.6" r="4.2"/></g>
+<g class="ring" data-from="4"><circle cx="320.0" cy="200.0" r="4.2"/><circle cx="315.9" cy="231.1" r="4.2"/><circle cx="303.9" cy="260.0" r="4.2"/><circle cx="284.9" cy="284.9" r="4.2"/><circle cx="260.0" cy="303.9" r="4.2"/><circle cx="231.1" cy="315.9" r="4.2"/><circle cx="200.0" cy="320.0" r="4.2"/><circle cx="168.9" cy="315.9" r="4.2"/><circle cx="140.0" cy="303.9" r="4.2"/><circle cx="115.1" cy="284.9" r="4.2"/><circle cx="96.1" cy="260.0" r="4.2"/><circle cx="84.1" cy="231.1" r="4.2"/><circle cx="80.0" cy="200.0" r="4.2"/><circle cx="84.1" cy="168.9" r="4.2"/><circle cx="96.1" cy="140.0" r="4.2"/><circle cx="115.1" cy="115.1" r="4.2"/><circle cx="140.0" cy="96.1" r="4.2"/><circle cx="168.9" cy="84.1" r="4.2"/><circle cx="200.0" cy="80.0" r="4.2"/><circle cx="231.1" cy="84.1" r="4.2"/><circle cx="260.0" cy="96.1" r="4.2"/><circle cx="284.9" cy="115.1" r="4.2"/><circle cx="303.9" cy="140.0" r="4.2"/><circle cx="315.9" cy="168.9" r="4.2"/></g>
+<g class="ring" data-from="5"><circle cx="351.4" cy="213.2" r="4.2"/><circle cx="346.8" cy="239.3" r="4.2"/><circle cx="337.8" cy="264.2" r="4.2"/><circle cx="324.5" cy="287.2" r="4.2"/><circle cx="307.5" cy="307.5" r="4.2"/><circle cx="287.2" cy="324.5" r="4.2"/><circle cx="264.2" cy="337.8" r="4.2"/><circle cx="239.3" cy="346.8" r="4.2"/><circle cx="213.2" cy="351.4" r="4.2"/><circle cx="186.8" cy="351.4" r="4.2"/><circle cx="160.7" cy="346.8" r="4.2"/><circle cx="135.8" cy="337.8" r="4.2"/><circle cx="112.8" cy="324.5" r="4.2"/><circle cx="92.5" cy="307.5" r="4.2"/><circle cx="75.5" cy="287.2" r="4.2"/><circle cx="62.2" cy="264.2" r="4.2"/><circle cx="53.2" cy="239.3" r="4.2"/><circle cx="48.6" cy="213.2" r="4.2"/><circle cx="48.6" cy="186.8" r="4.2"/><circle cx="53.2" cy="160.7" r="4.2"/><circle cx="62.2" cy="135.8" r="4.2"/><circle cx="75.5" cy="112.8" r="4.2"/><circle cx="92.5" cy="92.5" r="4.2"/><circle cx="112.8" cy="75.5" r="4.2"/><circle cx="135.8" cy="62.2" r="4.2"/><circle cx="160.7" cy="53.2" r="4.2"/><circle cx="186.8" cy="48.6" r="4.2"/><circle cx="213.2" cy="48.6" r="4.2"/><circle cx="239.3" cy="53.2" r="4.2"/><circle cx="264.2" cy="62.2" r="4.2"/><circle cx="287.2" cy="75.5" r="4.2"/><circle cx="307.5" cy="92.5" r="4.2"/><circle cx="324.5" cy="112.8" r="4.2"/><circle cx="337.8" cy="135.8" r="4.2"/><circle cx="346.8" cy="160.7" r="4.2"/><circle cx="351.4" cy="186.8" r="4.2"/></g>
+<g class="ring" data-from="5"><circle cx="382.0" cy="200.0" r="4.2"/><circle cx="380.1" cy="225.9" r="4.2"/><circle cx="374.6" cy="251.3" r="4.2"/><circle cx="365.6" cy="275.6" r="4.2"/><circle cx="353.1" cy="298.4" r="4.2"/><circle cx="337.5" cy="319.2" r="4.2"/><circle cx="319.2" cy="337.5" r="4.2"/><circle cx="298.4" cy="353.1" r="4.2"/><circle cx="275.6" cy="365.6" r="4.2"/><circle cx="251.3" cy="374.6" r="4.2"/><circle cx="225.9" cy="380.1" r="4.2"/><circle cx="200.0" cy="382.0" r="4.2"/><circle cx="174.1" cy="380.1" r="4.2"/><circle cx="148.7" cy="374.6" r="4.2"/><circle cx="124.4" cy="365.6" r="4.2"/><circle cx="101.6" cy="353.1" r="4.2"/><circle cx="80.8" cy="337.5" r="4.2"/><circle cx="62.5" cy="319.2" r="4.2"/><circle cx="46.9" cy="298.4" r="4.2"/><circle cx="34.4" cy="275.6" r="4.2"/><circle cx="25.4" cy="251.3" r="4.2"/><circle cx="19.9" cy="225.9" r="4.2"/><circle cx="18.0" cy="200.0" r="4.2"/><circle cx="19.9" cy="174.1" r="4.2"/><circle cx="25.4" cy="148.7" r="4.2"/><circle cx="34.4" cy="124.4" r="4.2"/><circle cx="46.9" cy="101.6" r="4.2"/><circle cx="62.5" cy="80.8" r="4.2"/><circle cx="80.8" cy="62.5" r="4.2"/><circle cx="101.6" cy="46.9" r="4.2"/><circle cx="124.4" cy="34.4" r="4.2"/><circle cx="148.7" cy="25.4" r="4.2"/><circle cx="174.1" cy="19.9" r="4.2"/><circle cx="200.0" cy="18.0" r="4.2"/><circle cx="225.9" cy="19.9" r="4.2"/><circle cx="251.3" cy="25.4" r="4.2"/><circle cx="275.6" cy="34.4" r="4.2"/><circle cx="298.4" cy="46.9" r="4.2"/><circle cx="319.2" cy="62.5" r="4.2"/><circle cx="337.5" cy="80.8" r="4.2"/><circle cx="353.1" cy="101.6" r="4.2"/><circle cx="365.6" cy="124.4" r="4.2"/><circle cx="374.6" cy="148.7" r="4.2"/><circle cx="380.1" cy="174.1" r="4.2"/></g>
+<g class="core"><circle cx="190" cy="200" r="7"/><circle cx="210" cy="200" r="7"/><circle class="pj" cx="200" cy="176" r="5.5"/></g>
+
+        </svg>
+      </div>
+      <div class="caps" aria-live="polite">
+        <div class="cap now" data-step="1"><h3>Simple Signing</h3><p class="who">You two and two witnesses</p><p>"Say the legally-required 124 words, sign some paperwork, and you're married." <span class="price num">$495</span>, weekdays except public holidays.</p></div>
+        <div class="cap" data-step="2"><h3>You, me and the sea</h3><p class="who">Your witnesses, and a private beach</p><p>"Phillip Island and San Remo boast many beautiful private beaches, and I know all the best spots." <span class="price num">$745</span>, weekdays except public holidays.</p></div>
+        <div class="cap" data-step="3"><h3>Chapel Ceremony</h3><p class="who">Up to 8 guests, under the arbor</p><p>"A perfect little wedding space" with seating, arbor, signing table and chairs, or out in the garden if it's fine. <span class="price num">$1,245</span>, Monday to Saturday.</p></div>
+        <div class="cap" data-step="4"><h3>Close Circle Ceremony</h3><p class="who">Up to a couple dozen of your dearest</p><p>"We come in close enough to hear every word with the use of a small PA, but your circle is around you." <span class="price num">$995</span>, weekdays except public holidays.</p></div>
+        <div class="cap" data-step="5"><h3>The Whole Shebang</h3><p class="who">Lots of family and friends</p><p>"A big celebration sharing your journey of love", with as much help planning the day as you'd like. <span class="price num">$1,495</span>, Monday to Saturday.</p></div>
+      </div>
+      <p class="still-caps">Five ways to marry with Patricia, from two witnesses to the whole shebang. Each one is listed below.</p>
+      <p class="legend">Centre: the two of you, with <b>Patricia</b>.</p>
+    </div>
+  </section>
+
+  <section class="block" id="ways" aria-labelledby="ways-h">
+    <h2 id="ways-h">Five ways to marry on the island</h2>
+    <p class="intro">"It doesn't matter what type of ceremony you have, as long as you are happy, that's why I've created some packages for you to choose the style and price point that suits you."</p>
+    <ul class="pkgs">
+      <li><h3>Simple Signing</h3><span class="p">$495</span><span class="d">Monday to Friday, except public holidays</span><p class="q">Been together forever and just want to make it legal? You, two witnesses, 124 words and some paperwork. No witnesses of your own? Patricia can arrange a couple, for a small thank-you fee to them.</p></li>
+      <li><h3>You, me and the sea</h3><span class="p">$745</span><span class="d">Monday to Friday, except public holidays</span><p class="q">Stand on a beach with just your love and your witnesses, or on the edge of a cliff with the wind whipping around you.</p></li>
+      <li><h3>Close Circle Ceremony</h3><span class="p">$995</span><span class="d">Monday to Friday, except public holidays</span><p class="q">Short and sweet, with up to a couple dozen of your family and those dearest to you. On a beach, at your home or accommodation, or at your favourite venue on Phillip Island or the Bass Coast.</p></li>
+      <li><h3>Chapel Ceremony</h3><span class="p">$1,245</span><span class="d">Monday to Saturday</span><p class="q">"The Chapel" is a little wedding space for you and up to 8 guests, any time of year, with seating, an arbor, a signing table and chairs. In good weather, everything can go out to the garden.</p></li>
+      <li><h3>The Whole Shebang</h3><span class="p">$1,495</span><span class="d">Monday to Saturday</span><p class="q">A big celebration with lots of family and friends, at a venue, a beach or a rural spot. Patricia works with you on the ceremony and helps with as many details of the day as you'd like.</p></li>
+    </ul>
+    <p class="incl">Every package includes signing the three official marriage certificates, the party certificate presented to you on the day, and Patricia applying to Births, Deaths and Marriages for your official certificate, as part of her fee. <span class="check">Prices copied from Patricia's packages page; Patricia to confirm they're current</span></p>
+  </section>
+
+  <div class="photos-head">
+    <h2>On the island</h2>
+    <p>Ceremonies from Patricia's own pages. Swipe for more. <span class="check">Patricia to confirm photographer credits and the couples' permission</span></p>
+  </div>
+  <div class="photos" tabindex="0" aria-label="Wedding photos from Patricia's pages, scroll sideways">
+    <figure><img src="img/beach.jpg" width="1600" height="1067" alt="A bride and her bridesmaids walking down a sandy beach aisle towards the groom, sea behind" loading="lazy"></figure>
+    <figure><img src="img/eloped.jpg" width="1600" height="1600" alt="A bride and groom laughing behind a boy holding a sign: We do, we did, we eloped, 22 October 2018" loading="lazy"><figcaption>Photo: Daniel Brannon Photography</figcaption></figure>
+    <figure><img src="img/party.jpg" width="1170" height="1166" alt="A wedding party in rust dresses and grey suits running across a lawn under cypress trees" loading="lazy"></figure>
+    <figure><img src="img/signing.jpg" width="986" height="1000" alt="Two hands with new rings resting on a marriage certificate" loading="lazy"></figure>
+    <figure><img src="img/field.jpg" width="1600" height="1600" alt="A bride and groom walking through a golden paddock under a stormy sky" loading="lazy"></figure>
+    <figure><img src="img/room.jpg" width="1400" height="933" alt="A bride in black, hand to her mouth, facing her partner in a white curtained room" loading="lazy"></figure>
+    <figure><img src="img/dip.jpg" width="702" height="1060" alt="Black and white photo of a groom dipping his bride by the water" loading="lazy"></figure>
+  </div>
+
+  <section class="block" aria-labelledby="said-h">
+    <h2 id="said-h">From a couple</h2>
+    <blockquote>"The day was perfect and co-ordinated without a fuss, we even had a party the next day and she came along and was the MC."</blockquote>
+    <p>Fish and Elyse, in a Google review on Patricia's testimonials page.</p>
+  </section>
+
+  <section class="block" id="enquire" aria-labelledby="enq-h">
+    <h2 id="enq-h">Ask Patricia about your date</h2>
+    <p class="intro">Patricia offers a confidential, obligation-free chat about being your celebrant on Phillip Island or the Bass Coast. This is a preview, so the form below doesn't send anything yet.</p>
+    <form id="f" novalidate>
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name" required></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="d">Wedding date, or roughly when</label><input id="d" name="date"></div>
+      <div><label for="w">Which ceremony are you thinking of?</label>
+        <select id="w" name="ceremony"><option>Not sure yet</option><option>Simple Signing</option><option>You, me and the sea</option><option>Close Circle Ceremony</option><option>Chapel Ceremony</option><option>The Whole Shebang</option></select></div>
+      <div><label for="m">Anything else Patricia should know</label><textarea id="m" name="message"></textarea></div>
+      <button type="submit" disabled>Send to Patricia (preview, sends nothing)</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+    <p class="direct">Or call Patricia on <a href="tel:+61412339795">0412 339 795</a>, or email <a href="mailto:patriciajamiesoncelebrant@gmail.com">patriciajamiesoncelebrant@gmail.com</a>.</p>
+  </section>
+</main>
+<footer>
+  <p>Patricia Jamieson, Commonwealth registered civil marriage celebrant, Phillip Island and the Bass Coast, Victoria. Instagram <a href="https://www.instagram.com/elopetophillipisland" rel="noopener">@elopetophillipisland</a>.</p>
+  <p>Preview by Lampbound Studio. Not indexed by search engines.</p>
+</footer>
+<div class="bar"><a class="call" href="tel:+61412339795">Call</a><a class="ask" href="#enquire">Ask Patricia</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');f.querySelector('button').disabled=false;
+  f.addEventListener('submit',function(ev){ev.preventDefault();
+    var n=document.getElementById('n'),e=document.getElementById('e'),msg=f.querySelector('.formmsg');
+    if(!n.value.trim()){msg.textContent='Please add your names.';n.focus();return;}
+    if(!e.value.trim()||!e.checkValidity()){msg.textContent='Please add an email address Patricia can reply to.';e.focus();return;}
+    msg.textContent='Thanks. This is a preview, so nothing was sent. Patricia\'s phone and email are just below.';});
+  var root=document.documentElement,bar=document.querySelector('.bar');
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var land=window.matchMedia('(max-height:520px) and (orientation:landscape)');
+  var sec=document.getElementById('circle'),rings=sec.querySelectorAll('.ring'),caps=sec.querySelectorAll('.cap');
+  var sea=sec.querySelector('.sea'),arbor=sec.querySelector('.arbor');
+  function setStep(s){
+    for(var i=0;i<rings.length;i++){var fr=+rings[i].getAttribute('data-from');
+      rings[i].classList.toggle('on',fr<=s);
+      rings[i].classList.toggle('now',fr===s||(fr===1&&s===2)||(fr===5&&s===5));}
+    sea.classList.toggle('now',s===2);arbor.classList.toggle('now',s===3);
+    for(var j=0;j<caps.length;j++){caps[j].classList.toggle('now',+caps[j].getAttribute('data-step')===s);}
+  }
+  function mode(){
+    var still=rm.matches||land.matches;
+    root.classList.toggle('no-motion',rm.matches);root.classList.toggle('static',land.matches);
+    if(still){for(var i=0;i<rings.length;i++){rings[i].classList.add('on');rings[i].classList.remove('now');}}
+    else{draw();}
+    return still;
+  }
+  var ticking=false,last=0;
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var away=r.top<vh*0.5&&r.bottom>vh*0.5;bar.classList.toggle('away',away);bar.inert=away;
+    if(rm.matches||land.matches)return;
+    var h=sec.offsetHeight-vh,p=h>0?Math.min(1,Math.max(0,-r.top/h)):0;
+    var s=Math.min(5,1+Math.floor(p*5.2));
+    if(s!==last){last=s;setStep(s);}
+  }
+  setStep(1);mode();
+  rm.addEventListener&&rm.addEventListener('change',mode);land.addEventListener&&land.addEventListener('change',mode);
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',draw);
+})();
+</script>
+</body>
+</html>
