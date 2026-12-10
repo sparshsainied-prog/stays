@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kylie Sharman | Marriage celebrant (preview)</title>
+<meta name="description" content="A preview site for Kylie Sharman, marriage celebrant.">
+<meta property="og:title" content="Kylie Sharman, marriage celebrant: a preview">
+<meta property="og:description" content="Kylie's ceremonies, as a one-page site.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/kylie_marriage_celebrant/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/kylie_marriage_celebrant/img/confetti.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%234a1426'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23ff8a3d' font-family='serif' font-weight='700'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Tokens, from Luke and Jordern's day at Glastonbury Gardens.
+   Maroon: Luke's suit. Bougainvillea magenta and marigold orange: the ceremony arbour ("bright, vibrant and fun").
+   Plaid green: Jordern's jacket. Blush: the bridal party's pinks, as the ground.
+   Shrikhand is loud, round and a bit cheeky, for a ceremony "the perfect balance of jokes and tears";
+   Karla is a plain grotesque that keeps the reading easy on a phone. */
+:root{
+  --blush:#fbe9ee; --sheet:#fff7f9; --maroon:#4a1426; --maroon-soft:#6d3a4b;
+  --magenta:#c2185b; --magenta-dark:#9c1249; --marigold:#ff8a3d; --plaid:#2e4a3b;
+  --display:"Shrikhand", Georgia, serif; --text:"Karla", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--blush);color:var(--maroon);font:400 1.0625rem/1.6 var(--text)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--magenta-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--plaid);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--maroon);color:#fff;padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--maroon);color:#fff;font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:#fff}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem}
+.word{font:400 1.2rem/1 var(--display);color:var(--maroon);text-decoration:none}
+.top nav a{font-weight:700;font-size:.95rem;text-decoration:none;padding:.7rem .2rem;display:inline-block}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;text-wrap:balance}
+p{text-wrap:pretty}
+.hero{padding:.5rem 1.25rem 3rem}
+.hero h1{font-size:clamp(2.1rem,9.4vw,4.4rem);max-width:13ch;color:var(--maroon)}
+.hero .lede{margin-top:1rem;max-width:34ch;color:var(--maroon-soft);font-size:1.1rem}
+.hero figure{margin:1.6rem -1.25rem 0}
+.hero figure img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:62% 50%}
+figcaption{font-size:.82rem;color:var(--maroon-soft);margin-top:.5rem;padding:0 1.25rem}
+.btn{display:inline-block;margin-top:1.4rem;background:var(--magenta);color:#fff;font-weight:700;text-decoration:none;padding:.9rem 1.4rem;border-radius:999px;min-height:44px}
+.btn:hover{background:var(--magenta-dark)}
+
+/* Signature moment: every dog we see. The ceremony plays in three photos while a little dog
+   trots along the grass line under them, from the aisle to the vows, after their matching vow. */
+.dogs{position:relative;height:200vh;height:200svh;background:var(--maroon);color:#fff}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem 1rem calc(1rem + env(safe-area-inset-bottom));overflow:hidden}
+.stage .copy{margin-top:1.6rem}
+.stage h2{font-size:clamp(1.7rem,7.4vw,2.7rem);width:min(90vw,440px);color:#fff}
+.frame{position:relative;width:min(72vw,330px,36svh);aspect-ratio:2/3;margin-top:1rem;border-radius:18px;overflow:hidden;box-shadow:0 0 0 6px var(--magenta),0 0 0 12px var(--marigold)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s ease-out}
+.frame img.on{opacity:1}
+.walk{position:relative;width:min(90vw,440px);height:44px;margin-top:1.3rem;border-bottom:2px dashed rgba(255,255,255,.45)}
+.dog{position:absolute;bottom:-2px;left:0;width:58px;height:40px;transform:translateX(var(--x,0px))}
+.dog .leg-b{display:none}
+.dog.step .leg-a{display:none}
+.dog.step .leg-b{display:inline}
+.steps{list-style:none;padding:0;width:min(90vw,440px);margin-top:.9rem;min-height:6.5em;position:relative}
+.steps li{position:absolute;inset:0 0 auto 0;opacity:0;transition:opacity .3s ease-out}
+.steps li.on{opacity:1}
+.steps b{display:block;font:400 1.25rem/1.2 var(--display);color:var(--marigold)}
+.steps span{display:block;font-size:.98rem;margin-top:.25rem}
+.no-motion .dogs{height:auto}
+.no-motion .stage{position:static;height:auto;padding:3rem 1rem}
+.no-motion .frame{aspect-ratio:auto;box-shadow:none;border-radius:0;overflow:visible}
+.no-motion .frame img{position:static;opacity:1;height:auto;aspect-ratio:2/3;margin-bottom:6px;border-radius:12px}
+.no-motion .steps{min-height:0}
+.no-motion .steps li{position:static;opacity:1;margin-top:1rem}
+
+section.body{padding:3.5rem 1.25rem;max-width:46rem}
+section.body h2{font-size:clamp(1.9rem,8vw,3rem)}
+section.body p{margin-top:1rem}
+blockquote{margin-top:1.6rem;font:400 clamp(1.3rem,5.2vw,1.8rem)/1.3 var(--display);color:var(--magenta-dark)}
+blockquote cite{display:block;font:400 .85rem/1.4 var(--text);color:var(--maroon-soft);margin-top:.6rem;font-style:normal}
+.wide{margin:1.8rem -1.25rem 0}
+.wide img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.check{background:#fff3c4;color:#3d3000;border:1px dashed #8a6d00;padding:.15rem .4rem;font-size:.9rem}
+.split{border-top:2px solid rgba(194,24,91,.25)}
+form{margin-top:1.5rem;display:grid;gap:1rem}
+label{font-weight:700;display:block;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid var(--maroon-soft);border-radius:8px;background:var(--sheet);color:var(--maroon)}
+textarea{min-height:7rem}
+button{font:inherit;font-weight:700;background:var(--magenta);color:#fff;border:0;border-radius:999px;padding:.9rem 1.4rem;min-height:48px;cursor:pointer}
+button:hover{background:var(--magenta-dark)}
+.formmsg{font-size:.95rem;min-height:1.5em}
+footer{padding:2rem 1.25rem 6rem;border-top:2px solid rgba(194,24,91,.25);font-size:.9rem;color:var(--maroon-soft)}
+footer p+p{margin-top:.5rem}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(251,233,238,.97);border-top:1px solid rgba(194,24,91,.3);z-index:10;transition:transform .25s ease}
+.bar.away{transform:translateY(110%)}
+.bar a{background:var(--magenta);color:#fff;text-decoration:none;font-weight:700;padding:.8rem 1.4rem;border-radius:999px;min-height:44px;width:100%;max-width:26rem;text-align:center}
+@media (min-width:900px){
+  .hero{display:grid;grid-template-columns:5fr 7fr;gap:3rem;align-items:end;padding:2rem 4rem 5rem}
+  .hero figure{margin:0}
+  figcaption{padding:0}
+  .stage{display:grid;grid-template-columns:auto 26rem;grid-template-areas:"frame copy";column-gap:4rem;align-content:center;justify-content:center}
+  .stage .copy{grid-area:copy;margin-top:0}
+  .frame{grid-area:frame;width:min(28vw,360px,52svh);margin:0}
+  .stage h2,.steps,.walk{width:auto}
+  section.body{padding:5rem 4rem}
+  .wide{margin:2rem 0 0}
+  .bar{display:none}
+  footer{padding:2rem 4rem}
+}
+@media (max-height:700px) and (orientation:portrait){.frame{width:min(64vw,30svh)}.steps span{font-size:.9rem}}
+@media (max-height:520px) and (orientation:landscape){
+  .dogs{height:auto}.stage{position:static;height:auto;padding:2rem 1rem}
+  .frame{aspect-ratio:auto;box-shadow:none;width:min(40vw,260px)}.frame img{position:static;opacity:1;height:auto;aspect-ratio:2/3;margin-bottom:6px;border-radius:12px}
+  .steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}
+  .bar{display:none}
+}
+@media (prefers-reduced-motion:reduce){.dogs{height:auto}.stage{position:static;height:auto}.frame img,.steps li{transition:none}}
+</style>
+<noscript><style>.dogs{height:auto}.stage{position:static;height:auto}.frame{aspect-ratio:auto;box-shadow:none}.frame img{position:static;opacity:1;height:auto;aspect-ratio:2/3;margin-bottom:6px}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from public pages. It isn't Kylie's live site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main">Kylie Sharman</a>
+  <nav aria-label="Page"><a href="#enquire">Enquire</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero">
+    <div>
+      <h1>Kylie Sharman, marriage celebrant</h1>
+      <p class="lede">She married Luke and Jordern at Glastonbury Gardens in Austinmer, on the New South Wales coast. <span class="check">Kylie to confirm: where she marries couples</span></p>
+      <a class="btn" href="#enquire">Ask Kylie about your date</a>
+    </div>
+    <figure>
+      <img src="img/confetti.jpg" width="1800" height="1200" alt="Luke and Jordern walk down the aisle laughing as guests throw pink and white confetti over them" fetchpriority="high">
+      <figcaption>Luke and Jordern, Glastonbury Gardens, Austinmer. Photo: Honey Bear Films.</figcaption>
+    </figure>
+  </section>
+
+  <section class="dogs" aria-label="Luke and Jordern's ceremony in three steps, with a dog trotting along beneath it">
+    <div class="stage">
+      <div class="frame">
+        <img class="aisle on" src="img/aisle.jpg" width="900" height="1350" alt="Luke in a maroon suit walks down the aisle arm in arm with his mum, guests smiling on either side" loading="lazy">
+        <img class="vowsread" src="img/vowsread.jpg" width="900" height="1350" alt="Jordern reads his vows into a microphone from a tablet held out for him, while Luke throws his head back laughing" loading="lazy">
+        <img class="embrace" src="img/embrace.jpg" width="900" height="1350" alt="Luke and Jordern hold each other on the woven mat in front of the pink and orange flower arbour" loading="lazy">
+      </div>
+      <div class="copy">
+        <h2>Every dog we see</h2>
+        <div class="walk" aria-hidden="true">
+          <svg class="dog" id="dog" viewBox="0 0 58 40">
+            <path d="M8 22c0-6 6-9 14-9h14c3 0 5-2 6-5l2-4c1-2 4-2 5 0l1 3 4 2c1 1 1 3-1 3h-4c-1 4-3 7-6 8v3H12c-2 0-4-1-4-1z" fill="#ff8a3d"/>
+            <path d="M9 19c-3-1-6-4-6-8" fill="none" stroke="#ff8a3d" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="47" cy="7.5" r="1.3" fill="#4a1426"/>
+            <g class="leg-a" stroke="#ff8a3d" stroke-width="3.4" stroke-linecap="round"><path d="M14 25l-3 12M20 25l3 12M34 25l-3 12M40 24l3 13"/></g>
+            <g class="leg-b" stroke="#ff8a3d" stroke-width="3.4" stroke-linecap="round"><path d="M14 25l2 12M20 25l-2 12M34 25l3 12M40 24l-2 13"/></g>
+          </svg>
+        </div>
+        <ol class="steps">
+          <li class="on"><b>Down the aisle</b><span>Luke walked first, with his mum. Jordern followed.</span></li>
+          <li><b>The script</b><span>Jordern wrote Kylie a script that told their story through humour. Their vows were a surprise to each other.</span></li>
+          <li><b>One matching vow</b><span>"We even had a matching vow of pointing out every dog we see to each other."</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="body">
+    <h2>"My favourite moment of my whole life"</h2>
+    <p>Luke and Jordern didn't want anything boring. With Kylie, their ceremony was, in Polka Dot Wedding's words, the perfect balance of jokes and tears.</p>
+    <blockquote>"Our ceremony couldn't have been better. It was my favourite moment of my whole life."<cite>Jordern, in Polka Dot Wedding's feature on their wedding</cite></blockquote>
+    <div class="wide"><img src="img/rings.jpg" width="1400" height="934" alt="Luke and Jordern bend down to the young ring bearer in a blue waistcoat, in front of the flower arbour" loading="lazy"></div>
+    <p><small>Photos by Honey Bear Films, from Polka Dot Wedding's feature on Luke and Jordern's wedding.</small></p>
+  </section>
+
+  <section class="body split">
+    <h2>Your ceremony</h2>
+    <p>What Kylie offers, what's included and where she travels go here, in her own words. <span class="check">Kylie to fill in: ceremonies and inclusions</span></p>
+    <p><span class="check">Kylie to add: a photo of herself and photos from her other ceremonies</span></p>
+    <p>Until then, you can reach her on Instagram, <a href="https://www.instagram.com/kylie_marriage_celebrant/" rel="noopener">@kylie_marriage_celebrant</a>.</p>
+  </section>
+
+  <section class="body split" id="enquire">
+    <h2>Ask Kylie about your date</h2>
+    <p>This is a preview, so this form doesn't send anything yet.</p>
+    <form id="f" novalidate>
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name" required></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="d">Wedding date and place</label><input id="d" name="date"></div>
+      <div><label for="m">Tell Kylie about the two of you</label><textarea id="m" name="message"></textarea></div>
+      <button type="button">Send to Kylie (preview, sends nothing)</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Kylie Sharman, marriage celebrant. Instagram <a href="https://www.instagram.com/kylie_marriage_celebrant/" rel="noopener">@kylie_marriage_celebrant</a>.</p>
+  <p>Preview by Lampbound Studio. Not indexed by search engines.</p>
+</footer>
+<div class="bar"><a href="#enquire">Ask Kylie about your date</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.querySelector('button').addEventListener('click',function(){f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+  f.addEventListener('submit',function(ev){ev.preventDefault();});
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),land=window.matchMedia('(max-height:520px) and (orientation:landscape)');
+  var bar=document.querySelector('.bar'),sec=document.querySelector('.dogs'),stage=sec.querySelector('.stage');
+  var imgs=sec.querySelectorAll('.frame img'),steps=sec.querySelectorAll('.steps li'),dog=document.getElementById('dog'),walk=sec.querySelector('.walk');
+  function mode(){document.documentElement.classList.toggle('no-motion',rm.matches);if(rm.matches){for(var k=0;k<3;k++){imgs[k].classList.add('on');steps[k].classList.add('on');}cur=-1;}else{cur=-1;draw();}}
+  if(rm.addEventListener)rm.addEventListener('change',mode);
+  if(rm.matches){document.documentElement.classList.add('no-motion');}
+  function clamp(v){return v<0?0:v>1?1:v}
+  var cur=-1,ticking=false;
+  function setStep(i){if(i===cur)return;cur=i;for(var k=0;k<3;k++){imgs[k].classList.toggle('on',k===i);steps[k].classList.toggle('on',k===i);}}
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var away=r.top<vh*0.5&&r.bottom>vh*0.5;bar.classList.toggle('away',away);bar.inert=away;
+    if(rm.matches||land.matches){dog.style.setProperty('--x',((walk.clientWidth-58)/2)+'px');return;}
+    var h=sec.offsetHeight-stage.offsetHeight,p=clamp(-r.top/h);
+    setStep(p<0.34?0:p<0.67?1:2);
+    /* the dog trots the whole walk across the hold; its legs swap every few pixels of travel */
+    var x=p*(walk.clientWidth-58);
+    dog.style.setProperty('--x',x.toFixed(1)+'px');
+    dog.classList.toggle('step',Math.floor(x/14)%2===1);
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',draw);
+  draw();
+})();
+</script>
+</body>
+</html>
