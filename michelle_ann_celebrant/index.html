@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Michelle Ann Celebrant | Marriage celebrant (preview)</title>
+<meta name="description" content="A preview site for Michelle Ann Celebrant, marriage celebrant.">
+<meta property="og:title" content="Michelle Ann Celebrant: a preview">
+<meta property="og:description" content="Michelle's ceremonies, as a one-page site.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/michelle_ann_celebrant/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/michelle_ann_celebrant/img/chapel.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 48'%3E%3Cpath d='M2 46V18Q2 6 16 2Q30 6 30 18V46Z' fill='%23233421'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Tokens, from Skye and Connor's day at The Little Church, Spring Hill.
+   Weatherboard white: the chapel's painted boards, with their lines as the only texture.
+   Bottle green: the bridesmaids' satin and Connor's suit. Jarrah: the chapel's timber floor.
+   Window light: the warm white through the twin pointed windows behind the altar.
+   IM Fell English is an old printing face, like a country church's hymn book; Source Sans 3 keeps the reading plain on a phone. */
+:root{
+  --board:#f9faf8; --line:#e1e5e3; --green:#233421; --green-soft:#4a5a46; --jarrah:#7a4526; --jarrah-dark:#5e331b;
+  --light:#fff6df; --display:"IM Fell English", Georgia, serif; --text:"Source Sans 3", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--board) repeating-linear-gradient(180deg,transparent 0 37px,var(--line) 37px 38px);color:var(--green);font:400 1.0625rem/1.6 var(--text)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--jarrah-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--jarrah);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--green);color:#fff;padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--green);color:#fff;font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:#fff}
+.note a:focus-visible,.skip:focus-visible{outline-color:#fff}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem}
+.word{font:400 1.25rem/1 var(--display);color:var(--green);text-decoration:none}
+.top nav a{font-weight:700;font-size:.95rem;text-decoration:none;padding:.7rem .2rem;display:inline-block}
+h1,h2{font-family:var(--display);font-weight:400;line-height:1.05;text-wrap:balance}
+p{text-wrap:pretty}
+.hero{padding:.5rem 1.25rem 3rem}
+.hero h1{font-size:clamp(2.4rem,min(11vw,13svh),5rem);max-width:13ch}
+.hero .lede{margin-top:1rem;max-width:34ch;color:var(--green-soft);font-size:1.1rem}
+.hero figure{margin:1.6rem 0 0}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;clip-path:url(#lancet)}
+figcaption{font-size:.82rem;color:var(--green-soft);margin-top:.5rem}
+.btn{display:inline-block;margin-top:1.4rem;background:var(--jarrah);color:#fff;font-weight:700;text-decoration:none;padding:.9rem 1.4rem;border-radius:4px;min-height:44px}
+.btn:hover{background:var(--jarrah-dark)}
+
+section.body{padding:3.5rem 1.25rem;max-width:46rem}
+section.body h2{font-size:clamp(2rem,8.6vw,3.2rem)}
+section.body p{margin-top:1rem}
+.since{display:grid;gap:1.5rem}
+.since img{width:min(100%,420px);aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:4px}
+blockquote{margin-top:1.4rem;font:400 clamp(1.35rem,5.4vw,1.9rem)/1.3 var(--display);color:var(--jarrah-dark)}
+blockquote cite{display:block;font:400 .85rem/1.4 var(--text);color:var(--green-soft);margin-top:.6rem;font-style:normal}
+
+/* Signature moment: simple and personal. The ceremony plays in three photos inside the shape of the chapel's
+   pointed window, while a patch of window light crosses the floor below and the window's outline draws itself in. */
+.window{position:relative;height:200vh;height:200svh;background:var(--green);color:#fff}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem 1rem calc(1rem + env(safe-area-inset-bottom));overflow:hidden}
+.pane{position:relative;width:min(62vw,300px,34svh);aspect-ratio:2/3}
+.pane .ph{position:absolute;inset:0;clip-path:url(#lancet)}
+.pane img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s ease-out}
+.pane img.on{opacity:1}
+.pane svg.edge{position:absolute;inset:-6px;width:calc(100% + 12px);height:calc(100% + 12px);overflow:visible}
+.edge path{fill:none;stroke:var(--light);stroke-width:2;stroke-linecap:round}
+.floor{position:relative;width:min(88vw,440px);height:26px;margin-top:.9rem;background:repeating-linear-gradient(90deg,#6b3c21 0 46px,#5e331b 46px 47px);border-radius:2px;overflow:hidden}
+.sun{position:absolute;top:0;left:0;width:84px;height:26px;background:linear-gradient(90deg,transparent 48.5%,#5e331b 48.5% 51.5%,transparent 51.5%),linear-gradient(180deg,rgba(255,246,223,.8),rgba(255,246,223,.4));clip-path:polygon(22% 0,78% 0,100% 100%,0 100%);transform:translateX(var(--x,0px))}
+.copy{width:min(88vw,440px);margin-top:.6rem}
+.copy h2{font-size:clamp(1.8rem,7.6vw,2.8rem);color:#fff}
+.steps{list-style:none;padding:0;margin-top:.6rem;min-height:5.6em;position:relative}
+.steps li{position:absolute;inset:0 0 auto 0;opacity:0;transition:opacity .3s ease-out}
+.steps li.on{opacity:1}
+.steps b{display:block;font:400 1.3rem/1.2 var(--display);color:var(--light)}
+.steps span{display:block;font-size:.98rem;margin-top:.2rem;color:#e9ede5}
+.no-motion .window{height:auto}
+.no-motion .stage{position:static;height:auto;padding:3rem 1rem}
+.no-motion .pane{aspect-ratio:auto}
+.no-motion .pane .ph{position:static;clip-path:none}
+.no-motion .pane img{position:static;opacity:1;height:auto;aspect-ratio:2/3;margin-bottom:8px;border-radius:4px}
+.no-motion .pane svg.edge,.no-motion .floor{display:none}
+.no-motion .steps{min-height:0}
+.no-motion .steps li{position:static;opacity:1;margin-top:1rem}
+
+.wide{margin:1.8rem 0 0}
+.wide img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px}
+.check{background:#fff3c4;color:#3d3000;border:1px dashed #8a6d00;padding:.15rem .4rem;font-size:.9rem}
+.split{border-top:1px solid var(--green-soft)}
+form{margin-top:1.5rem;display:grid;gap:1rem}
+label{font-weight:700;display:block;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid var(--green-soft);border-radius:4px;background:#fff;color:var(--green)}
+textarea{min-height:7rem}
+button{font:inherit;font-weight:700;background:var(--jarrah);color:#fff;border:0;border-radius:4px;padding:.9rem 1.4rem;min-height:48px;cursor:pointer}
+button:hover{background:var(--jarrah-dark)}
+.formmsg{font-size:.95rem;min-height:1.5em}
+footer{padding:2rem 1.25rem 6rem;border-top:1px solid var(--green-soft);font-size:.9rem;color:var(--green-soft);background:var(--board)}
+footer p+p{margin-top:.5rem}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(249,250,248,.97);border-top:1px solid var(--green-soft);z-index:10;transition:transform .25s ease}
+.bar.away{transform:translateY(110%)}
+.bar a{background:var(--jarrah);color:#fff;text-decoration:none;font-weight:700;padding:.8rem 1.4rem;border-radius:4px;min-height:44px;width:100%;max-width:26rem;text-align:center}
+@media (min-width:900px){
+  .hero{display:grid;grid-template-columns:1fr 440px;gap:4rem;align-items:center;padding:2rem 4rem 5rem;max-width:80rem}
+  .hero h1{max-width:12ch;font-size:clamp(3.6rem,6vw,5.4rem)}
+  .hero figure{margin:0;max-width:440px;justify-self:end}
+  .since{grid-template-columns:1fr 360px;align-items:center;gap:3rem}
+  section.body{padding:5rem 4rem;max-width:64rem}
+  .stage{display:grid;grid-template-columns:auto 26rem;grid-template-rows:auto auto;grid-template-areas:"pane copy" "floor copy";column-gap:4rem;align-content:center;justify-content:center}
+  .pane{grid-area:pane;width:min(26vw,320px,52svh)}
+  .floor{grid-area:floor;width:auto}
+  .copy{grid-area:copy;width:auto;align-self:center;margin:0}
+  .bar{display:none}
+  footer{padding:2rem 4rem}
+}
+@media (max-height:700px) and (orientation:portrait){.pane{width:min(54vw,28svh)}.steps span{font-size:.92rem}}
+@media (max-height:520px) and (orientation:landscape){
+  .window{height:auto}.stage{position:static;height:auto;padding:2rem 1rem}
+  .pane{aspect-ratio:auto;width:min(40vw,260px)}.pane .ph{position:static;clip-path:none}
+  .pane img{position:static;opacity:1;height:auto;aspect-ratio:2/3;margin-bottom:8px;border-radius:4px}
+  .pane svg.edge,.floor{display:none}
+  .steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}
+  .bar{display:none}
+}
+@media (prefers-reduced-motion:reduce){.window{height:auto}.stage{position:static;height:auto}.pane img,.steps li,.bar{transition:none}}
+</style>
+<noscript><style>.window{height:auto}.stage{position:static;height:auto}.pane{aspect-ratio:auto}.pane .ph{position:static;clip-path:none}.pane img{position:static;opacity:1;height:auto;aspect-ratio:2/3;margin-bottom:8px}.pane svg.edge,.floor{display:none}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}</style></noscript>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><clipPath id="lancet" clipPathUnits="objectBoundingBox"><path d="M0,1V.4C0,.17 .3,.04 .5,0C.7,.04 1,.17 1,.4V1Z"/></clipPath></svg>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from public pages. It isn't Michelle's live site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main">Michelle Ann Celebrant</a>
+  <nav aria-label="Page"><a href="#enquire">Enquire</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero">
+    <div>
+      <h1>Michelle Ann, marriage celebrant</h1>
+      <p class="lede">She married Skye and Connor at The Little Church on Spring Hill Peony Farm, in country Victoria. <span class="check">Michelle to confirm: where she marries couples</span></p>
+      <a class="btn" href="#enquire">Ask Michelle about your date</a>
+    </div>
+    <figure>
+      <img src="img/chapel.jpg" width="900" height="1350" alt="Skye and Connor stand at the front of the white weatherboard chapel, below its two pointed windows, with their celebrant at the altar" fetchpriority="high">
+      <figcaption>Skye and Connor, The Little Church, Spring Hill. Photo: Molly Burmeister Photography.</figcaption>
+    </figure>
+  </section>
+
+  <section class="body">
+    <div class="since">
+      <div>
+        <h2>From a classroom in 2012</h2>
+        <p>Skye and Connor met in high school and grew up side by side. They wanted a ceremony that reflected who they are, rather than anything overly formal, and with Michelle's help they had exactly that.</p>
+        <blockquote>"We wanted it to reflect who we are as a couple and the journey we'd shared together since meeting in high school."<cite>Skye, in Polka Dot Wedding's feature on their wedding</cite></blockquote>
+      </div>
+      <img src="img/connor.jpg" width="900" height="1350" alt="Connor, in a green suit, laughs with his hands clasped as he waits at the front of the chapel" loading="lazy">
+    </div>
+  </section>
+
+  <section class="window" aria-label="Skye and Connor's ceremony in three steps, framed in the shape of the chapel's window">
+    <div class="stage">
+      <div class="pane">
+        <div class="ph">
+          <img class="on" src="img/aisle.jpg" width="900" height="1350" alt="Skye, arm in arm with her mum, reaches the front of the chapel where Connor waits and the celebrant stands at the altar" loading="lazy">
+          <img src="img/hands.jpg" width="900" height="1350" alt="Connor holds Skye's hands and looks at her through the edge of her veil" loading="lazy">
+          <img src="img/pebbles.jpg" width="900" height="1350" alt="Pebbles, a small fawn dog, peeks out from under the train of Skye's dress on the timber floor" loading="lazy">
+        </div>
+        <svg class="edge" aria-hidden="true"><path d=""/></svg>
+      </div>
+      <div class="floor" aria-hidden="true"><div class="sun" id="sun"></div></div>
+      <div class="copy">
+        <h2>Simple and personal</h2>
+        <ol class="steps">
+          <li class="on"><b>Down the aisle with her mum</b><span>Skye walked in to a string version of "When I Look At You".</span></li>
+          <li><b>Their own vows</b><span>Writing and saying their own vows was, in Skye's words, one of the most meaningful parts.</span></li>
+          <li><b>Pebbles</b><span>Their dog was part of the day too, right there under the veil.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="body">
+    <h2>"Uniquely ours"</h2>
+    <p>Skye and Connor kept their ceremony simple, and wrote their own vows.</p>
+    <blockquote>"Writing and exchanging our own vows was one of the most meaningful parts of the ceremony, making it feel deeply personal and uniquely ours."<cite>Skye, in Polka Dot Wedding's feature</cite></blockquote>
+    <div class="wide"><img src="img/field.jpg" width="1400" height="933" alt="Bridesmaids in green satin lift Skye's veil in the wind in a dry summer paddock, with hills behind" loading="lazy"></div>
+    <p><small>Photos by Molly Burmeister Photography, from Polka Dot Wedding's feature on Skye and Connor's wedding.</small></p>
+  </section>
+
+  <section class="body split">
+    <h2>Your ceremony</h2>
+    <p>What Michelle offers, what's included and where she travels go here, in her own words. <span class="check">Michelle to fill in: ceremonies and inclusions</span></p>
+    <p><span class="check">Michelle to add: a photo of herself and photos from her other ceremonies</span></p>
+    <p>Until then, you can reach her on Instagram, <a href="https://www.instagram.com/michelle_ann_celebrant/" rel="noopener">@michelle_ann_celebrant</a>.</p>
+  </section>
+
+  <section class="body split" id="enquire">
+    <h2>Ask Michelle about your date</h2>
+    <p>This is a preview, so this form doesn't send anything yet.</p>
+    <form id="f" novalidate>
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name" required></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="d">Wedding date and place</label><input id="d" name="date"></div>
+      <div><label for="m">Tell Michelle about the two of you</label><textarea id="m" name="message"></textarea></div>
+      <button type="button">Send to Michelle (preview, sends nothing)</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Michelle Ann Celebrant, marriage celebrant. Instagram <a href="https://www.instagram.com/michelle_ann_celebrant/" rel="noopener">@michelle_ann_celebrant</a>.</p>
+  <p>Preview by Lampbound Studio. Not indexed by search engines.</p>
+</footer>
+<div class="bar"><a href="#enquire">Ask Michelle about your date</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.querySelector('button').addEventListener('click',function(){f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+  f.addEventListener('submit',function(ev){ev.preventDefault();});
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),land=window.matchMedia('(max-height:520px) and (orientation:landscape)');
+  var bar=document.querySelector('.bar'),sec=document.querySelector('.window'),stage=sec.querySelector('.stage');
+  var imgs=sec.querySelectorAll('.pane img'),steps=sec.querySelectorAll('.steps li'),sun=document.getElementById('sun'),floor=sec.querySelector('.floor'),edge=sec.querySelector('.edge');
+  var cur=-1,ticking=false,len=0,ep=edge.querySelector('path');
+  /* the outline is drawn in real pixels so its stroke stays even, then revealed along its length */
+  function shape(){
+    var w=edge.clientWidth,h=edge.clientHeight;if(!w)return;
+    edge.setAttribute('viewBox','0 0 '+w+' '+h);
+    ep.setAttribute('d','M0,'+h+'V'+(h*.4)+'C0,'+(h*.17)+' '+(w*.3)+','+(h*.04)+' '+(w*.5)+',0C'+(w*.7)+','+(h*.04)+' '+w+','+(h*.17)+' '+w+','+(h*.4)+'V'+h);
+    len=ep.getTotalLength();ep.style.strokeDasharray=len;
+  }
+  function clamp(v){return v<0?0:v>1?1:v}
+  function setStep(i){if(i===cur)return;cur=i;for(var k=0;k<3;k++){imgs[k].classList.toggle('on',k===i);steps[k].classList.toggle('on',k===i);}}
+  function mode(){document.documentElement.classList.toggle('no-motion',rm.matches);cur=-1;if(rm.matches){for(var k=0;k<3;k++){imgs[k].classList.add('on');steps[k].classList.add('on');}}else{shape();}draw();}
+  if(rm.addEventListener)rm.addEventListener('change',mode);
+  if(rm.matches)document.documentElement.classList.add('no-motion');
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var away=r.top<vh*0.5&&r.bottom>vh*0.5;bar.classList.toggle('away',away);bar.inert=away;
+    if(rm.matches||land.matches)return;
+    var h=sec.offsetHeight-stage.offsetHeight,p=clamp(-r.top/h);
+    setStep(p<0.34?0:p<0.67?1:2);
+    /* the window outline draws in across the hold, and its light crosses the floor like the afternoon sun */
+    if(len)ep.style.strokeDashoffset=(len*(1-p)).toFixed(1);
+    sun.style.setProperty('--x',(p*(floor.clientWidth-84)).toFixed(1)+'px');
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',function(){shape();draw();});
+  shape();draw();
+})();
+</script>
+</body>
+</html>
