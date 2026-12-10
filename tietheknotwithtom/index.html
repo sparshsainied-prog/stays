@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tie the Knot with Tom | Marriage celebrant (preview)</title>
+<meta name="description" content="A preview site for Tie the Knot with Tom, wedding ceremonies with Tom.">
+<meta property="og:title" content="Tie the Knot with Tom, a preview">
+<meta property="og:description" content="Tom's ceremonies, as a one-page site.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/tietheknotwithtom/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/tietheknotwithtom/img/room.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23121a2e'/%3E%3Ccircle cx='16' cy='18' r='6' fill='%23d4ad5a'/%3E%3Cpath d='M4 28a12 12 0 0 1 24 0' fill='none' stroke='%23d4ad5a' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Franklin:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Tokens, all taken from Sav and Ash's night in the Reading Room.
+   Night: the black dress code and the royal-blue suit. Thread gold: the embroidered suns, moons and stars.
+   Plaster: the dome's painted plaster under lamplight. Lamp green: the Reading Room's desk lamps.
+   IM Fell English is a cut of 17th-century book type, for a couple with "a house overflowing with books";
+   Libre Franklin is the plain American gothic of library signage, and reads well small on a phone. */
+:root{
+  --night:#121a2e; --night-2:#1a2440; --plaster:#efe5cf; --plaster-soft:#b9b09c;
+  --gold:#d4ad5a; --gold-deep:#a9822f; --lamp:#2f6b4f; --ink-dark:#121a2e;
+  --display:"IM Fell English", Georgia, serif; --text:"Libre Franklin", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--night);color:var(--plaster);font:400 1.0625rem/1.6 var(--text)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--gold)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--plaster);color:var(--ink-dark);padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--plaster);color:var(--ink-dark);font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:var(--ink-dark)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem}
+.word{font:400 1.3rem/1 var(--display);color:var(--plaster);text-decoration:none}
+.top nav a{font-weight:600;font-size:.95rem;text-decoration:none;padding:.7rem .2rem;display:inline-block}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;text-wrap:balance}
+p{text-wrap:pretty}
+.hero{padding:.5rem 1.25rem 3rem}
+.hero h1{font-size:clamp(2.6rem,12vw,5.4rem);max-width:11ch}
+.hero .lede{margin-top:1rem;max-width:34ch;color:var(--plaster-soft);font-size:1.1rem}
+.hero figure{margin:1.6rem -1.25rem 0}
+.hero figure img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 70%}
+figcaption{font-size:.82rem;color:var(--plaster-soft);margin-top:.5rem;padding:0 1.25rem}
+.btn{display:inline-block;margin-top:1.4rem;background:var(--gold);color:var(--ink-dark);font-weight:600;text-decoration:none;padding:.9rem 1.4rem;border-radius:2px;min-height:44px}
+.btn:hover{background:#e2be6d}
+
+/* Signature moment: the sun rises twice. An arched window, cut like the Reading Room's arches,
+   shows the ceremony in three steps while a thread-gold sun climbs over the arch, sets, and rises again. */
+.twice{position:relative;height:200vh;height:200svh;background:var(--night-2)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem 1rem calc(1rem + env(safe-area-inset-bottom));overflow:hidden}
+.stage h2{font-size:clamp(1.7rem,7vw,2.6rem);width:min(90vw,440px);text-align:left}
+.sky{position:relative;width:min(74vw,340px,40svh);margin-top:2.2rem}
+.sky svg.rim{position:absolute;left:0;top:0;width:100%;height:auto;overflow:visible;pointer-events:none;z-index:1}
+.arch{position:relative;width:100%;aspect-ratio:3/4;border-radius:50% 50% 3px 3px / 37.5% 37.5% 3px 3px;overflow:hidden;border:2px solid var(--gold-deep);background:var(--night)}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s ease-out}
+.arch img.on{opacity:1}
+.arch img.harp{object-position:45% 40%}
+.arch img.goblet{object-position:68% 40%}
+.arch img.rings{object-position:42% 50%}
+.sun{transform-box:fill-box;transform-origin:center}
+.steps{list-style:none;padding:0;width:min(90vw,440px);margin-top:1rem;min-height:7.5em;position:relative}
+.steps li{position:absolute;inset:0 0 auto 0;opacity:0;transition:opacity .3s ease-out}
+.steps li.on{opacity:1}
+.steps b{display:block;font:400 1.35rem/1.2 var(--display);color:var(--gold)}
+.steps span{display:block;font-size:.95rem;color:var(--plaster);margin-top:.25rem}
+.no-motion .twice{height:auto}
+.no-motion .stage{position:static;height:auto;padding:3rem 1rem}
+.no-motion .arch img{position:static;opacity:1;height:auto;aspect-ratio:3/4;margin-bottom:2px}
+.no-motion .arch{aspect-ratio:auto;border-radius:999px 999px 4px 4px}
+.no-motion .steps{min-height:0}
+.no-motion .steps li{position:static;opacity:1;margin-top:1rem}
+
+section.body{padding:3.5rem 1.25rem;max-width:46rem}
+section.body h2{font-size:clamp(1.9rem,8vw,3rem)}
+section.body p{margin-top:1rem}
+.wide{margin:1.8rem -1.25rem 0}
+.wide img{width:100%;aspect-ratio:3/2;object-fit:cover}
+blockquote{margin-top:1.6rem;font:italic 400 clamp(1.35rem,5.4vw,1.9rem)/1.3 var(--display);color:var(--plaster)}
+blockquote cite{display:block;font:400 .85rem/1.4 var(--text);color:var(--plaster-soft);margin-top:.6rem;font-style:normal}
+.kiss{margin-top:1.8rem;max-width:22rem}
+.kiss img{aspect-ratio:2/3;object-fit:cover;width:100%}
+.check{background:#fff3c4;color:#3d3000;border:1px dashed #8a6d00;padding:.15rem .4rem;font-size:.9rem}
+.split{border-top:1px solid rgba(212,173,90,.35)}
+form{margin-top:1.5rem;display:grid;gap:1rem}
+label{font-weight:600;display:block;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid var(--plaster-soft);border-radius:2px;background:var(--night-2);color:var(--plaster)}
+textarea{min-height:7rem}
+button{font:inherit;font-weight:600;background:var(--gold);color:var(--ink-dark);border:0;border-radius:2px;padding:.9rem 1.4rem;min-height:48px;cursor:pointer}
+button:hover{background:#e2be6d}
+.formmsg{font-size:.95rem;min-height:1.5em}
+footer{padding:2rem 1.25rem 6rem;border-top:1px solid rgba(212,173,90,.35);font-size:.9rem;color:var(--plaster-soft)}
+footer p+p{margin-top:.5rem}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(18,26,46,.97);border-top:1px solid rgba(212,173,90,.35);z-index:10;transition:transform .25s ease}
+.bar.away{transform:translateY(110%)}
+.bar a{background:var(--gold);color:var(--ink-dark);text-decoration:none;font-weight:600;padding:.8rem 1.4rem;border-radius:2px;min-height:44px;width:100%;max-width:26rem;text-align:center}
+@media (min-width:900px){
+  .hero{display:grid;grid-template-columns:5fr 7fr;gap:3rem;align-items:end;padding:2rem 4rem 5rem}
+  .hero figure{margin:0}
+  figcaption{padding:0}
+  .stage{flex-direction:row;gap:4rem}
+  .stage .copy{width:26rem}
+  .stage h2,.steps{width:auto}
+  .sky{width:min(30vw,380px,52svh)}
+  section.body{padding:5rem 4rem}
+  .wide{margin:2rem 0 0}
+  .bar{display:none}
+  footer{padding:2rem 4rem}
+}
+@media (max-height:700px) and (orientation:portrait){.sky{width:min(70vw,30svh)}.steps span{font-size:.88rem}}
+@media (max-height:520px) and (orientation:landscape){
+  .twice{height:auto}.stage{position:static;height:auto;padding:2rem 1rem;flex-direction:column}
+  .arch img{position:static;opacity:1;height:auto;aspect-ratio:3/4;margin-bottom:2px}.arch{aspect-ratio:auto;border-radius:999px 999px 4px 4px}
+  .sky{width:min(40vw,260px)}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}
+  .bar{display:none}
+}
+@media (prefers-reduced-motion:reduce){.twice{height:auto}.stage{position:static;height:auto}.arch img,.steps li{transition:none}}
+</style>
+<noscript><style>.twice{height:auto}.stage{position:static;height:auto}.arch{aspect-ratio:auto}.arch img{position:static;opacity:1;height:auto;aspect-ratio:3/4}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from public pages. It isn't Tom's live site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main">Tie the Knot with Tom</a>
+  <nav aria-label="Page"><a href="#enquire">Enquire</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero">
+    <div>
+      <h1>Tie the knot with Tom</h1>
+      <p class="lede">Tom is a marriage celebrant. He married Sav and Ash at the podium of the Reading Room at the State Library of Victoria, with every guest in black. <span class="check">Tom to confirm: where he marries couples</span></p>
+      <a class="btn" href="#enquire">Ask Tom about your date</a>
+    </div>
+    <figure>
+      <img src="img/room.jpg" width="1800" height="1200" alt="Guests dressed in black fill the State Library of Victoria's Reading Room, facing the podium where the ceremony is taking place beneath tiers of bookshelves" fetchpriority="high">
+      <figcaption>Sav and Ash's ceremony, the Reading Room, State Library of Victoria. Photo: Jerome Cole.</figcaption>
+    </figure>
+  </section>
+
+  <section class="twice" aria-label="Sav and Ash's ceremony in three steps, under a sun that rises twice">
+    <div class="stage">
+      <div class="copy">
+        <h2>In my world, the sun rises twice</h2>
+        <ol class="steps">
+          <li class="on"><b>Down the desks</b><span>Sav and Ash walked down the sides of the reading desks to the podium, while a harpist played "River Flows in You".</span></li>
+          <li><b>The obsidian goblet</b><span>No readings. Instead, a shared tea ceremony from an obsidian goblet Ash's parents carried around Europe.</span></li>
+          <li><b>The vows</b><span>Sav's vows pointed to a short animation the two of them love, the one this heading is named for.</span></li>
+        </ol>
+      </div>
+      <div class="sky">
+        <svg class="rim" viewBox="0 0 200 100" aria-hidden="true">
+          <path d="M-12 100 A112 112 0 0 1 212 100" fill="none" stroke="#d4ad5a" stroke-width="1" stroke-dasharray="2 5" opacity=".7"/>
+          <g class="sun" id="sun">
+            <circle cx="0" cy="0" r="7" fill="#d4ad5a"/>
+            <g stroke="#d4ad5a" stroke-width="1.6" stroke-linecap="round">
+              <path d="M0 -11v-4M0 11v4M-11 0h-4M11 0h4M-8 -8l-3 -3M8 8l3 3M-8 8l-3 3M8 -8l3 -3"/>
+            </g>
+          </g>
+        </svg>
+        <div class="arch">
+          <img class="harp on" src="img/harp.jpg" width="900" height="1350" alt="A harpist in black plays a golden harp beside the Reading Room's green-shaded desk lamps" loading="lazy">
+          <img class="goblet" src="img/goblet.jpg" width="1400" height="934" alt="At the podium, Sav drinks from a dark goblet while Ash looks on, both in suits embroidered with gold suns and moons" loading="lazy">
+          <img class="rings" src="img/rings.jpg" width="1400" height="934" alt="Ash smiles as the rings are exchanged at the podium" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="body">
+    <h2>Private people, saying it out loud</h2>
+    <p>Sav and Ash call themselves a quiet couple. For their ceremony they wanted to step out of that and share how they feel with everyone there, and Tom helped them do it.</p>
+    <blockquote>"Discussing the private aspect of our feelings with all the people there who loved us was daunting, but really worth it."<cite>Sav and Ash, in Polka Dot Wedding's feature on their wedding</cite></blockquote>
+    <div class="wide"><img src="img/podium.jpg" width="1400" height="934" alt="Sav and Ash stand at the carved podium in their embroidered suits while a man in a dark suit speaks into a microphone" loading="lazy"></div>
+    <p>They looked for queer-friendly vendors for every part of the day. In their words: "so we knew we were in good hands."</p>
+    <div class="kiss"><img src="img/kiss.jpg" width="900" height="1350" alt="Sav and Ash kiss at the podium after the vows, the Reading Room's book-lined tiers behind them" loading="lazy"></div>
+    <p><small>Photos by Jerome Cole, from Polka Dot Wedding's feature on Sav and Ash's wedding.</small></p>
+  </section>
+
+  <section class="body split">
+    <h2>Your ceremony</h2>
+    <p>What Tom offers, what's included and where he travels go here, in his own words. <span class="check">Tom to fill in: ceremonies and inclusions</span></p>
+    <p><span class="check">Tom to add: photos from his other ceremonies</span></p>
+    <p>Until then, you can reach him on Instagram, <a href="https://www.instagram.com/tietheknotwithtom/" rel="noopener">@tietheknotwithtom</a>.</p>
+  </section>
+
+  <section class="body split" id="enquire">
+    <h2>Ask Tom about your date</h2>
+    <p>This is a preview, so this form doesn't send anything yet.</p>
+    <form id="f" novalidate>
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name" required></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="d">Wedding date and place</label><input id="d" name="date"></div>
+      <div><label for="m">Tell Tom about the two of you</label><textarea id="m" name="message"></textarea></div>
+      <button type="button">Send to Tom (preview, sends nothing)</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Tie the Knot with Tom, marriage celebrant. Instagram <a href="https://www.instagram.com/tietheknotwithtom/" rel="noopener">@tietheknotwithtom</a>.</p>
+  <p>Preview by Lampbound Studio. Not indexed by search engines.</p>
+</footer>
+<div class="bar"><a href="#enquire">Ask Tom about your date</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.querySelector('button').addEventListener('click',function(){f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+  f.addEventListener('submit',function(ev){ev.preventDefault();});
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),land=window.matchMedia('(max-height:520px) and (orientation:landscape)');
+  var bar=document.querySelector('.bar'),sec=document.querySelector('.twice'),stage=sec.querySelector('.stage');
+  var imgs=sec.querySelectorAll('.arch img'),steps=sec.querySelectorAll('.steps li'),sun=document.getElementById('sun');
+  function mode(){document.documentElement.classList.toggle('no-motion',rm.matches);if(rm.matches){for(var k=0;k<3;k++){imgs[k].classList.add('on');steps[k].classList.add('on');}cur=-1;}else{cur=-1;draw();}}
+  if(rm.addEventListener)rm.addEventListener('change',mode);
+  if(rm.matches){document.documentElement.classList.add('no-motion');}
+  function clamp(v){return v<0?0:v>1?1:v}
+  function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+  var cur=-1,ticking=false;
+  function setStep(i){if(i===cur)return;cur=i;for(var k=0;k<3;k++){imgs[k].classList.toggle('on',k===i);steps[k].classList.toggle('on',k===i);}}
+  function placeSun(t){
+    /* one rise and set across the arch: t 0..1 maps from the left foot, over the top, to the right foot */
+    var a=Math.PI*(1-ease(t)),x=100+112*Math.cos(a),y=100-112*Math.sin(a);
+    sun.setAttribute('transform','translate('+x.toFixed(1)+' '+y.toFixed(1)+')');
+    sun.style.opacity=(t<=0||t>=1)?.35:1;
+  }
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var away=r.top<vh*0.5&&r.bottom>vh*0.5;bar.classList.toggle('away',away);bar.inert=away;
+    if(rm.matches||land.matches){placeSun(.5);return;}
+    var h=sec.offsetHeight-stage.offsetHeight,p=clamp(-r.top/h);
+    setStep(p<0.34?0:p<0.67?1:2);
+    /* the sun rises twice: once over the walk in and the goblet, again over the vows */
+    placeSun(p<0.6?p/0.6:clamp((p-0.6)/0.36));
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',draw);
+  draw();
+})();
+</script>
+</body>
+</html>
