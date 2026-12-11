@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<script>document.documentElement.className+=" js"</script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>LegaSea, a guest house above Shellharbour boat harbour</title>
+<meta name="description" content="A one-bedroom guest house above the historic Shellharbour boat harbour, NSW. Sleeps 4. A website idea made by Lampbound Studio.">
+<meta property="og:title" content="LegaSea, Shellharbour">
+<meta property="og:description" content="A one-bedroom guest house above the historic Shellharbour boat harbour. A website idea made by Lampbound Studio.">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/legasea/img/og.jpg">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/legasea/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mist:#e8eef0; --basalt:#1c2326; --blue:#1d5d84; --blue-deep:#123c56; --dawn:#e7976a; --timber:#7d5236;
+  --ink-soft:#4a5559; --paper:#f7f9fa;
+  --display:"Barlow Condensed", "Arial Narrow", sans-serif;
+  --text:"Libre Franklin", system-ui, sans-serif;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--mist);color:var(--basalt);font:400 1.0625rem/1.6 var(--text)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--blue)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--basalt);outline-offset:3px}
+.hero a:focus-visible,.walk a:focus-visible,.bar a:focus-visible{outline-color:var(--dawn)}
+.hero .btn:focus-visible{outline-color:#fff}
+.skip{position:absolute;left:-999px;top:0;background:var(--basalt);color:#fff;padding:.6rem 1rem;z-index:50}
+.skip:focus{left:.5rem;top:.5rem}
+.strip{background:var(--basalt);color:#d9e2e5;font-size:.8125rem;padding:.5rem 1rem;text-align:center}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:.005em}
+h2{font-size:clamp(2.1rem,6vw,3.6rem)}
+h3{font-size:1.5rem;font-weight:600}
+p{margin:0 0 1rem;max-width:62ch;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75rem 1.4rem;border-radius:4px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;font-size:1rem;transition:background-color .2s var(--ease)}
+.btn:hover{background:var(--blue-deep)}
+
+/* hero */
+.hero{position:relative;background:var(--basalt);color:#fff}
+.hero-photo{width:100%;height:min(78svh,760px);object-fit:cover;object-position:50% 60%}
+.hero-text{position:absolute;inset:auto 0 0 0;padding:2.2rem 0 2rem;background:linear-gradient(to top,rgba(18,28,32,.78),rgba(18,28,32,0))}
+.hero h1{font-size:clamp(4rem,15vw,9rem);line-height:.9}
+.hero .where{font-size:clamp(1.05rem,2.6vw,1.3rem);margin:.6rem 0 1.2rem;max-width:34ch;color:#eef4f6}
+.hero .facts{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:0 0 1.3rem;padding:0;list-style:none;font-size:.95rem;color:#dfe8eb}
+
+/* intro */
+.intro{padding:clamp(3.5rem,9vw,6.5rem) 0 clamp(3rem,7vw,5rem)}
+.intro .grid{display:grid;gap:2rem}
+.intro blockquote{margin:0;font-family:var(--display);font-weight:600;font-size:clamp(1.8rem,5vw,2.9rem);line-height:1.08;color:var(--blue-deep);max-width:22ch}
+.kicker{font:600 1.1rem/1.3 var(--text);color:var(--ink-soft);margin-bottom:1rem}
+.intro .src{font-size:.875rem;color:var(--ink-soft);margin-top:.8rem}
+@media (min-width:860px){.intro .grid{grid-template-columns:1.1fr .9fr;align-items:end}}
+
+/* signature moment */
+.day{position:relative;height:calc(100svh + 120svh);background:var(--basalt)}
+.day-stage{position:sticky;top:0;height:100svh;overflow:hidden}
+.day-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.day .dusk{opacity:0}
+.day svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:62svh;pointer-events:none}
+@media (max-width:700px){.day svg{height:48svh}}
+.day .sun{transform-box:view-box;transform-origin:600px 330px}
+.day .shade{position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(to top,rgba(14,22,26,.7),rgba(14,22,26,0))}
+.caps{position:absolute;left:0;right:0;top:clamp(1.2rem,6svh,3.5rem);padding:0 1.25rem}
+.cap{position:absolute;left:1.25rem;right:1.25rem;max-width:34rem;color:#fff;transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.js .cap{opacity:0;transform:translateY(10px)}
+.js .cap.on{opacity:1;transform:none}
+html:not(.js) .cap{position:relative;left:auto;right:auto;margin-bottom:1rem}
+html:not(.js) .day{height:auto}html:not(.js) .day-stage{position:relative;height:auto}html:not(.js) .day .dawn,html:not(.js) .day svg{display:none}html:not(.js) .day .dusk{opacity:1;position:relative;height:auto}
+.cap b{display:block;font-family:var(--display);font-weight:700;font-size:clamp(2rem,7vw,3.4rem);line-height:1;margin-bottom:.4rem;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.cap span{display:block;max-width:34ch;font-size:1rem;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+@media (min-width:860px){.caps{padding-left:max(1.25rem,calc((100% - 1120px)/2))}.cap{left:max(1.25rem,calc((100% - 1120px)/2))}}
+
+/* inside */
+.inside{padding:clamp(3.5rem,9vw,6.5rem) 0}
+.inside h2{margin-bottom:1.4rem;max-width:16ch}
+.inside .lead{display:grid;gap:1.5rem}
+.inside .wide{margin:2.2rem 0 0;width:100%}
+.inside .wide img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:3px}
+.pair{display:grid;gap:1rem;margin-top:1rem}
+.pair img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.list{margin:0;padding:0;list-style:none;border-top:1px solid rgba(125,82,54,.35)}
+.list li{padding:.75rem 0;border-bottom:1px solid rgba(125,82,54,.35)}
+.list strong{font-weight:600}
+@media (min-width:860px){.inside .lead{grid-template-columns:1fr 1fr;gap:3rem}.pair{grid-template-columns:1fr 1fr}}
+
+/* the walk down */
+.walk{background:var(--blue-deep);color:#e9f1f4;padding:clamp(3.5rem,9vw,6.5rem) 0}
+.walk h2{color:#fff;max-width:14ch;margin-bottom:1.6rem}
+.walk .grid{display:grid;gap:2rem}
+.walk img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.dist{margin:0;padding:0;list-style:none}
+.dist li{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:.85rem 0;border-bottom:1px solid rgba(231,151,106,.35)}
+.dist .d{font-family:var(--display);font-weight:600;font-size:1.35rem;color:var(--dawn);line-height:1.2}
+@media (min-width:860px){.walk .grid{grid-template-columns:1fr 1fr;align-items:start}}
+
+/* guests + book */
+.trust{padding:clamp(3.5rem,9vw,6rem) 0 2rem}
+.score{font-family:var(--display);font-weight:700;font-size:clamp(4.5rem,16vw,8rem);line-height:.9;color:var(--blue)}
+.trust p.small{color:var(--ink-soft);font-size:.95rem}
+.book{padding:2rem 0 clamp(4rem,10vw,7rem)}
+.book .card{background:var(--paper);border-top:4px solid var(--dawn);padding:clamp(1.5rem,4vw,2.5rem);display:grid;gap:1.5rem}
+.book h2{max-width:18ch}
+.arrive{display:grid;gap:1.2rem}
+.arrive img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+@media (min-width:860px){.book .card{grid-template-columns:1.2fr .8fr;align-items:center}}
+footer{background:var(--basalt);color:#c9d4d8;font-size:.875rem;padding:2rem 0 6rem}
+footer p{max-width:none;margin:0 0 .4rem}
+
+/* thumb bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom));background:rgba(247,249,250,.97);border-top:1px solid rgba(28,35,38,.12);transition:transform .3s var(--ease)}
+.bar span{font-size:.9rem;line-height:1.3}
+.bar.hide{transform:translateY(110%)}
+@media (min-width:860px){.bar{display:none}footer{padding-bottom:2rem}}
+
+/* landscape phones: no hold */
+@media (max-height:500px) and (orientation:landscape){
+  .hero-text{position:relative;background:var(--basalt);padding-top:1.2rem}.hero-photo{height:70svh}
+  .day svg,.day .shade{display:none}
+  .day{height:auto}.day-stage{position:relative;height:auto}
+  .day-stage img{position:relative;height:auto;aspect-ratio:16/10}.day .dawn{display:none}.day .dusk{opacity:1}
+  .caps{position:relative;top:auto;padding:1.5rem 1.25rem;background:var(--basalt)}
+  .cap{position:relative;left:auto;right:auto;opacity:1;transform:none;margin-bottom:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .day svg,.day .shade{display:none}
+  .day{height:auto}.day-stage{position:relative;height:auto}
+  .day-stage img{position:relative;height:auto;aspect-ratio:16/10}.day .dawn{display:none}.day .dusk{opacity:1}
+  .day .sun{transform:rotate(68deg)}
+  .caps{position:relative;top:auto;padding:1.5rem 1.25rem 2rem;background:var(--basalt)}
+  .cap{position:relative;left:auto;right:auto;opacity:1;transform:none;transition:none;margin-bottom:1rem}
+  .bar{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<div class="strip">A website idea made by Lampbound Studio for LegaSea. Not their official site.</div>
+
+<main id="main">
+<header class="hero">
+  <img class="hero-photo" src="img/harbour-day.jpg" alt="Shellharbour boat harbour on a clear day: boats moored inside the stone walls, a small sandy beach and grass below" width="1440" height="1080" fetchpriority="high">
+  <div class="hero-text">
+    <div class="wrap">
+      <h1>LegaSea</h1>
+      <p class="where">A one-bedroom guest house above the historic Shellharbour boat harbour, on the NSW south coast.</p>
+      <ul class="facts"><li>Sleeps 4</li><li>King bed and a queen sofa bed</li><li>Harbour and sea views</li></ul>
+      <a class="btn" href="https://www.airbnb.com.au/rooms/44296437" rel="noopener">Check dates</a>
+    </div>
+  </div>
+</header>
+
+<section class="intro" aria-labelledby="intro-h">
+  <div class="wrap grid">
+    <div>
+      <h2 id="intro-h" class="kicker">Above the calm water</h2>
+      <blockquote>“Guests will feel as though they are levitating directly over the glistening waters of the calm harbour.”</blockquote>
+      <p class="src">From the LegaSea listing</p>
+    </div>
+    <div>
+      <p>LegaSea sits at the end of a long driveway, above the harbour. From the deck you can watch the boats on the harbour and the activity of the village.</p>
+      <p>Cafes, the pub and the shops are a short stroll away. The beach is at your doorstep, Cowries surf break is a short stroll, and a private stairway takes you down to the village park and the harbour.</p>
+    </div>
+  </div>
+</section>
+
+<section class="day" id="day" aria-label="A day on the deck">
+  <div class="day-stage">
+    <img class="dawn" src="img/deck-dawn.jpg" alt="The timber deck at first light, looking over the harbour walls and moored boats to the sea" width="1440" height="1080" loading="lazy">
+    <img class="dusk" src="img/pool-dusk.jpg" alt="The pool at dusk with the harbour and the rock pools beyond the glass fence" width="1440" height="962" loading="lazy">
+    <div class="shade"></div>
+    <svg viewBox="0 0 1200 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+      <g class="sun"><circle cx="600" cy="40" r="22" fill="#e7976a"/></g>
+      <path d="M0 330 L1200 330 L1200 340 L0 340Z" fill="#1c2326"/>
+      <path d="M40 330 C 140 318 260 300 420 296 L 560 294 L 560 304 L 430 306 C 280 310 160 322 40 334Z" fill="#7d5236"/>
+      <path d="M700 300 L 900 292 C 1000 290 1090 300 1170 314 L 1170 326 C 1080 312 990 304 900 304 L 700 310Z" fill="#7d5236"/>
+      <path d="M0 330 L1200 330" stroke="#e7976a" stroke-width="2"/>
+    </svg>
+    <div class="caps">
+      <p class="cap" data-step="0"><b>First light on the harbour</b><span>The sun comes up over the sea, behind the old harbour walls.</span></p>
+      <p class="cap" data-step="1"><b>Boats on their moorings</b><span>The Shellharbour boat ramp is 100 metres from the house.</span></p>
+      <p class="cap" data-step="2"><b>Dusk at the pool</b><span>The shared pool looks straight out over the harbour.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="inside" aria-labelledby="inside-h">
+  <div class="wrap">
+    <div class="lead">
+      <h2 id="inside-h">Windows on two sides of the living room</h2>
+      <div>
+        <p>The open-plan living room looks straight out over the water. There's a leather couch that folds out into a queen sofa bed, a smart TV and a desk if you need to work.</p>
+        <ul class="list">
+          <li><strong>Bedroom:</strong> a king bed and a built-in wardrobe</li>
+          <li><strong>Kitchen:</strong> small and fully equipped, with a two-burner gas cooker, microwave grill and fridge</li>
+          <li><strong>Bathroom:</strong> a bath and a separate shower, toiletries supplied</li>
+          <li><strong>On arrival:</strong> teas, coffee and a mini-bar of treats and snacks</li>
+          <li><strong>Shared with the house:</strong> the deck over the water and the pool</li>
+          <li><strong>Also:</strong> a washing machine and dryer, air conditioning and Wi-Fi</li>
+        </ul>
+      </div>
+    </div>
+    <figure class="wide"><img src="img/living-evening.jpg" alt="The living room with a leather couch, timber coffee table and dining table, and floor-to-ceiling windows over the harbour at dusk" width="1440" height="1081" loading="lazy"></figure>
+    <div class="pair">
+      <img src="img/living-window.jpg" alt="The kitchen and dining corner with windows on two sides looking over the sea" width="1440" height="1081" loading="lazy">
+      <img src="img/living-wide.jpg" alt="The living room by day, with timber floors and the harbour through the corner windows" width="1440" height="1081" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="walk" aria-labelledby="walk-h">
+  <div class="wrap grid">
+    <div>
+      <h2 id="walk-h">Down the stairs and into the village</h2>
+      <ul class="dist">
+        <li><span class="d">Below</span><span>A private stairway to the village park and the harbour</span></li>
+        <li><span class="d">Doorstep</span><span>The beach</span></li>
+        <li><span class="d">100 m</span><span>The Shellharbour boat ramp, for game fishing</span></li>
+        <li><span class="d">Short stroll</span><span>Cowries, one of the best-known reef breaks on the NSW south coast</span></li>
+        <li><span class="d">Village</span><span>A short stroll: cafes, restaurants, a cocktail bar, boutique shops, and the pub's big deck with ocean views</span></li>
+      </ul>
+    </div>
+    <img src="img/deck-dawn.jpg" alt="Morning over the harbour from the deck" width="1440" height="1080" loading="lazy">
+  </div>
+</section>
+
+<section class="trust" aria-labelledby="trust-h">
+  <div class="wrap">
+    <h2 id="trust-h" class="score">4.99</h2>
+    <p>from 218 guest reviews on Airbnb, where LegaSea is a Guest favourite.</p>
+    <p class="small">Mailys has been hosting for 14 years and is an Airbnb Superhost.</p>
+  </div>
+</section>
+
+<section class="book" aria-labelledby="book-h">
+  <div class="wrap">
+    <div class="card">
+      <div>
+        <h2 id="book-h">Book your stay</h2>
+        <p>LegaSea takes up to 4 guests. No pets and no parties. Park in the street, walk down the driveway to the guest house, and contact Mailys when you arrive.</p>
+        <a class="btn" href="https://www.airbnb.com.au/rooms/44296437" rel="noopener">Check dates</a>
+      </div>
+      <div class="arrive"><img src="img/entry.jpg" alt="The front of the guest house: white weatherboard, a sandstone wall and the front door" width="1440" height="1080" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>A preview made by Lampbound Studio for LegaSea. Not affiliated, not live.</p>
+    <p>Photos and words from LegaSea's public Airbnb listing.</p>
+  </div>
+</footer>
+
+<div class="bar" id="bar"><span>LegaSea, Shellharbour<br>Sleeps 4</span><a class="btn" href="https://www.airbnb.com.au/rooms/44296437" rel="noopener">Check dates</a></div>
+
+<script>
+(function(){
+  var day=document.getElementById('day'), bar=document.getElementById('bar');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var land=window.matchMedia('(max-height: 500px) and (orientation: landscape)');
+  var sun=day.querySelector('.sun'), dusk=day.querySelector('.dusk'), caps=day.querySelectorAll('.cap');
+  var ticking=false;
+  function clamp(v){return v<0?0:v>1?1:v}
+  function update(){
+    ticking=false;
+    var r=day.getBoundingClientRect(), vh=window.innerHeight;
+    var inHold=r.top<vh*0.5 && r.bottom>vh*0.5;
+    bar.classList.toggle('hide',inHold);
+    if(reduce.matches||land.matches){caps.forEach(function(c){c.classList.add('on')});return}
+    var p=clamp(-r.top/(r.height-vh));
+    var sw=window.innerWidth<700?30:70;
+    sun.style.transform='rotate('+(-sw+p*2*sw)+'deg)';
+    dusk.style.opacity=clamp((p-0.55)/0.2);
+    var step=p<0.33?0:p<0.62?1:2;
+    caps.forEach(function(c,i){c.classList.toggle('on',i===step)});
+  }
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(update)}}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  update();
+})();
+</script>
+</body>
+</html>
