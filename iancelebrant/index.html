@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ian | Bilingual marriage celebrant (preview)</title>
+<meta name="description" content="A preview site for Ian, bilingual marriage celebrant, @ian_celebrant_bilingual.">
+<meta property="og:title" content="Ian, bilingual marriage celebrant, a preview">
+<meta property="og:description" content="A one-page preview made for Ian from Maggie and Jerry's Together Journal feature.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/iancelebrant/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231f3326'/%3E%3Cpath d='M16 6c6 0 9 5 6 11-2 4-6 6-6 9-1-3-5-5-7-9-3-6 1-11 7-11z' fill='%239b1c22'/%3E%3Cpath d='M16 10v12' stroke='%23efe3c4' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Tokens from Maggie and Jerry's day at Montsalvat, Eltham.
+   Red: the single anthurium stems and Maggie's red stationery. Moss: the moss and pears, the "deep greens".
+   Cloth: the crisp white tablecloths. Wax and flame: the tall, slender candles. Stone: Montsalvat's old buildings.
+   Bodoni Moda is high-contrast printed stationery type, for red ink on white card. Work Sans reads cleanly on a phone. */
+:root{
+  --red:#9b1c22; --red-ink:#7e151a; --moss:#1f3326; --moss-2:#294332; --cloth:#f6f5f1; --wax:#efe3c4;
+  --flame:#e0a43a; --stone:#8a7a62; --ink:#1b1d1a; --ink-soft:#4a4f48;
+  --display:"Bodoni Moda", "Didot", Georgia, serif; --text:"Work Sans", system-ui, sans-serif;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--cloth);color:var(--ink);font:400 1.0625rem/1.6 var(--text)}
+a{color:var(--red-ink)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--moss);color:var(--cloth);padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--moss);color:var(--wax);font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:var(--wax)}
+.note a:focus-visible{outline-color:var(--wax)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem;max-width:72rem;margin:0 auto}
+.word{font:700 1.15rem/1 var(--display);color:var(--ink);text-decoration:none}
+.word span{color:var(--red)}
+.top nav a{font-weight:600;font-size:.95rem;padding:.7rem .2rem;display:inline-block}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.06;text-wrap:balance}
+p{text-wrap:pretty}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+
+/* Hero: what, who, where, and the button, before anything moves */
+.hero{padding:2.2rem 0 3rem}
+.hero h1{font-size:clamp(2.6rem,11vw,5.6rem);letter-spacing:-.01em;max-width:12ch}
+.hero .lede{margin-top:1.2rem;font-size:1.15rem;max-width:34rem;color:var(--ink-soft)}
+.hero .ask{display:inline-block;margin-top:1.6rem;background:var(--red);color:var(--cloth);text-decoration:none;font-weight:600;padding:.95rem 1.4rem;min-height:48px}
+.hero .ask:hover{background:var(--red-ink)}
+.stem{display:block;width:100%;max-width:34rem;height:auto;margin-top:2.4rem}
+
+/* Quote */
+.said{background:var(--moss);color:var(--cloth);padding:3.5rem 0}
+.said blockquote{font:500 clamp(1.6rem,6vw,2.7rem)/1.18 var(--display);max-width:22ch}
+.said blockquote::before{content:"\201C";color:var(--flame)}
+.said blockquote::after{content:"\201D";color:var(--flame)}
+.said cite{display:block;margin-top:1.2rem;font:400 .95rem/1.5 var(--text);font-style:normal;color:var(--wax)}
+.said cite a{color:var(--wax)}
+.said a:focus-visible,.thumb a:focus-visible{outline-color:var(--wax)}
+
+/* Signature moment: the run of the ceremony, drawn as an aisle plan */
+.run{padding:3.5rem 0 1rem}
+.run > .wrap > h2{font-size:clamp(2rem,7vw,3.2rem);max-width:16ch}
+.run > .wrap > p{margin-top:.8rem;max-width:34rem;color:var(--ink-soft)}
+.stage{display:grid;grid-template-columns:1fr;margin-top:1.5rem}
+.plan{position:relative;background:var(--cloth);z-index:2}
+.plan svg{display:block;width:100%;height:46svh;max-height:430px}
+.plan figcaption{font-size:.78rem;color:var(--ink-soft);text-align:center;padding:.2rem 0 .6rem}
+.steps{list-style:none;padding:0}
+.steps li{padding:1.1rem 0 1.4rem;border-top:1px solid #d9d6cc}
+.steps h3{font-size:1.6rem;color:var(--red)}
+.steps p{margin-top:.35rem;max-width:30rem}
+.js .steps li{opacity:.55;transition:opacity .35s var(--ease)}
+.js .steps li.on{opacity:1}
+@media (max-width:899px) and (min-height:560px){
+  .js .plan{position:sticky;top:0}
+  .js .steps li{min-height:34svh}
+  .js .steps li:last-child{min-height:24svh}
+}
+@media (min-width:900px){
+  .stage{grid-template-columns:1.05fr 1fr;gap:3rem;align-items:start}
+  .js .plan{position:sticky;top:8vh}
+  .plan svg{height:78vh;max-height:640px}
+  .js .steps li{min-height:46vh;display:flex;flex-direction:column;justify-content:center}
+  .js .steps li:first-child{margin-top:10vh}
+  .js .steps li:last-child{min-height:40vh}
+}
+@media (max-height:559px) and (orientation:landscape){
+  .plan svg{height:auto;max-height:45vh}
+}
+/* plan drawing */
+.plan .cand{fill:var(--wax);stroke:#b7ab8c;stroke-width:.6}
+.plan .fl{fill:var(--flame);transform-box:fill-box;transform-origin:50% 100%;transition:opacity .3s,transform .3s var(--ease)}
+.js.moving .plan .fl{opacity:0;transform:scale(.3)}
+.js.moving .plan .fl.lit{opacity:1;transform:scale(1)}
+.plan .who{transition:transform .5s var(--ease)}
+.plan .tick{transition:stroke-dashoffset .2s linear}
+.plan .vow{transition:opacity .4s var(--ease)}
+.js.moving .plan .vow{opacity:0}
+.js.moving .plan .vow.on{opacity:1}
+
+/* Text sections */
+.body{padding:3.5rem 0}
+.body h2{font-size:clamp(1.9rem,6.5vw,3rem);max-width:18ch}
+.body p{margin-top:.9rem;max-width:36rem}
+.fill{background:#fff;border:1px dashed var(--stone);padding:.8rem 1rem;margin-top:1.1rem;max-width:36rem;font-size:.95rem;color:var(--ink-soft)}
+.montsalvat{display:grid;gap:2rem}
+.montsalvat ul{padding-left:1.1rem;margin-top:.9rem;max-width:34rem}
+.montsalvat li{margin:.3rem 0}
+@media (min-width:900px){.montsalvat{grid-template-columns:1fr 1fr;align-items:start}}
+
+/* Enquiry */
+.enq{background:var(--red);color:var(--cloth);padding:3.5rem 0 5rem}
+.enq h2{font-size:clamp(2rem,7vw,3.2rem)}
+.enq p{margin-top:.8rem;max-width:34rem}
+.enq a{color:var(--cloth)}
+form{margin-top:1.6rem;display:grid;gap:1rem;max-width:34rem}
+label{display:grid;gap:.3rem;font-weight:600;font-size:.95rem}
+input,textarea{font:inherit;padding:.75rem .8rem;border:1px solid #e9c9ca;background:var(--cloth);color:var(--ink);min-height:48px}
+form button{font:600 1rem var(--text);background:var(--moss);color:var(--cloth);border:0;padding:.95rem 1.3rem;min-height:48px;cursor:pointer;justify-self:start}
+form button:hover{background:var(--moss-2)}
+.formmsg{min-height:1.5em;font-weight:600}
+.enq a:focus-visible,.enq button:focus-visible,.enq input:focus-visible,.enq textarea:focus-visible{outline-color:var(--wax)}
+footer{padding:2rem 0 6rem;font-size:.9rem;color:var(--ink-soft)}
+footer p+p{margin-top:.4rem}
+
+/* thumb bar, phones only, hidden while the plan holds */
+.thumb{position:fixed;left:0;right:0;bottom:0;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:var(--moss);display:flex;justify-content:center;z-index:10;transition:transform .25s var(--ease)}
+.thumb a{color:var(--cloth);font-weight:600;text-decoration:none;padding:.7rem 1rem;min-height:44px;display:inline-block}
+.thumb.hide{transform:translateY(110%)}
+@media (min-width:900px),(max-height:559px){.thumb{display:none}footer{padding-bottom:2rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none !important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from public pages. It isn't Ian's live site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main">Ian<span>,</span> celebrant</a>
+  <nav aria-label="Page"><a href="#enquire">Ask about a date</a></nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Ian, a celebrant who minds the small details</h1>
+      <p class="lede">Bilingual marriage celebrant. Celebrant for Maggie and Jerry's wedding at Montsalvat, Eltham. Their wedding was featured in Together Journal in December 2026.</p>
+      <a class="ask" href="#enquire">Ask Ian about your date</a>
+      <svg class="stem" viewBox="0 0 560 70" role="img" aria-label="A drawn line of red anthurium stems and tall candles, like Maggie and Jerry's tables">
+        <line x1="0" y1="62" x2="560" y2="62" stroke="#d9d6cc" stroke-width="1.5"/>
+        <g fill="#efe3c4" stroke="#b7ab8c" stroke-width=".6">
+          <rect x="62" y="14" width="5" height="48"/><rect x="200" y="6" width="5" height="56"/><rect x="338" y="18" width="5" height="44"/><rect x="476" y="10" width="5" height="52"/>
+        </g>
+        <g fill="#e0a43a"><ellipse cx="64.5" cy="9" rx="2.6" ry="5"/><ellipse cx="202.5" cy="1.5" rx="2.4" ry="1.5"/><ellipse cx="340.5" cy="13" rx="2.6" ry="5"/><ellipse cx="478.5" cy="5" rx="2.6" ry="5"/></g>
+        <g fill="#9b1c22">
+          <path d="M130 30c10-8 22-2 18 10-3 8-12 10-18 18-6-8-15-10-18-18-4-12 8-18 18-10z"/>
+          <path d="M270 36c8-6 18-1 15 8-2 6-10 8-15 14-5-6-13-8-15-14-3-9 7-14 15-8z"/>
+          <path d="M408 28c10-8 22-2 18 10-3 8-12 10-18 18-6-8-15-10-18-18-4-12 8-18 18-10z"/>
+        </g>
+        <g stroke="#1f3326" stroke-width="2" fill="none"><path d="M130 48v14M270 50v12M408 46v16"/></g>
+        <g stroke="#efe3c4" stroke-width="2.4" stroke-linecap="round"><path d="M131 30l5-9M271 36l4-7M409 28l5-9"/></g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="said" aria-label="What Maggie said about Ian">
+    <div class="wrap">
+      <blockquote>Having him there allowed us to relax and simply enjoy the day.</blockquote>
+      <cite>Maggie, on Ian, in <a href="https://togetherjournal.com/maggie-jerry-by-iso25/">Maggie + Jerry by ISO25, Together Journal</a></cite>
+    </div>
+  </section>
+
+  <section class="run" aria-label="Timing and movements: a ceremony drawn as an aisle plan">
+    <div class="wrap">
+      <h2>From timing to where you stand</h2>
+      <p>Maggie said Ian paid close attention to the smallest details, "from timing to our movements during the ceremony". Scroll the plan.</p>
+      <div class="stage">
+        <figure class="plan">
+          <svg viewBox="0 0 300 420" role="img" aria-label="A drawn aisle plan: candles line the aisle, two figures walk to the front where the celebrant stands, then face each other for the vows">
+            <!-- clock for timing -->
+            <g transform="translate(262 34)">
+              <circle r="20" fill="none" stroke="#d9d6cc" stroke-width="3"/>
+              <circle class="tick" r="20" fill="none" stroke="#9b1c22" stroke-width="3" stroke-dasharray="125.7" stroke-dashoffset="0" transform="rotate(-90)"/>
+              <line class="hand" x1="0" y1="0" x2="0" y2="-13" stroke="#1b1d1a" stroke-width="2" stroke-linecap="round"/>
+              <circle r="2" fill="#1b1d1a"/>
+            </g>
+            <!-- front: arch of stone and the celebrant -->
+            <path d="M95 92V62a55 40 0 0 1 110 0v30" fill="none" stroke="#8a7a62" stroke-width="4"/>
+            <rect x="80" y="92" width="140" height="6" fill="#8a7a62"/>
+            <g transform="translate(150 74)"><circle r="9" fill="#8a7a62"/><text y="4" text-anchor="middle" font-family="Work Sans, sans-serif" font-size="9" font-weight="600" fill="#f6f5f1">Ian</text></g>
+            <!-- anthurium at the front -->
+            <path d="M228 76c8-6 18-1 15 8-2 6-10 8-15 14-5-6-13-8-15-14-3-9 7-14 15-8z" fill="#9b1c22"/>
+            <path d="M229 76l4-7" stroke="#efe3c4" stroke-width="2.2" stroke-linecap="round"/>
+            <!-- vow lines -->
+            <g class="vow" fill="none" stroke="#9b1c22" stroke-width="2" stroke-linecap="round">
+              <path d="M120 140q10-8 20 0M116 150q14-11 28 0"/>
+              <path d="M160 140q10-8 20 0M156 150q14-11 28 0"/>
+            </g>
+            <!-- chairs -->
+            <g fill="#e4e1d7">
+              <rect x="30" y="170" width="70" height="10"/><rect x="200" y="170" width="70" height="10"/>
+              <rect x="30" y="215" width="70" height="10"/><rect x="200" y="215" width="70" height="10"/>
+              <rect x="30" y="260" width="70" height="10"/><rect x="200" y="260" width="70" height="10"/>
+              <rect x="30" y="305" width="70" height="10"/><rect x="200" y="305" width="70" height="10"/>
+              <rect x="30" y="350" width="70" height="10"/><rect x="200" y="350" width="70" height="10"/>
+            </g>
+            <!-- aisle and a red runner -->
+            <rect x="134" y="104" width="32" height="296" fill="#9b1c22" opacity=".12"/>
+            <path d="M118 400V110M182 400V110" stroke="#d9d6cc" stroke-width="1" stroke-dasharray="3 5"/>
+            <!-- candles along the aisle, lit bottom to top -->
+            <g>
+              <rect class="cand" x="108" y="360" width="4" height="22"/><path class="fl" data-i="0" d="M110 345c4.5 5 4.5 11 0 14-4.5-3-4.5-9 0-14z"/>
+              <rect class="cand" x="188" y="360" width="4" height="22"/><path class="fl" data-i="0" d="M190 345c4.5 5 4.5 11 0 14-4.5-3-4.5-9 0-14z"/>
+              <rect class="cand" x="108" y="300" width="4" height="22"/><path class="fl" data-i="1" d="M110 285c4.5 5 4.5 11 0 14-4.5-3-4.5-9 0-14z"/>
+              <rect class="cand" x="188" y="300" width="4" height="22"/><path class="fl" data-i="1" d="M190 285c4.5 5 4.5 11 0 14-4.5-3-4.5-9 0-14z"/>
+              <rect class="cand" x="108" y="240" width="4" height="22"/><path class="fl" data-i="2" d="M110 225c4.5 5 4.5 11 0 14-4.5-3-4.5-9 0-14z"/>
+              <rect class="cand" x="188" y="240" width="4" height="22"/><path class="fl" data-i="2" d="M190 225c4.5 5 4.5 11 0 14-4.5-3-4.5-9 0-14z"/>
+              <rect class="cand" x="108" y="180" width="4" height="22"/><path class="fl" data-i="3" d="M110 165c4.5 5 4.5 11 0 14-4.5-3-4.5-9 0-14z"/>
+              <rect class="cand" x="188" y="180" width="4" height="22"/><path class="fl" data-i="3" d="M190 165c4.5 5 4.5 11 0 14-4.5-3-4.5-9 0-14z"/>
+            </g>
+            <!-- the couple: end state is at the front, facing -->
+            <g class="who" id="a"><circle cx="138" cy="122" r="9" fill="#1f3326"/></g>
+            <g class="who" id="b"><circle cx="162" cy="122" r="9" fill="#9b1c22"/></g>
+          </svg>
+          <figcaption>Drawn for this page, not Montsalvat's real floor plan.</figcaption>
+        </figure>
+        <ol class="steps">
+          <li data-step="0"><h3>Timing</h3><p>When the music starts, when you walk, how long each part runs. Maggie said Ian watched the timing closely.</p></li>
+          <li data-step="1"><h3>Movements</h3><p>Where you walk and where you stand during the ceremony. She noticed he paid attention to that too.</p></li>
+          <li data-step="2"><h3>The vows</h3><p>Maggie's favourite moment was listening to Jerry read his vows, in front of the people closest to them.</p></li>
+          <li data-step="3"><h3>Then you relax</h3><p>"He kept everything running smoothly." All the planning is there so that on the day you don't have to think about it.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="body">
+    <div class="wrap">
+      <h2>A ceremony in two languages</h2>
+      <p>Ian's Instagram name says bilingual celebrant.</p>
+      <p class="fill">For Ian to fill in: which two languages, how you split a ceremony between them, and the areas you travel to.</p>
+    </div>
+  </section>
+
+  <section class="body" style="padding-top:0">
+    <div class="wrap montsalvat">
+      <div>
+        <h2>Maggie and Jerry at Montsalvat</h2>
+        <p>They chose Montsalvat in Eltham for its history as an artists' community, with its old, almost castle-like buildings. The tables did the opposite: crisp white cloths, single red anthuriums and tall, slender candles.</p>
+      </div>
+      <div>
+        <p>Details from their day, as the couple told it:</p>
+        <ul>
+          <li>Florals in deep reds and greens, chosen together</li>
+          <li>Moss and pears at ground level, by Saint Valley Studio</li>
+          <li>Stationery Maggie designed herself, in the same red</li>
+          <li>A LEGO guest book to frame afterwards</li>
+        </ul>
+        <p class="fill">This preview has no photos yet; Ian's own would go here. Maggie and Jerry's wedding photos are by <a href="https://iso25.com.au/">ISO25</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="enq" id="enquire">
+    <div class="wrap">
+      <h2>Ask Ian about your date</h2>
+      <p>This is a preview, so this form doesn't send anything yet. For now, couples reach Ian on Instagram: <a href="https://www.instagram.com/ian_celebrant_bilingual/">@ian_celebrant_bilingual</a>.</p>
+      <form id="f" novalidate>
+        <label>Your names<input name="names" autocomplete="name"></label>
+        <label>Wedding date<input name="date" placeholder="Or the month you're thinking of"></label>
+        <label>Venue or area<input name="venue"></label>
+        <label>Languages for the ceremony<input name="langs"></label>
+        <label>Anything else<textarea name="msg" rows="3"></textarea></label>
+        <button type="button">Send to Ian (preview, sends nothing)</button>
+        <p class="formmsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Ian, bilingual marriage celebrant. Instagram <a href="https://www.instagram.com/ian_celebrant_bilingual/">@ian_celebrant_bilingual</a>.</p>
+    <p>Preview by Lampbound Studio. Not indexed by search engines.</p>
+  </div>
+</footer>
+<div class="thumb" id="thumb"><a href="#enquire">Ask Ian about your date</a></div>
+
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.querySelector('button').addEventListener('click',function(){f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var root=document.documentElement; root.classList.add('js','moving');
+  var run=document.querySelector('.run .stage'), plan=document.querySelector('.plan'), svg=plan.querySelector('svg');
+  var steps=[].slice.call(document.querySelectorAll('.steps li'));
+  var fl=[].slice.call(svg.querySelectorAll('.fl')), vows=svg.querySelectorAll('.vow');
+  var tick=svg.querySelector('.tick'), hand=svg.querySelector('.hand');
+  var a=document.getElementById('a'), b=document.getElementById('b'), thumb=document.getElementById('thumb');
+  var done=false;
+  function clamp(x){return x<0?0:x>1?1:x}
+  function draw(){
+    var vh=window.innerHeight, pr=plan.getBoundingClientRect(), r=run.getBoundingClientRect();
+    var sticky=getComputedStyle(plan).position==='sticky';
+    var line=window.innerWidth>=900?vh*0.6:(sticky?pr.bottom+16:vh*0.7);
+    var act=-1;
+    steps.forEach(function(s,i){var t=s.getBoundingClientRect().top; if(t<line) act=i; s.classList.toggle('on',t<line||done);});
+    // walk progress across the steps column
+    var first=steps[0].getBoundingClientRect().top, last=steps[steps.length-1].getBoundingClientRect().top;
+    var p=done?1:clamp((line-first)/Math.max(1,(last-first)));
+    // timing: clock fills over the whole walk
+    tick.style.strokeDashoffset=(125.7*(1-p)).toFixed(1);
+    hand.setAttribute('transform','rotate('+(p*360).toFixed(1)+')');
+    // movements: start at the back of the aisle, walk to the front by 75%
+    var w=clamp(p/0.72), y=(1-w)*260;
+    a.style.transform='translate(0px,'+y.toFixed(1)+'px)';
+    b.style.transform='translate(0px,'+y.toFixed(1)+'px)';
+    fl.forEach(function(n){var i=+n.getAttribute('data-i'); n.classList.toggle('lit',w>=i*0.25+0.05);});
+    for(var k=0;k<vows.length;k++) vows[k].classList.toggle('on',act>=2||done);
+    // release after play: once fully passed, keep the finished state
+    if(r.bottom<0) done=true;
+    thumb.classList.toggle('hide',sticky&&r.top<vh*0.3&&r.bottom>vh*0.6);
+  }
+  var q=false; function onS(){if(!q){q=true;requestAnimationFrame(function(){q=false;draw();});}}
+  window.addEventListener('scroll',onS,{passive:true}); window.addEventListener('resize',onS); draw();
+})();
+</script>
+</body>
+</html>
