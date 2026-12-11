@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Haidee Swalue | Wedding celebrant, Port Willunga SA</title>
+<meta name="description" content="Haidee Swalue, certified marriage celebrant in Port Willunga, travelling all around South Australia. A preview by Lampbound Studio.">
+<meta property="og:title" content="Haidee Swalue | Wedding celebrant, Port Willunga SA">
+<meta property="og:description" content="Fun, deep, luminous, quirky, classic ceremonies with all the feels. A preview by Lampbound Studio.">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/haideeswalue/img/og.jpg">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/haideeswalue/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c6 6 9 11 9 16a9 9 0 0 1-18 0c0-5 3-10 9-16z' fill='%233FA7A0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@300;500;800&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,700;1,6..12,400&display=swap" rel="stylesheet">
+<style>
+/* Tokens from Haidee's own logo and photos: the logo's white ground and watercolour petals
+   (teal, leaf green, yellow, marigold), her rust ceremony dress for action, deep sea teal for ink
+   (Port Willunga is on the gulf). Epilogue light echoes the thin tracked caps of her logo;
+   Nunito Sans is warm and easy to read. */
+:root{
+  --paper:#F7F8F5;
+  --paper-2:#E9EDE8;
+  --ink:#16302F;
+  --ink-soft:#4B5F5D;
+  --teal:#3FA7A0; --leaf:#8CBF5A; --sun:#E9C93B; --marigold:#E8873A;
+  --rust:#A84A22;     /* her rust ceremony dress, dark enough for white text */
+  --r-s:6px; --r-m:16px;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --display:"Epilogue",system-ui,sans-serif;
+  --text:"Nunito Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--text);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.05;text-wrap:balance}
+p{margin:0 0 1em;text-wrap:pretty}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:var(--r-s);z-index:50}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.dark :focus-visible,.thumb :focus-visible{outline-color:var(--sun)}
+.wrap{width:min(1100px,100% - 40px);margin-inline:auto}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1140px;margin:0 auto}
+.mark{font-family:var(--display);font-weight:300;letter-spacing:.18em;font-size:.95rem;text-decoration:none}
+.top .ask{font-weight:700;text-decoration:none;border-bottom:2px solid var(--rust);padding:6px 0}
+
+/* hero */
+.hero{padding:6px 0 60px}
+.hero h1{font-weight:300;letter-spacing:.06em;font-size:clamp(2.6rem,12vw,5.6rem)}
+.hero h1 b{display:block;font-weight:800;letter-spacing:-0.01em;color:#1F7F78}
+.hero .tag{font-size:1.2rem;margin:18px 0 10px;max-width:30ch}
+.hero .where{color:var(--ink-soft);max-width:36ch}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:999px;background:var(--rust);color:#fff;font:700 1rem var(--text);text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#8C3B19}
+.hero-photo{margin-top:30px;position:relative}
+.hero-photo img{width:100%;max-width:640px;border-radius:var(--r-m);aspect-ratio:4/3;object-fit:cover}
+.petals{display:flex;gap:6px;margin:0 0 14px}
+.petals svg{width:22px;height:30px}
+@media (min-width:900px){
+  .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .hero-photo{margin-top:0}
+}
+
+/* intro words */
+.words{padding:56px 0;background:var(--ink);color:var(--paper)}
+.words p.big{font-family:var(--display);font-weight:300;font-size:clamp(1.6rem,6.4vw,2.8rem);line-height:1.2;max-width:24ch}
+.words p.big em{font-style:normal;font-weight:800;color:var(--sun)}
+.words .small{max-width:46ch;color:#CFDAD8;margin-top:20px}
+
+/* signature: four petals, four steps */
+.steps-sec{padding:72px 0 30px}
+.steps-sec h2{font-size:clamp(2rem,8vw,3.6rem);font-weight:800;max-width:15ch}
+.steps-sec .intro{max-width:46ch;color:var(--ink-soft);margin-top:14px}
+.board{margin-top:34px}
+.stage{display:none}
+.step{padding:22px 0 30px;border-top:1.5px solid var(--paper-2)}
+.step h3{font-size:1.55rem;font-weight:800}
+.step q{display:block;quotes:none;font-style:italic;margin:10px 0 0;max-width:40ch}
+.step img{border-radius:var(--r-m);margin:4px 0 14px;width:100%;max-width:560px;aspect-ratio:3/2;object-fit:cover}
+.step .pet{width:26px;height:34px;margin-bottom:8px}
+
+.live .stage{display:block;position:sticky;top:0;z-index:2;background:var(--paper);padding:10px 0 12px;border-bottom:1.5px solid var(--paper-2)}
+.live .step .pet{display:none}
+.live .step img{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);margin:0}
+.live .step{opacity:.68;transition:opacity .3s var(--ease)}
+.live .step.on{opacity:1}
+.stage-in{display:grid;grid-template-columns:1fr 70px;gap:14px;height:min(38vh,320px)}
+.frame{position:relative;overflow:hidden;border-radius:var(--r-m);background:var(--paper-2)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s var(--ease)}
+.frame img.on{opacity:1}
+.crown{display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:4px 0}
+.crown svg{width:46px;height:62px;overflow:visible}
+.crown .fill{transform-origin:50% 100%;transform:scale(0);transition:transform .7s var(--ease)}
+.crown .lit .fill{transform:scale(1)}
+.crown .edge{fill:none;stroke:var(--ink);stroke-width:1.2;opacity:.45}
+.cap{margin-top:8px;font-weight:700;font-size:.95rem}
+@media (min-width:900px){
+  .live .board{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .live .stage{top:24px;border:0;padding:0;align-self:start}
+  .stage-in{height:min(70vh,600px);grid-template-columns:1fr 90px}
+  .crown svg{width:60px;height:80px}
+  .live .step{min-height:60vh;display:flex;flex-direction:column;justify-content:center;border-top:0}
+}
+
+/* her */
+.her{padding:64px 0;background:var(--paper-2)}
+.her h2{font-size:clamp(2rem,8vw,3.4rem);font-weight:800;margin-bottom:16px}
+.her p{max-width:44ch}
+.her figure{margin:30px 0 0}
+.her figure img{width:100%;max-width:460px;mix-blend-mode:multiply}
+@media (min-width:900px){.her .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.her figure{margin:0}}
+
+/* contact */
+.contact{padding:72px 0 110px}
+.contact h2{font-size:clamp(2rem,8vw,3.4rem);font-weight:800;color:var(--ink);margin-bottom:14px}
+.contact .intro{max-width:44ch}
+form{margin-top:26px;display:grid;gap:16px;max-width:560px}
+label{display:grid;gap:6px;font-weight:700}
+input,textarea{font:400 1rem var(--text);padding:12px 14px;border:1.5px solid #6E7F7C;border-radius:var(--r-s);background:#fff;color:var(--ink);min-height:48px}
+textarea{min-height:120px}
+.note{font-size:.95rem;color:var(--ink-soft)}
+.done{display:none;padding:14px 16px;background:var(--ink);color:var(--paper);border-radius:var(--r-s)}
+.reach{margin-top:30px}
+.reach a{font-weight:700}
+footer{padding:36px 0 100px;border-top:1.5px solid var(--paper-2);font-size:.92rem;color:var(--ink-soft)}
+footer p{max-width:62ch}
+.thumb{position:fixed;left:12px;right:12px;bottom:12px;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--ink);color:var(--paper);border-radius:999px;padding:8px 8px 8px 20px;transition:transform .3s var(--ease),opacity .3s var(--ease)}
+.thumb span{font-weight:700;font-size:.95rem}
+.thumb.hide{transform:translateY(140%);opacity:0;visibility:hidden}
+@media (min-width:900px){.thumb{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="petal" d="M30 4C44 22 54 36 54 52a24 24 0 0 1-48 0C6 36 16 22 30 4z"/>
+  </defs>
+</svg>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <a class="mark" href="#main">HAIDEE SWALUE</a>
+  <a class="ask" href="#ask">Ask about a date</a>
+</header>
+
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <div class="petals" aria-hidden="true">
+        <svg viewBox="0 0 60 80"><use href="#petal" fill="var(--teal)"/></svg>
+        <svg viewBox="0 0 60 80"><use href="#petal" fill="var(--leaf)"/></svg>
+        <svg viewBox="0 0 60 80"><use href="#petal" fill="var(--sun)"/></svg>
+        <svg viewBox="0 0 60 80"><use href="#petal" fill="var(--marigold)"/></svg>
+      </div>
+      <h1 id="h1">Haidee Swalue <b>Wedding celebrant</b></h1>
+      <p class="tag">Fun, deep, luminous, quirky, classic, wonderful ceremonies with all the feels.</p>
+      <p class="where">Based in Port Willunga and happy to travel all around South Australia.</p>
+      <a class="btn" href="#ask">Ask about your date</a>
+    </div>
+    <div class="hero-photo">
+      <img src="img/laugh.jpg" width="932" height="700" alt="Haidee in a rust dress laughing with a couple wearing marigold garlands" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<section class="words dark" aria-label="About Haidee">
+  <div class="wrap">
+    <p class="big">I have always been infatuated by the magic of connection between people, and the energy around <em>two people in love.</em></p>
+    <p class="small">I'm quite excitable and love a good laugh. I also take my legal obligations as a celebrant seriously, and handle all of your paperwork with great care.</p>
+  </div>
+</section>
+
+<section class="steps-sec" aria-labelledby="steps-h">
+  <div class="wrap">
+    <h2 id="steps-h">Every step, every word, even every breath.</h2>
+    <p class="intro">People often tell me I make them feel calm, happy and confident. That's how I want you feeling on the day.</p>
+    <div class="board" id="board">
+      <div class="stage" aria-hidden="true">
+        <div class="stage-in">
+          <div class="frame">
+            <img class="on" src="img/portrait.jpg" alt="" data-i="0">
+            <img src="img/sign.jpg" alt="" data-i="1" loading="lazy">
+            <img src="img/bw.jpg" alt="" data-i="2" loading="lazy">
+            <img src="img/laugh.jpg" alt="" data-i="3" loading="lazy">
+          </div>
+          <div class="crown" id="crown">
+            <svg viewBox="0 0 60 80"><use class="fill" href="#petal" fill="var(--teal)"/><use class="edge" href="#petal"/></svg>
+            <svg viewBox="0 0 60 80"><use class="fill" href="#petal" fill="var(--leaf)"/><use class="edge" href="#petal"/></svg>
+            <svg viewBox="0 0 60 80"><use class="fill" href="#petal" fill="var(--sun)"/><use class="edge" href="#petal"/></svg>
+            <svg viewBox="0 0 60 80"><use class="fill" href="#petal" fill="var(--marigold)"/><use class="edge" href="#petal"/></svg>
+          </div>
+        </div>
+        <p class="cap" id="cap">Your story</p>
+      </div>
+      <div class="steps">
+        <article class="step on" data-cap="Your story">
+          <svg class="pet" viewBox="0 0 60 80" aria-hidden="true"><use href="#petal" fill="var(--teal)"/></svg>
+          <img src="img/portrait.jpg" width="1000" height="667" alt="Haidee in a green dress beside a tree and blue agapanthus" loading="lazy">
+          <h3>Your story</h3>
+          <q>I will reflect your individual love story and personalities through the script I create.</q>
+        </article>
+        <article class="step" data-cap="The paperwork">
+          <svg class="pet" viewBox="0 0 60 80" aria-hidden="true"><use href="#petal" fill="var(--leaf)"/></svg>
+          <img src="img/sign.jpg" width="1000" height="667" alt="A groom signing the marriage certificate on a wooden table" loading="lazy">
+          <h3>The paperwork</h3>
+          <q>I take my legal obligations as a Celebrant seriously and will handle all of your legal documentation with great care.</q>
+        </article>
+        <article class="step" data-cap="On the day">
+          <svg class="pet" viewBox="0 0 60 80" aria-hidden="true"><use href="#petal" fill="var(--sun)"/></svg>
+          <img src="img/bw.jpg" width="442" height="615" alt="Haidee smiling with her ceremony folder as a couple stand before her, in black and white" loading="lazy">
+          <h3>On the day</h3>
+          <q>Guiding you through every step, word (even breath if need be) at your ceremony.</q>
+        </article>
+        <article class="step" data-cap="Then you glow">
+          <svg class="pet" viewBox="0 0 60 80" aria-hidden="true"><use href="#petal" fill="var(--marigold)"/></svg>
+          <img src="img/laugh.jpg" width="932" height="700" alt="Haidee laughing beside a couple in marigold garlands" loading="lazy">
+          <h3>Then you glow</h3>
+          <q>I will hold you up in calm confidence, while you glow in your luminous love and effortlessly say the things you need and want to say.</q><!-- slop-ok: her own words -->
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="her" aria-labelledby="her-h">
+  <div class="wrap">
+    <div>
+      <h2 id="her-h">I'm Haidee, and I love my job.</h2>
+      <p>I'm a relaxed and caring person who loves to have fun, connect with new people and celebrate the good things in life. I'd be honoured to be your celebrant.</p>
+    </div>
+    <figure>
+      <img class="logo" src="img/logo.jpg" width="460" height="285" alt="Haidee Swalue Wedding Celebrant logo: watercolour petals over two joined hands" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section class="contact" id="ask" aria-labelledby="ask-h">
+  <div class="wrap">
+    <h2 id="ask-h">Ask about your date.</h2>
+    <p class="intro">I very much look forward to hearing from you and beginning this journey together.</p>
+    <form id="f" novalidate>
+      <label>Your names<input name="names" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Wedding date, or the month you're thinking of<input name="date"></label>
+      <label>Where in South Australia?<input name="where"></label>
+      <label>Tell me about you two<textarea name="msg"></textarea></label>
+      <p class="note">This is a preview, so the form doesn't send anything yet.</p>
+      <button class="btn" type="submit">Send my enquiry</button>
+      <p class="done" id="done" role="status" data-ok="Thanks. In the finished site this goes straight to Haidee. For now, call or message her."></p>
+    </form>
+    <p class="reach">Phone <a href="tel:0413217407">0413 217 407</a><br>Instagram <a href="https://www.instagram.com/haidee_the_celebrant" rel="noopener">@haidee_the_celebrant</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Big love and happy days. Haidee Swalue, certified marriage celebrant, Port Willunga, South Australia.</p>
+    <p>A free preview made by Lampbound Studio from Haidee's public profile and photos. Photographers to be credited.</p>
+  </div>
+</footer>
+
+<div class="thumb" id="thumb"><span>Haidee Swalue</span><a class="btn" href="#ask">Ask about a date</a></div>
+
+<script>
+(function(){
+  var rm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var steps = Array.prototype.slice.call(document.querySelectorAll('.step'));
+  var imgs = Array.prototype.slice.call(document.querySelectorAll('.frame img'));
+  var petals = Array.prototype.slice.call(document.querySelectorAll('#crown svg'));
+  var cap = document.getElementById('cap'), stage = document.querySelector('.stage');
+  var sec = document.querySelector('.steps-sec'), thumb = document.getElementById('thumb');
+  var active = -1, ticking = false;
+  function canRun(){ return !rm.matches && window.innerHeight >= 520; }
+  function setLive(){ document.documentElement.classList.toggle('live', canRun()); active = -1; update(); }
+  function setStep(i){
+    if(i === active) return; active = i;
+    steps.forEach(function(s,k){ s.classList.toggle('on', k === i); });
+    imgs.forEach(function(m,k){ m.classList.toggle('on', k === i); });
+    petals.forEach(function(p,k){ p.classList.toggle('lit', k <= i); });
+    cap.textContent = steps[i].getAttribute('data-cap');
+  }
+  function update(){
+    ticking = false;
+    var live = document.documentElement.classList.contains('live');
+    var vh = window.innerHeight, r = sec.getBoundingClientRect();
+    var ask = document.getElementById('ask').getBoundingClientRect();
+    thumb.classList.toggle('hide', (live && r.top < vh*0.5 && r.bottom > vh*0.5) || ask.top < vh*0.9);
+    if(!live) return;
+    var line = window.innerWidth >= 900 ? vh*0.55 : stage.getBoundingClientRect().bottom + 16;
+    var i = 0;
+    steps.forEach(function(s,k){ if(s.getBoundingClientRect().top < line) i = k; });
+    setStep(i);
+  }
+  window.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }, {passive:true});
+  window.addEventListener('resize', setLive);
+  if(rm.addEventListener) rm.addEventListener('change', setLive); else if(rm.addListener) rm.addListener(setLive);
+  setLive();
+  document.getElementById('f').addEventListener('submit', function(e){ e.preventDefault();
+    var f = e.target, bad = null;
+    if(!f.names.value.trim()) bad = f.names; else if(!f.email.checkValidity() || !f.email.value.trim()) bad = f.email;
+    var d = document.getElementById('done');
+    if(bad){ d.textContent = bad === f.names ? 'Please add your names.' : 'Please add an email address so I can reply.'; d.style.display = 'block'; bad.setAttribute('aria-invalid','true'); bad.focus(); return; }
+    f.names.removeAttribute('aria-invalid'); f.email.removeAttribute('aria-invalid');
+    d.textContent = d.getAttribute('data-ok'); d.style.display = 'block'; });
+})();
+</script>
+</body>
+</html>
