@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Emma Manthorpe | Marriage celebrant (preview)</title>
+<meta name="description" content="A preview site for Emma Manthorpe, marriage celebrant, @emmamanthorpe_celebrant.">
+<meta property="og:title" content="Emma Manthorpe, marriage celebrant, a preview">
+<meta property="og:description" content="Emma Manthorpe, marriage celebrant, as a one-page site.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/emmamanthorpe/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f3a42'/%3E%3Cpath d='M6 8l20-2 2 20-22 2z' fill='%23e4ddcc'/%3E%3Cpath d='M10 20c3-4 5 2 8-2s3 2 5 0' fill='none' stroke='%233b372f' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* Tokens from Bec and Isaac's day at Coles Point, on the Eyre Peninsula.
+   Teal: the Southern Ocean off the property. Limestone: the signing rock Bec's dad cut from the property.
+   Chisel: the shadow inside a cut letter. Lichen: the orange lichen on coastal rock. Saltbush: the grey-green scrub.
+   Cinzel is inscriptional capitals, the lettering of things cut in stone. Public Sans reads cleanly on a phone. */
+:root{
+  --sea:#0f3a42; --sea-2:#14474f; --stone:#e4ddcc; --stone-soft:#b7b6a6; --chisel:#3b372f;
+  --lichen:#e8a24c; --salt:#8fa39a;
+  --display:"Cinzel", "Trajan Pro", Georgia, serif; --text:"Public Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--sea);color:var(--stone);font:400 1.0625rem/1.6 var(--text)}
+a{color:var(--lichen)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--lichen);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--stone);color:var(--chisel);padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--stone);color:var(--chisel);font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:var(--chisel)}
+.note a:focus-visible{outline-color:var(--chisel)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem}
+.word{font:700 1rem/1 var(--display);letter-spacing:.06em;color:var(--stone);text-decoration:none}
+.top nav a{font-weight:600;font-size:.95rem;text-decoration:none;padding:.7rem .2rem;display:inline-block}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;text-wrap:balance}
+p{text-wrap:pretty}
+.hero{padding:.75rem 1.25rem 0}
+.hero h1{font-size:clamp(2.5rem,12.5vw,5.6rem);font-weight:700;letter-spacing:.01em}
+.hero .role{font:500 clamp(1.05rem,4.6vw,1.5rem)/1.2 var(--display);color:var(--lichen);margin-top:.4rem;letter-spacing:.04em}
+.hero .lede{margin-top:1.1rem;max-width:36ch;font-size:1.1rem}
+.btn{display:inline-block;margin-top:1.4rem;background:var(--lichen);color:#1d1408;font-weight:600;text-decoration:none;padding:.9rem 1.4rem;border-radius:3px;min-height:44px}
+.btn:hover{background:#f0b062}
+.coast{display:block;width:calc(100% + 2.5rem);margin:2.2rem -1.25rem 0;height:auto}
+.coast-cap{font-size:.82rem;color:var(--stone-soft);padding:.5rem 0 2.5rem}
+
+/* Signature moment: signed on the rock. A slab of the property's limestone takes three cut lines as
+   you scroll: what was said in private, what was said out loud, and the signature. */
+.rock{position:relative;height:200vh;height:200svh;background:var(--sea-2)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem 1rem calc(1rem + env(safe-area-inset-bottom));overflow:hidden}
+.stage h2{font-size:clamp(1.8rem,8vw,2.8rem);width:min(90vw,440px)}
+.slab{height:min(44svh,440px);aspect-ratio:300/330;margin-top:1rem}
+.slab svg{width:100%;height:calc(100% - 1.6em);display:block}
+.steps{list-style:none;padding:0;width:min(90vw,440px);margin-top:1rem;min-height:7.5em;position:relative}
+.steps li{position:absolute;inset:0 0 auto 0;opacity:0;transition:opacity .3s ease-out}
+.steps li.on{opacity:1}
+.steps b{display:block;font:500 1.25rem/1.2 var(--display);color:var(--lichen)}
+.steps span{display:block;font-size:.98rem;margin-top:.3rem}
+.slab-cap{font-size:.78rem;color:var(--stone-soft);text-align:center;margin-top:.4rem}
+.no-motion .rock{height:auto}
+.no-motion .stage{position:static;height:auto;padding:3rem 1rem}
+.no-motion .steps{min-height:0}
+.no-motion .steps li{position:static;opacity:1;margin-top:1rem}
+
+section.body{padding:3.5rem 1.25rem;max-width:48rem}
+section.body h2{font-size:clamp(1.9rem,8vw,3rem)}
+section.body p{margin-top:1rem}
+.things{list-style:none;padding:0;margin-top:1.6rem;display:grid;gap:0}
+.things li{padding:1rem 0;border-top:1px solid rgba(228,221,204,.25);display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;align-items:baseline}
+.things li b{font:700 .95rem/1.2 var(--display);color:var(--lichen);letter-spacing:.04em}
+blockquote{margin-top:2rem;font:500 clamp(1.4rem,6vw,2rem)/1.25 var(--display);color:var(--stone)}
+blockquote cite{display:block;font:400 .85rem/1.4 var(--text);color:var(--stone-soft);margin-top:.7rem;font-style:normal}
+.check{background:#fff3c4;color:#3d3000;border:1px dashed #8a6d00;padding:.15rem .4rem;font-size:.9rem}
+.photos{margin-top:1.6rem;border:2px dashed var(--salt);padding:1.2rem;color:var(--stone)}
+.split{border-top:1px solid rgba(228,221,204,.25)}
+form{margin-top:1.5rem;display:grid;gap:1rem}
+label{font-weight:600;display:block;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid var(--stone-soft);border-radius:3px;background:var(--sea-2);color:var(--stone)}
+textarea{min-height:7rem}
+button{font:inherit;font-weight:600;background:var(--lichen);color:#1d1408;border:0;border-radius:3px;padding:.9rem 1.4rem;min-height:48px;cursor:pointer}
+button:hover{background:#f0b062}
+.formmsg{font-size:.95rem;min-height:1.5em}
+footer{padding:2rem 1.25rem 6rem;border-top:1px solid rgba(228,221,204,.25);font-size:.9rem;color:var(--stone-soft)}
+footer p+p{margin-top:.5rem}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(15,58,66,.97);border-top:1px solid rgba(228,221,204,.3);z-index:10;transition:transform .25s ease}
+.bar.away{transform:translateY(110%)}
+.bar a{background:var(--lichen);color:#1d1408;text-decoration:none;font-weight:600;padding:.8rem 1.4rem;border-radius:3px;min-height:44px;width:100%;max-width:26rem;text-align:center}
+@media (min-width:900px){
+  .hero{padding:2rem 4rem 0;display:grid;grid-template-columns:1fr 1fr;gap:0 3rem;align-items:end}
+  .hero .coast{grid-column:1/-1;width:calc(100% + 8rem);margin:3rem -4rem 0}
+  .coast-cap{grid-column:1/-1}
+  .stage{flex-direction:row;gap:5rem}
+  .stage .copy{width:26rem}
+  .stage h2,.steps{width:auto}
+  .slab{height:min(70svh,560px)}
+  section.body{padding:5rem 4rem}
+  .bar{display:none}
+  footer{padding:2rem 4rem}
+}
+@media (max-height:700px) and (orientation:portrait){.slab{height:36svh}.steps span{font-size:.9rem}}
+@media (max-height:520px) and (orientation:landscape){
+  .rock{height:auto}.stage{position:static;height:auto;padding:2rem 1rem}
+  .slab{height:280px}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}
+  .bar{display:none}
+}
+@media (prefers-reduced-motion:reduce){.rock{height:auto}.stage{position:static;height:auto}.steps li{transition:none}}
+</style>
+<noscript><style>.rock{height:auto}.stage{position:static;height:auto}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from public pages. It isn't Emma's live site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main">Emma Manthorpe</a>
+  <nav aria-label="Page"><a href="#enquire">Enquire</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero">
+    <div>
+      <h1>Emma Manthorpe</h1>
+      <p class="role">Marriage celebrant</p>
+    </div>
+    <div>
+      <p class="lede">Emma was the celebrant for Bec and Isaac's coastal wedding at Mount Greenly Lodge, Coles Point, on Bec's parents' land between a surf beach and Mount Greenly, on South Australia's Eyre Peninsula. <span class="check">Emma to confirm: where Emma is based and travels</span></p>
+      <a class="btn" href="#enquire">Ask Emma about your date</a>
+    </div>
+    <svg class="coast" viewBox="0 0 400 120" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A drawing of the coast at Coles Point: a hill standing for Mount Greenly, the beach and the surf">
+      <path d="M0 78 C40 70 70 60 110 46 C140 34 160 22 184 20 C206 18 226 34 250 48 C280 64 330 70 400 72 L400 120 L0 120Z" fill="#8fa39a" opacity=".55"/>
+      <path d="M0 88 C80 84 160 90 240 86 C300 83 350 84 400 86 L400 120 L0 120Z" fill="#e4ddcc" opacity=".9"/>
+      <path d="M0 98 C60 94 120 100 200 96 C270 93 330 97 400 95 L400 120 L0 120Z" fill="#0f3a42"/>
+      <path d="M8 104 q10 -4 20 0 t20 0 M70 108 q10 -4 20 0 t20 0 M150 103 q10 -4 20 0 t20 0 M232 107 q10 -4 20 0 t20 0 M310 104 q10 -4 20 0 t20 0" fill="none" stroke="#e4ddcc" stroke-width="1.2" opacity=".7"/>
+    </svg>
+    <p class="coast-cap">A sketch of the coast at Coles Point. <span class="check">Emma to add: photos from Emma's ceremonies</span></p>
+  </section>
+
+  <section class="rock" aria-label="Bec and Isaac's ceremony in three steps, cut into a limestone signing rock">
+    <div class="stage">
+      <div class="copy">
+        <h2>Signed on the rock</h2>
+        <ol class="steps">
+          <li class="on"><b>Just the two of them</b><span>Before the ceremony, Bec and Isaac had a private first look and swapped personal vows.</span></li>
+          <li><b>In front of everyone</b><span>The ceremony itself, on Bec's parents' land, with the surf beach on one side and Mount Greenly on the other.</span></li>
+          <li><b>The signatures</b><span>They signed on a rock Bec's dad cut and polished from the property's own limestone.</span></li>
+        </ol>
+      </div>
+      <div class="slab">
+        <svg viewBox="0 0 300 330" aria-hidden="true">
+          <defs>
+            <filter id="grain" x="0" y="0" width="100%" height="100%">
+              <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" result="n"/>
+              <feColorMatrix in="n" type="matrix" values="0 0 0 0 .23  0 0 0 0 .21  0 0 0 0 .18  0 0 0 .32 0"/>
+            </filter>
+            <clipPath id="slabclip"><path id="slabshape" d="M40 46 C80 22 170 18 236 26 C270 30 286 58 284 110 C282 170 292 230 276 282 C262 312 200 318 120 314 C60 312 24 300 20 250 C16 190 16 120 22 80 C24 60 30 52 40 46Z"/></clipPath>
+            <clipPath id="c1"><rect id="r1" x="0" y="70" width="300" height="50"/></clipPath>
+            <clipPath id="c2"><rect id="r2" x="0" y="130" width="300" height="50"/></clipPath>
+            <clipPath id="c3"><rect id="r3" x="0" y="190" width="300" height="110"/></clipPath>
+          </defs>
+          <path d="M40 46 C80 22 170 18 236 26 C270 30 286 58 284 110 C282 170 292 230 276 282 C262 312 200 318 120 314 C60 312 24 300 20 250 C16 190 16 120 22 80 C24 60 30 52 40 46Z" fill="#9d9580" transform="translate(7 11)"/>
+          <use href="#slabshape" fill="#e4ddcc"/>
+          <rect width="300" height="330" filter="url(#grain)" clip-path="url(#slabclip)"/>
+          <path d="M58 62 C120 52 200 50 252 60" stroke="#3b372f" stroke-width=".6" fill="none" opacity=".3"/><path d="M236 286 C250 270 262 262 270 240" stroke="#3b372f" stroke-width=".6" fill="none" opacity=".3"/>
+          <g font-family="Cinzel, Georgia, serif" font-weight="700" font-size="21" text-anchor="middle" letter-spacing="2">
+            <g clip-path="url(#c1)"><text x="151" y="111" fill="#fbf8f0">SAID IN PRIVATE</text><text x="150" y="110" fill="#3b372f">SAID IN PRIVATE</text></g>
+            <g clip-path="url(#c2)"><text x="151" y="171" fill="#fbf8f0">SAID OUT LOUD</text><text x="150" y="170" fill="#3b372f">SAID OUT LOUD</text></g>
+            <g clip-path="url(#c3)">
+              <path d="M62 236 c14 -24 22 -18 18 2 c-3 14 8 10 16 -6 c6 -10 12 -4 10 6 c-2 10 10 6 18 -8 c8 -12 14 -2 12 6 c-1 8 10 6 20 -2 c12 -10 30 -6 70 -4" fill="none" stroke="#fbf8f0" stroke-width="3" stroke-linecap="round" transform="translate(1 1)"/>
+              <path d="M62 236 c14 -24 22 -18 18 2 c-3 14 8 10 16 -6 c6 -10 12 -4 10 6 c-2 10 10 6 18 -8 c8 -12 14 -2 12 6 c-1 8 10 6 20 -2 c12 -10 30 -6 70 -4" fill="none" stroke="#3b372f" stroke-width="3" stroke-linecap="round"/>
+              <text x="150" y="282" font-size="15" letter-spacing="3" fill="#3b372f">SIGNED HERE</text>
+            </g>
+          </g>
+          <circle id="chip" cx="40" cy="100" r="4" fill="#e8a24c" opacity="0"/>
+        </svg>
+        <p class="slab-cap">Drawn for this page, not the real rock.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="body">
+    <h2>Little details, each with its own story</h2>
+    <p>Bec and Isaac planned a vintage-inspired coastal wedding and kept the styling light. In Bec's words, "the natural beauty of the location spoke for itself."</p>
+    <ul class="things">
+      <li><b>The rock</b><span>Cut and polished by Bec's dad, from limestone on the property.</span></li>
+      <li><b>The flowers</b><span>Bec's nanna spent twelve months growing them for the reception. Isaac's nanna gave orchids for the bar.</span></li>
+      <li><b>The knife</b><span>The same one used to cut the cake at Isaac's parents' and grandparents' weddings.</span></li>
+      <li><b>The table</b><span>Vintage silverware and glasses Bec collected for most of a year from op shops and garage sales.</span></li>
+      <li><b>The food</b><span>Oysters, prawns and abalone grown or caught on the Eyre Peninsula, then wood-fired pizza.</span></li>
+    </ul>
+    <p class="photos"><span class="check">Emma to add: photos</span> Bec and Isaac's photos are by Madelaine Edmonds Photography, featured in Together Journal. With everyone's yes, a few of them would go here.</p>
+  </section>
+
+  <section class="body split">
+    <h2>Your ceremony</h2>
+    <p>What Emma offers, what's included and where Emma travels go here, in Emma's own words. <span class="check">Emma to fill in: ceremonies and inclusions</span></p>
+    <p>Until then, you can reach Emma on Instagram, <a href="https://www.instagram.com/emmamanthorpe_celebrant/" rel="noopener">@emmamanthorpe_celebrant</a>.</p>
+  </section>
+
+  <section class="body split" id="enquire">
+    <h2>Ask Emma about your date</h2>
+    <p>This is a preview, so this form doesn't send anything yet.</p>
+    <form id="f" novalidate>
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name" required></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="d">Wedding date and place</label><input id="d" name="date"></div>
+      <div><label for="m">Tell Emma about the two of you</label><textarea id="m" name="message"></textarea></div>
+      <button type="button">Send to Emma (preview, sends nothing)</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Emma Manthorpe, marriage celebrant. Instagram <a href="https://www.instagram.com/emmamanthorpe_celebrant/" rel="noopener">@emmamanthorpe_celebrant</a>.</p>
+  <p>Preview by Lampbound Studio. Not indexed by search engines.</p>
+</footer>
+<div class="bar"><a href="#enquire">Ask Emma about your date</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.querySelector('button').addEventListener('click',function(){f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+  f.addEventListener('submit',function(ev){ev.preventDefault();});
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),land=window.matchMedia('(max-height:520px) and (orientation:landscape)');
+  var bar=document.querySelector('.bar'),sec=document.querySelector('.rock'),stage=sec.querySelector('.stage');
+  var steps=sec.querySelectorAll('.steps li'),rs=[document.getElementById('r1'),document.getElementById('r2'),document.getElementById('r3')],chip=document.getElementById('chip');
+  var ys=[100,160,232],cur=-1,ticking=false;
+  function clamp(v){return v<0?0:v>1?1:v}
+  function setStep(i){if(i===cur)return;cur=i;for(var k=0;k<3;k++)steps[k].classList.toggle('on',k===i);}
+  function cut(t){
+    /* t 0..3: each whole unit is one line fully cut, left to right */
+    var active=-1;
+    for(var k=0;k<3;k++){var v=clamp(t-k);rs[k].setAttribute('width',(300*v).toFixed(1));if(v>0&&v<1)active=k;}
+    if(active<0){chip.setAttribute('opacity','0');return;}
+    chip.setAttribute('opacity','1');chip.setAttribute('cx',(300*clamp(t-active)).toFixed(1));chip.setAttribute('cy',ys[active]);
+  }
+  function mode(){
+    document.documentElement.classList.toggle('no-motion',rm.matches);
+    if(rm.matches){for(var k=0;k<3;k++)steps[k].classList.add('on');cur=-1;cut(3);}else{cur=-1;draw();}
+  }
+  if(rm.addEventListener)rm.addEventListener('change',mode);
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var away=r.top<vh*0.5&&r.bottom>vh*0.5&&!rm.matches&&!land.matches;bar.classList.toggle('away',away);bar.inert=away;
+    if(rm.matches||land.matches){cut(3);return;}
+    var h=sec.offsetHeight-stage.offsetHeight,p=clamp(-r.top/h);
+    var i=p<0.3?0:p<0.64?1:2;setStep(i);
+    /* each line is cut while its step is showing; earlier lines stay cut */
+    var t=i===0?clamp(p/0.26):i===1?1+clamp((p-0.3)/0.28):2+clamp((p-0.64)/0.3);
+    cut(t);
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',draw);
+  mode();
+})();
+</script>
+</body>
+</html>

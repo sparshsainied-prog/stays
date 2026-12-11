@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Let's Get Hitched with Nat Canavan | Marriage celebrant (preview)</title>
+<meta name="description" content="A preview site for Nat Canavan, marriage celebrant, @lets_gethitched.">
+<meta property="og:title" content="Let's Get Hitched with Nat Canavan, a preview">
+<meta property="og:description" content="Nat's ceremonies, as a one-page site.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/letsgethitched/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/letsgethitched/img/walk.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231c3328'/%3E%3Ccircle cx='16' cy='18' r='7' fill='none' stroke='%23e2452a' stroke-width='3'/%3E%3Cpath d='M10 4c6 5 6 5 12 0' fill='none' stroke='%23f5b5a8' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Tokens from Alora and Dean's lunch upstairs at Poodle.
+   Banquette green: Poodle's green leather seats. Brick: the painted white brick. Gerbera: the red gerberas.
+   Rust: Dean's suit. Cake: the pink heart cake. Bagel Fat One is chunky and a little silly, for a kitsch day
+   with disco balls; Atkinson Hyperlegible stays clear at phone sizes. */
+:root{
+  --green:#1c3328; --green-2:#24412f; --brick:#f3ede5; --brick-soft:#c9c2b5;
+  --gerbera:#e2452a; --gerbera-btn:#c4381f; --rust:#b5542a; --cake:#f5b5a8; --ink:#1c3328;
+  --display:"Bagel Fat One", "Arial Black", sans-serif; --text:"Atkinson Hyperlegible", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--green);color:var(--brick);font:400 1.0625rem/1.6 var(--text)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--cake)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--cake);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--brick);color:var(--ink);padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--cake);color:var(--ink);font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:var(--ink)}
+.note a:focus-visible{outline-color:var(--ink)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem}
+.word{font:400 1.15rem/1 var(--display);color:var(--brick);text-decoration:none}
+.top nav a{font-weight:700;font-size:.95rem;text-decoration:none;padding:.7rem .2rem;display:inline-block}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1;text-wrap:balance}
+p{text-wrap:pretty}
+.hero{padding:.25rem 1.25rem 3rem}
+.hero h1{font-size:clamp(3rem,15vw,6.2rem);color:var(--cake);letter-spacing:-.01em}
+.hero h1 span{display:block;color:var(--brick);font-size:.42em;margin-top:.5rem;letter-spacing:0}
+.hero .lede{margin-top:1.1rem;max-width:34ch;font-size:1.1rem}
+.hero figure{margin:1.6rem -1.25rem 0;position:relative}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%}
+figcaption{font-size:.82rem;color:var(--brick-soft);margin-top:.5rem;padding:0 1.25rem}
+.btn{display:inline-block;margin-top:1.4rem;background:var(--gerbera-btn);color:#fff;font-weight:700;text-decoration:none;padding:.9rem 1.4rem;border-radius:999px;min-height:44px}
+.btn:hover{background:#a92f19}
+
+/* Signature moment: tied first, then legal. Two strands, Dean's rust and the cake's pink, lie loose,
+   wind round each other as Cade ties them, and close into a knot as Nat does the legal bits. */
+.knot{position:relative;height:200vh;height:200svh;background:var(--green-2)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem 1rem calc(1rem + env(safe-area-inset-bottom));overflow:hidden}
+.stage h2{font-size:clamp(1.9rem,8.4vw,3rem);width:min(90vw,440px);color:var(--brick)}
+.rope{height:min(50svh,460px);aspect-ratio:240/380;margin-top:.6rem}
+.rope svg{width:100%;height:auto;overflow:visible}
+.rope path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.rope .a{stroke:var(--rust);stroke-width:9}
+.rope .b{stroke:var(--cake);stroke-width:9}
+.rope .shine{stroke:rgba(255,255,255,.28);stroke-width:2;stroke-dasharray:2 7}
+.steps{list-style:none;padding:0;width:min(90vw,440px);margin-top:1rem;min-height:8.5em;position:relative}
+.steps li{position:absolute;inset:0 0 auto 0;opacity:0;transition:opacity .3s ease-out}
+.steps li.on{opacity:1}
+.steps b{display:block;font:400 1.35rem/1.15 var(--display);color:var(--cake)}
+.steps span{display:block;font-size:.98rem;margin-top:.3rem}
+.no-motion .knot{height:auto}
+.no-motion .stage{position:static;height:auto;padding:3rem 1rem}
+.no-motion .steps{min-height:0}
+.no-motion .steps li{position:static;opacity:1;margin-top:1rem}
+
+section.body{padding:3.5rem 1.25rem;max-width:48rem}
+section.body h2{font-size:clamp(2rem,9vw,3.2rem);color:var(--cake)}
+section.body p{margin-top:1rem}
+blockquote{margin-top:1.6rem;font:400 clamp(1.5rem,6.4vw,2.2rem)/1.15 var(--display);color:var(--brick)}
+blockquote cite{display:block;font:400 .85rem/1.4 var(--text);color:var(--brick-soft);margin-top:.7rem;font-style:normal}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:1.8rem -1.25rem 0}
+.pair img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.pair img.lift{margin-top:2.5rem}
+.wide{margin:1.8rem -1.25rem 0}
+.wide img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.credit{font-size:.85rem;color:var(--brick-soft)}
+.check{background:#fff3c4;color:#3d3000;border:1px dashed #8a6d00;padding:.15rem .4rem;font-size:.9rem}
+.split{border-top:3px dotted rgba(245,181,168,.5)}
+form{margin-top:1.5rem;display:grid;gap:1rem}
+label{font-weight:700;display:block;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid var(--brick-soft);border-radius:6px;background:var(--green-2);color:var(--brick)}
+textarea{min-height:7rem}
+button{font:inherit;font-weight:700;background:var(--gerbera-btn);color:#fff;border:0;border-radius:999px;padding:.9rem 1.4rem;min-height:48px;cursor:pointer}
+button:hover{background:#a92f19}
+.formmsg{font-size:.95rem;min-height:1.5em}
+footer{padding:2rem 1.25rem 6rem;border-top:3px dotted rgba(245,181,168,.5);font-size:.9rem;color:var(--brick-soft)}
+footer p+p{margin-top:.5rem}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(28,51,40,.97);border-top:1px solid rgba(245,181,168,.4);z-index:10;transition:transform .25s ease}
+.bar.away{transform:translateY(110%)}
+.bar a{background:var(--gerbera-btn);color:#fff;text-decoration:none;font-weight:700;padding:.8rem 1.4rem;border-radius:999px;min-height:44px;width:100%;max-width:26rem;text-align:center}
+@media (min-width:900px){
+  .hero{display:grid;grid-template-columns:7fr 5fr;gap:3rem;align-items:center;padding:2rem 4rem 5rem}
+  .hero figure{margin:0}
+  .hero figure img{aspect-ratio:4/5}
+  figcaption{padding:0}
+  .stage{flex-direction:row-reverse;gap:5rem}
+  .stage .copy{width:26rem}
+  .stage h2,.steps{width:auto}
+  .rope{height:min(76svh,620px)}
+  section.body{padding:5rem 4rem}
+  .pair,.wide{margin:2rem 0 0}
+  .bar{display:none}
+  footer{padding:2rem 4rem}
+}
+@media (max-height:640px) and (orientation:portrait){.rope{height:34svh}.stage h2{font-size:1.7rem}}
+@media (max-height:700px) and (orientation:portrait){.rope{height:40svh}.steps span{font-size:.9rem}}
+@media (max-height:520px) and (orientation:landscape){
+  .knot{height:auto}.stage{position:static;height:auto;padding:2rem 1rem}
+  .rope{height:300px}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}
+  .bar{display:none}
+}
+@media (prefers-reduced-motion:reduce){.knot{height:auto}.stage{position:static;height:auto}.steps li{transition:none}}
+</style>
+<noscript><style>.knot{height:auto}.stage{position:static;height:auto}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from public pages. It isn't Nat's live site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main">Let's Get Hitched</a>
+  <nav aria-label="Page"><a href="#enquire">Enquire</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero">
+    <div>
+      <h1>Let's get hitched <span>with Nat Canavan, marriage celebrant</span></h1>
+      <p class="lede">Nat was the celebrant for Alora and Dean, two high-school teachers who threw a kitsch, sunset-coloured DIY lunch wedding at Poodle in Fitzroy, the place they had their first proper date. <span class="check">Nat to confirm: where Nat marries couples</span></p>
+      <a class="btn" href="#enquire">Ask Nat about your date</a>
+    </div>
+    <figure>
+      <img src="img/walk.jpg" width="933" height="1400" alt="Alora in a white ruffled dress and Dean in a rust suit walk hand in hand down a garden path, Alora holding red and peach flowers" fetchpriority="high">
+      <figcaption>Alora and Dean, Melbourne. Photo: LiamXQuinn.</figcaption>
+    </figure>
+  </section>
+
+  <section class="knot" aria-label="Alora and Dean's handfasting in three steps, with a drawing of two strands tying into a knot">
+    <div class="stage">
+      <div class="copy">
+        <h2>Tied first, then legal</h2>
+        <ol class="steps">
+          <li class="on"><b>A rope, not a ring</b><span>Dean proposed with a handfasting rope, over a fancy dinner at home. Alora already had her rings. She'd bought them about two years before they were a couple.</span></li>
+          <li><b>Cade ties the knot</b><span>Alora's brother did the handfasting. He cried, forgot the speech he'd learned by heart, and the whole room laughed and cried with him.</span></li>
+          <li><b>Then Nat does the legal bits</b><span>Straight after the knot, Nat made it official. Both of their vows mentioned Hackers, the 1995 film they say is, in fact, terrible.</span></li>
+        </ol>
+      </div>
+      <div class="rope">
+        <svg viewBox="40 0 240 380" aria-hidden="true">
+          <path class="a" id="sa" d="M238.0 8.0 L230.4 11.1 L223.2 14.2 L216.4 17.3 L209.9 20.4 L203.9 23.5 L198.2 26.6 L193.0 29.7 L188.1 32.8 L183.6 35.9 L179.5 39.0 L175.8 42.1 L172.5 45.2 L169.6 48.3 L167.0 51.4 L164.9 54.5 L163.1 57.6 L161.8 60.7 L160.8 63.8 L160.2 66.9 L160.0 70.0 L163.9 72.5 L167.8 75.0 L171.5 77.5 L175.0 80.0 L178.3 82.5 L181.2 85.0 L183.8 87.5 L186.0 90.0 L187.7 92.5 L189.0 95.0 L189.7 97.5 L190.0 100.0 L189.7 102.5 L189.0 105.0 L187.7 107.5 L186.0 110.0 L183.8 112.5 L181.2 115.0 L178.3 117.5 L175.0 120.0 L171.5 122.5 L167.8 125.0 L163.9 127.5 L160.0 130.0 L156.1 132.5 L152.2 135.0 L148.5 137.5 L145.0 140.0 L141.7 142.5 L138.8 145.0 L136.2 147.5 L134.0 150.0 L132.3 152.5 L131.0 155.0 L130.3 157.5 L130.0 160.0 L130.3 162.5 L131.0 165.0 L132.3 167.5 L134.0 170.0 L136.2 172.5 L138.8 175.0 L141.7 177.5 L145.0 180.0 L148.5 182.5 L152.2 185.0 L156.1 187.5 L160.0 190.0 L163.9 192.5 L167.8 195.0 L171.5 197.5 L175.0 200.0 L178.3 202.5 L181.2 205.0 L183.8 207.5 L186.0 210.0 L187.7 212.5 L189.0 215.0 L189.7 217.5 L190.0 220.0 L189.2 229.1 L192.6 232.4 L195.6 236.1 L198.1 240.0 L200.2 244.2 L201.9 248.6 L203.1 253.1 L203.8 257.8 L204.0 262.5 L203.7 267.2 L202.9 271.8 L201.6 276.3 L199.8 280.7 L197.6 284.8 L195.0 288.7 L191.9 292.3 L188.5 295.5 L184.8 298.3 L180.8 300.8 L176.5 302.8 L172.1 304.3 L167.5 305.4 L162.8 305.9 L158.1 306.0 L153.5 305.5 L148.9 304.6 L144.4 303.1 L140.1 301.2 L136.0 298.9 L132.2 296.1 L128.7 293.0 L125.6 289.5 L122.9 285.6 L120.6 281.6 L118.7 277.2 L117.3 272.8 L116.4 268.1 L116.0 263.5 L116.1 258.8 L116.7 254.1 L117.8 249.5 L119.4 245.1 L121.4 240.9 L123.9 236.9 L126.8 233.2 L130.0 229.8 L133.6 226.8 L137.5 224.2 L141.7 222.0 L146.1 220.3 L150.6 219.0 L155.2 218.3 L159.9 218.0 L164.6 218.2 L169.3 219.0 L173.8 220.2 L178.2 221.9 L182.3 224.1 L186.2 226.7 L189.9 229.7 L186.0 240.9 L182.2 249.2 L178.4 256.6 L174.6 263.6 L170.7 270.3 L166.9 276.6 L163.1 282.8 L159.2 288.8 L155.4 294.6 L151.6 300.3 L147.8 305.9 L143.9 311.4 L140.1 316.8 L136.3 322.2 L132.4 327.4 L128.6 332.6 L124.8 337.7 L121.0 342.7 L117.1 347.7 L113.3 352.7 L109.5 357.6 L105.7 362.4 L101.8 367.2 L98.0 372.0"/>
+          <path class="b" id="sb" d="M82.0 8.0 L89.6 11.1 L96.8 14.2 L103.6 17.3 L110.1 20.4 L116.1 23.5 L121.8 26.6 L127.0 29.7 L131.9 32.8 L136.4 35.9 L140.5 39.0 L144.2 42.1 L147.5 45.2 L150.4 48.3 L153.0 51.4 L155.1 54.5 L156.9 57.6 L158.2 60.7 L159.2 63.8 L159.8 66.9 L160.0 70.0 L156.1 72.5 L152.2 75.0 L148.5 77.5 L145.0 80.0 L141.7 82.5 L138.8 85.0 L136.2 87.5 L134.0 90.0 L132.3 92.5 L131.0 95.0 L130.3 97.5 L130.0 100.0 L130.3 102.5 L131.0 105.0 L132.3 107.5 L134.0 110.0 L136.2 112.5 L138.8 115.0 L141.7 117.5 L145.0 120.0 L148.5 122.5 L152.2 125.0 L156.1 127.5 L160.0 130.0 L163.9 132.5 L167.8 135.0 L171.5 137.5 L175.0 140.0 L178.3 142.5 L181.2 145.0 L183.8 147.5 L186.0 150.0 L187.7 152.5 L189.0 155.0 L189.7 157.5 L190.0 160.0 L189.7 162.5 L189.0 165.0 L187.7 167.5 L186.0 170.0 L183.8 172.5 L181.2 175.0 L178.3 177.5 L175.0 180.0 L171.5 182.5 L167.8 185.0 L163.9 187.5 L160.0 190.0 L156.1 192.5 L152.2 195.0 L148.5 197.5 L145.0 200.0 L141.7 202.5 L138.8 205.0 L136.2 207.5 L134.0 210.0 L132.3 212.5 L131.0 215.0 L130.3 217.5 L130.0 220.0 L137.4 236.6 L134.8 239.2 L132.5 242.0 L130.5 245.0 L128.9 248.2 L127.6 251.6 L126.7 255.2 L126.2 258.7 L126.0 262.4 L126.2 266.0 L126.9 269.6 L127.8 273.1 L129.2 276.4 L130.9 279.6 L133.0 282.6 L135.3 285.4 L138.0 287.9 L140.8 290.1 L143.9 292.0 L147.2 293.5 L150.7 294.7 L154.2 295.5 L157.8 295.9 L161.4 296.0 L165.0 295.6 L168.6 294.9 L172.1 293.8 L175.4 292.3 L178.5 290.5 L181.5 288.4 L184.1 285.9 L186.6 283.2 L188.7 280.3 L190.5 277.1 L191.9 273.8 L193.0 270.3 L193.7 266.7 L194.0 263.1 L193.9 259.5 L193.4 255.9 L192.6 252.4 L191.4 248.9 L189.8 245.7 L187.9 242.6 L185.7 239.7 L183.2 237.1 L180.4 234.8 L177.4 232.8 L174.1 231.1 L170.8 229.7 L167.3 228.8 L163.7 228.2 L160.1 228.0 L156.4 228.2 L152.9 228.8 L149.3 229.7 L146.0 231.0 L142.7 232.7 L139.7 234.7 L136.9 237.0 L140.5 247.6 L144.0 255.5 L147.6 262.6 L151.1 269.2 L154.6 275.5 L158.2 281.6 L161.7 287.4 L165.3 293.1 L168.8 298.6 L172.4 304.0 L175.9 309.3 L179.5 314.5 L183.0 319.7 L186.6 324.7 L190.1 329.7 L193.6 334.6 L197.2 339.5 L200.7 344.3 L204.3 349.0 L207.8 353.7 L211.4 358.3 L214.9 362.9 L218.5 367.5 L222.0 372.0"/>
+          <path class="shine" id="sh" d="M238.0 8.0 L230.4 11.1 L223.2 14.2 L216.4 17.3 L209.9 20.4 L203.9 23.5 L198.2 26.6 L193.0 29.7 L188.1 32.8 L183.6 35.9 L179.5 39.0 L175.8 42.1 L172.5 45.2 L169.6 48.3 L167.0 51.4 L164.9 54.5 L163.1 57.6 L161.8 60.7 L160.8 63.8 L160.2 66.9 L160.0 70.0 L163.9 72.5 L167.8 75.0 L171.5 77.5 L175.0 80.0 L178.3 82.5 L181.2 85.0 L183.8 87.5 L186.0 90.0 L187.7 92.5 L189.0 95.0 L189.7 97.5 L190.0 100.0 L189.7 102.5 L189.0 105.0 L187.7 107.5 L186.0 110.0 L183.8 112.5 L181.2 115.0 L178.3 117.5 L175.0 120.0 L171.5 122.5 L167.8 125.0 L163.9 127.5 L160.0 130.0 L156.1 132.5 L152.2 135.0 L148.5 137.5 L145.0 140.0 L141.7 142.5 L138.8 145.0 L136.2 147.5 L134.0 150.0 L132.3 152.5 L131.0 155.0 L130.3 157.5 L130.0 160.0 L130.3 162.5 L131.0 165.0 L132.3 167.5 L134.0 170.0 L136.2 172.5 L138.8 175.0 L141.7 177.5 L145.0 180.0 L148.5 182.5 L152.2 185.0 L156.1 187.5 L160.0 190.0 L163.9 192.5 L167.8 195.0 L171.5 197.5 L175.0 200.0 L178.3 202.5 L181.2 205.0 L183.8 207.5 L186.0 210.0 L187.7 212.5 L189.0 215.0 L189.7 217.5 L190.0 220.0 L189.2 229.1 L192.6 232.4 L195.6 236.1 L198.1 240.0 L200.2 244.2 L201.9 248.6 L203.1 253.1 L203.8 257.8 L204.0 262.5 L203.7 267.2 L202.9 271.8 L201.6 276.3 L199.8 280.7 L197.6 284.8 L195.0 288.7 L191.9 292.3 L188.5 295.5 L184.8 298.3 L180.8 300.8 L176.5 302.8 L172.1 304.3 L167.5 305.4 L162.8 305.9 L158.1 306.0 L153.5 305.5 L148.9 304.6 L144.4 303.1 L140.1 301.2 L136.0 298.9 L132.2 296.1 L128.7 293.0 L125.6 289.5 L122.9 285.6 L120.6 281.6 L118.7 277.2 L117.3 272.8 L116.4 268.1 L116.0 263.5 L116.1 258.8 L116.7 254.1 L117.8 249.5 L119.4 245.1 L121.4 240.9 L123.9 236.9 L126.8 233.2 L130.0 229.8 L133.6 226.8 L137.5 224.2 L141.7 222.0 L146.1 220.3 L150.6 219.0 L155.2 218.3 L159.9 218.0 L164.6 218.2 L169.3 219.0 L173.8 220.2 L178.2 221.9 L182.3 224.1 L186.2 226.7 L189.9 229.7 L186.0 240.9 L182.2 249.2 L178.4 256.6 L174.6 263.6 L170.7 270.3 L166.9 276.6 L163.1 282.8 L159.2 288.8 L155.4 294.6 L151.6 300.3 L147.8 305.9 L143.9 311.4 L140.1 316.8 L136.3 322.2 L132.4 327.4 L128.6 332.6 L124.8 337.7 L121.0 342.7 L117.1 347.7 L113.3 352.7 L109.5 357.6 L105.7 362.4 L101.8 367.2 L98.0 372.0"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="body">
+    <h2>Everyone laughed and cried</h2>
+    <p>Alora and Dean made as much of the day themselves as they could: their own flower arrangements, their own invitations, a dress found on eBay, and a lunch with not too many formalities.</p>
+    <blockquote>"Everyone laughed and cried. It was so beautiful."<cite>Alora and Dean, in Hello May's feature on their wedding</cite></blockquote>
+    <div class="pair">
+      <img src="img/arrive.jpg" width="933" height="1400" alt="Alora cheers with her mouth wide open as she comes through a doorway, Dean smiling behind her" loading="lazy">
+      <img class="lift" src="img/cake.jpg" width="800" height="1200" alt="A pink cake piped with red hearts on a cake stand, two small disco balls beside it" loading="lazy">
+    </div>
+    <p>Dean's kids, Ripley and Quinlan, wore matching pink. They'd written poems for after the ceremony, then decided the night before they were too shy to read them.</p>
+    <div class="wide"><img src="img/upstairs.jpg" width="1160" height="774" alt="A long table set with red gerberas and glassware along green leather banquettes under a gold Upstairs sign" loading="lazy"></div>
+    <div class="wide"><img src="img/toast.jpg" width="1160" height="774" alt="A guest holding champagne wipes her eye as she talks with Alora" loading="lazy"></div>
+    <p class="credit">Photos by LiamXQuinn, from Hello May's feature on Alora and Dean's wedding.</p>
+  </section>
+
+  <section class="body split">
+    <h2>Your ceremony</h2>
+    <p>What Nat offers, what's included and where Nat travels go here, in Nat's own words. <span class="check">Nat to fill in: ceremonies and inclusions</span></p>
+    <p><span class="check">Nat to add: photos from other ceremonies, and one of Nat</span></p>
+    <p>Until then, you can reach Nat on Instagram, <a href="https://www.instagram.com/lets_gethitched/" rel="noopener">@lets_gethitched</a>.</p>
+  </section>
+
+  <section class="body split" id="enquire">
+    <h2>Ask Nat about your date</h2>
+    <p>This is a preview, so this form doesn't send anything yet.</p>
+    <form id="f" novalidate>
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name" required></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="d">Wedding date and place</label><input id="d" name="date"></div>
+      <div><label for="m">Tell Nat about the two of you</label><textarea id="m" name="message"></textarea></div>
+      <button type="button">Send to Nat (preview, sends nothing)</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Nat Canavan, marriage celebrant. Instagram <a href="https://www.instagram.com/lets_gethitched/" rel="noopener">@lets_gethitched</a>.</p>
+  <p>Preview by Lampbound Studio. Not indexed by search engines.</p>
+</footer>
+<div class="bar"><a href="#enquire">Ask Nat about your date</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.querySelector('button').addEventListener('click',function(){f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+  f.addEventListener('submit',function(ev){ev.preventDefault();});
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),land=window.matchMedia('(max-height:520px) and (orientation:landscape)');
+  var bar=document.querySelector('.bar'),sec=document.querySelector('.knot'),stage=sec.querySelector('.stage');
+  var steps=sec.querySelectorAll('.steps li'),paths=[document.getElementById('sa'),document.getElementById('sb'),document.getElementById('sh')];
+  var lens=paths.map(function(p){return p.getTotalLength();});
+  paths.forEach(function(p,i){p.style.strokeDasharray=i===2?'':lens[i]+' '+lens[i];});
+  var cur=-1,ticking=false;
+  function clamp(v){return v<0?0:v>1?1:v}
+  function setStep(i){if(i===cur)return;cur=i;for(var k=0;k<3;k++)steps[k].classList.toggle('on',k===i);}
+  function drawRope(t){
+    /* 0: the two strands lie loose at the top; 1: wound and closed into the knot */
+    var s=.18+.82*t;
+    for(var i=0;i<2;i++)paths[i].style.strokeDashoffset=(lens[i]*(1-s)).toFixed(1);
+    paths[2].style.opacity=t>.98?1:0;
+  }
+  function mode(){
+    document.documentElement.classList.toggle('no-motion',rm.matches);
+    if(rm.matches){for(var k=0;k<3;k++)steps[k].classList.add('on');cur=-1;drawRope(1);bar.classList.remove('away');bar.inert=false;}else{cur=-1;draw();}
+  }
+  if(rm.addEventListener)rm.addEventListener('change',mode);
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var away=r.top<vh*0.5&&r.bottom>vh*0.5&&!rm.matches&&!land.matches;bar.classList.toggle('away',away);bar.inert=away;
+    if(rm.matches||land.matches){drawRope(1);return;}
+    var h=sec.offsetHeight-stage.offsetHeight,p=clamp(-r.top/h);
+    setStep(p<0.3?0:p<0.64?1:2);
+    drawRope(clamp((p-0.08)/0.84));
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',draw);
+  mode();
+})();
+</script>
+</body>
+</html>
