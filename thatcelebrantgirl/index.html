@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>That Celebrant Girl, Alysha, Perth celebrant (preview)</title>
+<meta name="description" content="A preview site for Alysha, That Celebrant Girl, marriage celebrant in Perth.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="That Celebrant Girl, a preview">
+<meta property="og:description" content="Alysha, marriage celebrant in Perth: from the questionnaire to the certificates.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/thatcelebrantgirl/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/thatcelebrantgirl/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%23f5ede2'/%3E%3Cpath d='M9 24c2-6 4-14 7-16s2 8 0 12 4-6 7-4' fill='none' stroke='%23411722' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='8' r='3' fill='%23e8682a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Figtree:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+/* Tokens from Alysha's own brand and photos.
+   Paper: the cream ground of her "that celebrant girl." logo (her choice, kept). Ink: the logo's burgundy lettering.
+   Orange: the dress she wears in her own ceremony photo. Rust: a darker orange for text and buttons.
+   Gaegu is the nearest free face to her hand-lettered logo; Figtree is a friendly, plain sans for reading on a phone. */
+:root{
+  --paper:#f5ede2; /* slop-ok: her logo ground */
+  --paper-2:#ebdfcf; --sheet:#fffaf3; --ink:#411722; --ink-soft:#6d4b50;
+  --orange:#e8682a; --rust:#a8400c; --line:#d9c6b0;
+  --hand:"Gaegu", "Comic Neue", cursive;
+  --text:"Figtree", system-ui, sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--text)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--rust)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:.6rem 1rem}
+.skip:focus{left:0;z-index:30}
+.note{background:var(--ink);color:var(--paper);font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:var(--paper)}
+.note a:focus-visible{outline-color:var(--paper)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:.8rem 1.25rem}
+.word{font:700 1.5rem/1 var(--hand);color:var(--ink);text-decoration:none}
+.top a.go{font-weight:600;font-size:.95rem;padding:.7rem .2rem;display:inline-block}
+h1,h2,h3{line-height:1.05;text-wrap:balance}
+h2{font:700 clamp(2.3rem,10vw,3.8rem)/1 var(--hand)}
+p{text-wrap:pretty}
+.btn{display:inline-block;background:var(--rust);color:#fff;font:600 1rem/1 var(--text);padding:1rem 1.4rem;border-radius:999px;text-decoration:none;border:0;cursor:pointer;min-height:48px}
+.btn:hover{background:#86320a}
+
+/* Hero */
+.hero{padding:.75rem 1.25rem 0}
+.hero h1{font:800 clamp(2.2rem,10vw,4.6rem)/1 var(--text);letter-spacing:-.02em}
+.hero h1 .h{display:block;font:700 .62em/1 var(--hand);color:var(--rust);letter-spacing:0;margin-bottom:.35rem}
+.hero .sub{margin-top:.8rem;font-weight:600}
+.hero blockquote{margin:1rem 0 1.4rem;font:400 1.5rem/1.15 var(--hand);max-width:22ch}
+.hero figure{margin:1.75rem -1.25rem 0;position:relative}
+.hero figure img{width:100%;max-height:80svh;object-fit:cover;object-position:50% 30%}
+figcaption,.cap{font-size:.82rem;color:var(--ink-soft);padding:.5rem 1.25rem 0}
+
+/* About */
+.about{padding:3.5rem 1.25rem 1rem;max-width:40rem}
+.about p+p{margin-top:.8rem}
+
+/* Signature moment: the paperwork stack */
+.papers{padding:3rem 1.25rem 2rem}
+.papers>header{max-width:34rem}
+.papers>header p{margin-top:.8rem}
+.stack{display:none}
+.steps{list-style:none;padding:0;margin-top:1.75rem;display:grid;gap:1.75rem}
+.step h3{font:800 1.3rem/1.1 var(--text)}
+.step h3 span{font:700 1.1rem/1 var(--hand);color:var(--rust);display:block;margin-bottom:.2rem}
+.step p{margin-top:.35rem;max-width:34ch}
+.drawn{font-size:.8rem;color:var(--ink-soft);margin-top:1rem}
+
+.papers.live .stack{display:block;position:sticky;top:0;z-index:2;background:var(--paper);margin:1rem -1.25rem 0;padding:.8rem 1.25rem .4rem}
+.desk{position:relative;height:40svh;max-height:340px;max-width:360px;margin:0 auto}
+.sheet{position:absolute;left:8%;right:8%;top:4%;bottom:4%;background:var(--sheet);border:1px solid var(--line);border-radius:2px;box-shadow:0 2px 0 rgba(65,23,34,.06),0 10px 24px -14px rgba(65,23,34,.45);padding:7% 8%;opacity:0;transform:translate(0,30%) rotate(var(--r));transition:opacity .5s var(--ease),transform .7s var(--ease)}
+.sheet.in{opacity:1;transform:translate(var(--x),0) rotate(var(--r))}
+.sheet h4{font:700 1.25rem/1 var(--hand);color:var(--ink);border-bottom:1.5px solid var(--line);padding-bottom:.35rem}
+.sheet svg{width:100%;height:auto;margin-top:.5rem}
+.sheet .ink{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.sheet .or{stroke:var(--orange)}
+.sheet .rule{stroke:var(--line);stroke-width:1.5}
+.sheet text{font:400 13px var(--text);fill:var(--ink-soft)}
+.sheet .w{stroke-dasharray:var(--len,400);stroke-dashoffset:var(--len,400);transition:stroke-dashoffset 1s .25s var(--ease)}
+.sheet.in .w{stroke-dashoffset:0}
+.stack .drawn{text-align:center;margin-top:.3rem}
+.papers.live .steps{gap:0;margin-top:0}
+.papers.live .step{min-height:32svh;padding-top:1.2rem;opacity:.6;transition:opacity .4s var(--ease)}
+.papers.live .step.on{opacity:1}
+.papers.live .step:last-child{min-height:26svh}
+.papers.live>.drawn{display:none}
+
+/* On the day */
+.day{display:grid;grid-template-columns:1fr;gap:0;padding-top:3rem}
+.day img{width:100%;max-height:85svh;object-fit:cover}
+.day .txt{padding:2rem 1.25rem 0}
+.day ul{list-style:none;padding:0;margin-top:1rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.day li{font:700 1.3rem/1 var(--hand);border:1.5px solid var(--ink);border-radius:999px;padding:.45rem .8rem .35rem}
+.day p{margin-top:1rem;max-width:36ch}
+
+/* Price and words */
+.price{margin:3.5rem 1.25rem 0;padding:1.75rem 1.4rem;background:var(--sheet);border:1px solid var(--line);border-radius:2px;max-width:30rem}
+.price .amt{font:800 2.4rem/1 var(--text);margin-top:.6rem;font-variant-numeric:tabular-nums}
+.price .amt small{font-size:.9rem;font-weight:600;color:var(--ink-soft)}
+.price p{margin-top:.6rem}
+.words{padding:3.5rem 1.25rem 1rem;display:grid;gap:2rem;max-width:62rem}
+.words blockquote{font:400 1.55rem/1.15 var(--hand);max-width:24ch}
+.words cite{display:block;font:600 .9rem/1.3 var(--text);font-style:normal;color:var(--ink-soft);margin-top:.5rem}
+.words .pic{max-width:30rem}
+
+/* Enquire */
+.ask{background:var(--ink);color:var(--paper);padding:4rem 1.25rem 4.5rem;margin-top:3rem}
+.ask h2{color:var(--paper)}
+.ask a{color:#f6b48c}
+.ask a:focus-visible,.ask button:focus-visible,.ask input:focus-visible,.ask textarea:focus-visible{outline-color:#f6b48c}
+.ask p{margin-top:.8rem;max-width:36ch}
+form{margin-top:1.75rem;display:grid;gap:1rem;max-width:30rem}
+label{display:block;font-weight:600;font-size:.95rem;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.8rem;border:1px solid #b99aa0;border-radius:3px;background:#fff;color:var(--ink)}
+textarea{min-height:7rem}
+.ask .btn{background:var(--orange);color:var(--ink);justify-self:start}
+.ask .btn:hover{background:#f08a55}
+.formmsg{font-size:.95rem;min-height:1.5em}
+footer{padding:2rem 1.25rem 6.5rem;font-size:.9rem;color:var(--ink-soft)}
+footer p+p{margin-top:.5rem}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(245,237,226,.97);border-top:1px solid var(--line);z-index:10;transition:transform .25s ease}
+.bar .btn{width:100%;max-width:26rem;text-align:center}
+.bar.away{transform:translateY(110%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
+
+@media (min-width:900px){
+  header.top,.hero,.about,.papers,.ask,footer,.words{padding-left:4rem;padding-right:4rem}
+  .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center}
+  .hero figure{margin:0}
+  .papers.live{display:grid;grid-template-columns:1fr 1fr;column-gap:4rem}
+  .papers.live>header{grid-column:1/-1}
+  .papers.live .stack{grid-column:1;grid-row:2;align-self:start;margin:1rem 0 0;top:14vh;padding:0}
+  .desk{height:60vh;max-height:520px;max-width:440px}
+  .papers.live .steps{grid-column:2;grid-row:2;padding-top:24vh}
+  .papers.live .step{min-height:52vh}
+  .day{grid-template-columns:1fr 1fr;align-items:end}
+  .day .txt{padding:0 4rem 2rem}
+  .price{margin-left:4rem}
+  .words{grid-template-columns:1fr 1fr 1fr;align-items:start}
+  .ask{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+  .bar{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A website idea made by Lampbound Studio for That Celebrant Girl. Not her official site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main">that celebrant girl.</a>
+  <a class="go" href="#enquire">Enquire</a>
+</header>
+
+<main id="main" tabindex="-1">
+<section class="hero">
+  <div>
+    <h1>Alysha, marriage celebrant in Perth</h1>
+    <blockquote>"Warm, light-hearted, genuine and full of personality."</blockquote>
+    <a class="btn" href="#enquire">Ask about your date</a>
+  </div>
+  <figure>
+    <img src="img/vows.jpg" width="900" height="1407" fetchpriority="high" alt="Alysha, in an orange dress, holds the mic between a couple facing each other at their ceremony.">
+    <figcaption>Photo from Alysha's page, by one of Anni Maria, Fox and Wildling or Kacey Jules Photography.</figcaption>
+  </figure>
+</section>
+
+<section class="about" aria-label="About Alysha">
+  <p>Before she became a celebrant, Alysha spent years as a primary school teacher. She has stood in front of thousands of people, written countless reports and speeches, and learnt to stay calm under pressure.</p>
+  <p>She loves a tradition and she loves thinking outside the box. Most of the planning happens online, and you can text, DM, call or email her.</p>
+</section>
+
+<section class="papers" id="papers" aria-labelledby="papers-h">
+  <header>
+    <h2 id="papers-h">The paperwork, handled</h2>
+    <p>Getting married in Australia means forms. Here are four of them, in the order Alysha takes you through them. There is a run-through the week of your wedding too.</p>
+  </header>
+
+  <div class="stack" aria-hidden="true">
+    <div class="desk">
+      <div class="sheet" style="--r:-4deg;--x:-6%">
+        <h4>Questionnaire</h4>
+        <svg viewBox="0 0 240 150">
+          <rect x="6" y="12" width="14" height="14" class="ink"/><path class="ink or w" style="--len:40" d="M8 19l4 5 9-12"/><line class="rule" x1="30" y1="22" x2="220" y2="22"/>
+          <rect x="6" y="52" width="14" height="14" class="ink"/><path class="ink or w" style="--len:40" d="M8 59l4 5 9-12"/><line class="rule" x1="30" y1="62" x2="200" y2="62"/>
+          <rect x="6" y="92" width="14" height="14" class="ink"/><path class="ink or w" style="--len:40" d="M8 99l4 5 9-12"/><line class="rule" x1="30" y1="102" x2="210" y2="102"/>
+          <path class="ink w" style="--len:300" d="M32 18c10-6 20 4 30-2s18 3 26-1 14 2 22-1M32 58c12-5 20 3 32-1s16 2 28-2M32 98c9-4 18 3 28-1s20 2 30-1 12 1 18 0"/>
+        </svg>
+      </div>
+      <div class="sheet" style="--r:3deg;--x:4%">
+        <h4>NOIM</h4>
+        <svg viewBox="0 0 240 150">
+          <text x="4" y="16">Notice of Intended Marriage</text>
+          <line class="rule" x1="4" y1="40" x2="236" y2="40"/><line class="rule" x1="4" y1="64" x2="236" y2="64"/>
+          <line class="rule" x1="4" y1="122" x2="110" y2="122"/><line class="rule" x1="130" y1="122" x2="236" y2="122"/>
+          <path class="ink w" style="--len:260" d="M10 116c6-18 12-24 14-10s-2 14 6 2 10-14 12-4 6 8 14-2M140 116c4-14 10-20 14-8s4 10 10 0 8-10 12-2 6 6 16 0"/>
+        </svg>
+      </div>
+      <div class="sheet" style="--r:-2deg;--x:-2%">
+        <h4>Your script, draft</h4>
+        <svg viewBox="0 0 240 150">
+          <path class="ink w" style="--len:900" d="M6 16c30-3 60 3 90-1s60 2 90 0 30 2 46 0M6 40c40-3 70 3 110-1s60 2 80 0M6 64c30-2 60 3 92-1s54 2 98 0 20 1 36 0M6 88c40-3 80 3 120-1M6 112c30-2 60 3 90-1s40 2 70 0"/>
+          <path class="ink or w" style="--len:120" d="M180 92c8-10 22-10 26 0s-6 18-14 10 4-18 18-14 18 6 20 2"/>
+        </svg>
+      </div>
+      <div class="sheet" style="--r:4deg;--x:5%">
+        <h4>Certificates, signed</h4>
+        <svg viewBox="0 0 240 150">
+          <rect x="12" y="10" width="216" height="120" rx="2" class="ink" style="stroke:var(--line)"/>
+          <path class="ink w" style="--len:260" d="M30 96c6-16 12-22 14-10s-2 14 6 2 10-14 12-4M130 96c4-14 10-20 14-8s4 10 10 0 8-10 12-2"/>
+          <path class="ink or w" style="--len:200" d="M150 30l60 0 0 34-60 0z M150 30l30 20 30-20"/>
+          <text x="40" y="44">sent off</text>
+        </svg>
+      </div>
+    </div>
+    <p class="drawn">Drawn for this page.</p>
+  </div>
+
+  <ol class="steps">
+    <li class="step"><h3><span>after you book</span>The questionnaire</h3><p>You get her Ceremony Bible and an online questionnaire. Your answers are what she writes your script from.</p></li>
+    <li class="step"><h3><span>months out</span>The NOIM</h3><p>A meeting to sign the Notice of Intended Marriage, the first legal form.</p></li>
+    <li class="step"><h3><span>3 to 4 weeks out</span>Your script</h3><p>A copy of the whole ceremony to read through, and help with your vows if you want it.</p></li>
+    <li class="step"><h3><span>on the day</span>The certificates</h3><p>You sign them after the ceremony. Then you leave it to Alysha to send them off.</p></li>
+  </ol>
+  <p class="drawn">The papers above are drawn for this page.</p>
+</section>
+
+<section class="day" aria-labelledby="day-h">
+  <img src="img/confetti.jpg" width="900" height="1349" loading="lazy" alt="A couple walk back down the aisle on a sunny deck as guests throw petals.">
+  <div class="txt">
+    <h2 id="day-h">On the day</h2>
+    <p>She arrives early and keeps her music playing until you've moved on. In between, she says she's been:</p>
+    <ul><li>music maestro</li><li>dress fixer</li><li>furniture arranger</li><li>packer-upper</li></ul>
+    <p>Your vow cards are personalised for you on the day.</p>
+  </div>
+</section>
+
+<section class="price" aria-labelledby="price-h">
+  <h3 id="price-h">The Signature Package</h3>
+  <p class="amt">From $1,800 <small>ex GST</small></p>
+  <p>A 25% deposit holds your date. Travel beyond the Perth metro area costs extra.</p>
+</section>
+
+<section class="words" aria-label="What couples said">
+  <blockquote>"It did not feel like we were thousands of kilometres away."<cite>Karly and Gabs, who live in Sydney</cite></blockquote>
+  <blockquote>"She was so relaxed and helped us create a ceremony that suited us."<cite>Bethany and Randall, who planned interstate</cite></blockquote>
+  <figure class="pic">
+    <img src="img/signing.jpg" width="900" height="909" loading="lazy" alt="A couple sign at a small white table on the lawn while their celebrant and witnesses look on.">
+  </figure>
+</section>
+
+<section class="ask" id="enquire" aria-labelledby="ask-h">
+  <div>
+    <h2 id="ask-h">Ask about your date</h2>
+    <p>Tell Alysha when and where. This is a preview, so the form doesn't send anything yet.</p>
+    <p>For now, email <a href="mailto:thatcelebrantgirl@outlook.com">thatcelebrantgirl@outlook.com</a> or find her on Instagram at <a href="https://instagram.com/thatcelebrantgirl" rel="noopener">@thatcelebrantgirl</a>.</p>
+  </div>
+  <form id="f" novalidate>
+    <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name"></div>
+    <div><label for="d">Wedding date</label><input id="d" name="date"></div>
+    <div><label for="w">Where</label><input id="w" name="where"></div>
+    <div><label for="m">Tell her about you two</label><textarea id="m" name="message"></textarea></div>
+    <button class="btn" type="button">Send to Alysha</button>
+    <p class="formmsg" role="status" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p>A preview made by Lampbound Studio for That Celebrant Girl. Not affiliated, not live.</p>
+  <p>Photos from Alysha's own page, credited there to Anni Maria Photography, Fox and Wildling Photography and Kacey Jules Photography. Words and prices from her page, msha.ke/thatcelebrantgirl.</p>
+</footer>
+
+<div class="bar" id="bar"><a class="btn" href="#enquire">Ask about your date</a></div>
+
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.querySelector('button').addEventListener('click',function(){f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+  var bar=document.getElementById('bar'),ask=document.getElementById('enquire');
+  var sec=document.getElementById('papers'),stack=sec.querySelector('.stack');
+  var steps=[].slice.call(sec.querySelectorAll('.step')),sheets=[].slice.call(sec.querySelectorAll('.sheet'));
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)');var reduce=rm.matches;
+  var land=window.matchMedia('(max-height: 520px)');
+  var cur=-2;
+  function set(i){
+    if(i===cur)return;cur=i;
+    steps.forEach(function(s,k){s.classList.toggle('on',k===i);});
+    sheets.forEach(function(s,k){s.classList.toggle('in',k<=i);});
+  }
+  function onScroll(){
+    var live=sec.classList.contains('live');
+    var r=sec.getBoundingClientRect();
+    var inSec=live && r.top<innerHeight*.5 && r.bottom>innerHeight*.5;
+    bar.classList.toggle('away',ask.getBoundingClientRect().top<innerHeight||inSec);
+    if(!live)return;
+    var edge=innerWidth>=900?innerHeight*.6:stack.getBoundingClientRect().bottom;
+    var i=-1;
+    steps.forEach(function(s,k){if(s.getBoundingClientRect().top<edge+8)i=k;});
+    set(i<0?0:i);
+  }
+  function mode(){
+    var live=!reduce&&!land.matches;
+    sec.classList.toggle('live',live);
+    cur=-2;onScroll();
+  }
+  land.addEventListener('change',mode);rm.addEventListener('change',function(){reduce=rm.matches;mode();});
+  mode();
+  addEventListener('scroll',onScroll,{passive:true});
+  addEventListener('resize',onScroll);
+})();
+</script>
+</body>
+</html>
