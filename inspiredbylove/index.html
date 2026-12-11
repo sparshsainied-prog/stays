@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kelly Anable | Marriage celebrant in Goulburn (preview)</title>
+<meta name="description" content="A preview site for Kelly Anable, Inspired By Love Ceremonies, marriage celebrant in Goulburn NSW.">
+<meta property="og:title" content="Kelly Anable, marriage celebrant in Goulburn: a preview">
+<meta property="og:description" content="Kelly's ceremonies and the places she travels to, as a one-page site.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/inspiredbylove/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/inspiredbylove/img/hydrangeas.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230b5a41'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='800'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+/* Tokens, from Kelly's own photos and her one line about travel.
+   Navy: the groom's suit and the groomsmen's blazers. Hydrangea blue and pale blue: the flowers behind the couple.
+   Sign green with white: Australian guide signs, used only on the map's sign.
+   Overpass descends from Highway Gothic, the lettering on our road signs; Source Serif 4 keeps her words easy to read on a phone. */
+:root{
+  --paper:#f3f6fb; --pale:#dfe7f4; --ink:#1d2740; --ink-soft:#4a5571;
+  --blue:#5b7fbf; --blue-deep:#2f4f8a; --sign:#0b5a41; --white:#fff;
+  --display:"Overpass", system-ui, sans-serif; --text:"Source Serif 4", Georgia, serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--text)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--blue-deep)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--sign);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--ink);color:#fff;font:400 .85rem/1.4 var(--display);padding:.6rem 1rem;text-align:center}
+.note a{color:#fff}
+.note a:focus-visible{outline-color:#fff}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.25rem;max-width:72rem;margin:0 auto}
+.word{font:800 1rem/1.1 var(--display);color:var(--ink);text-decoration:none}
+.top a.tel{font:600 .95rem/1 var(--display);text-decoration:none;padding:.75rem .25rem;white-space:nowrap}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.05;letter-spacing:-.01em}
+.hero{max-width:72rem;margin:0 auto;padding:.5rem 1.25rem 3rem;display:grid;gap:1.75rem}
+.hero h1{font-size:clamp(2.3rem,9vw,4.4rem);text-wrap:balance}
+.hero h1 span{display:block;font-weight:600;font-size:.5em;color:var(--blue-deep);margin-top:.5rem;letter-spacing:0}
+.hero p.lede{margin-top:1rem;font-size:1.15rem;max-width:34ch;color:var(--ink-soft)}
+.btn{display:inline-block;background:var(--ink);color:#fff;font:800 1.05rem/1 var(--display);padding:1.05rem 1.4rem;border-radius:4px;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:var(--blue-deep)}
+.actions{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center;margin-top:1.5rem}
+.actions .tel{font:600 1rem/1 var(--display)}
+.hero figure{max-width:847px}
+.hero figcaption,.photo figcaption{font:400 .85rem/1.4 var(--display);color:var(--ink-soft);margin-top:.5rem}
+@media (min-width:900px){
+  .hero{grid-template-columns:1fr 1fr;align-items:center;padding-top:2rem;padding-bottom:5rem}
+}
+.words{background:var(--pale);padding:4rem 1.25rem}
+.words blockquote{max-width:46rem;margin:0 auto}
+.words blockquote p{font:400 clamp(1.6rem,5.5vw,2.6rem)/1.25 var(--text);text-wrap:balance}
+.words cite{display:block;margin-top:1rem;font:600 1rem/1.3 var(--display);font-style:normal;color:var(--blue-deep)}
+
+/* The signature moment: the road out of Goulburn. */
+.moment{position:relative;background:var(--paper)}
+.moment .intro{max-width:46rem;margin:0 auto;padding:4rem 1.25rem 1rem}
+.moment .intro h2{font-size:clamp(1.9rem,6.5vw,3rem)}
+.moment .intro p{margin-top:.75rem;color:var(--ink-soft);max-width:38ch}
+.track{position:relative}
+.stick{display:grid;gap:1rem;justify-items:center;padding:1rem 1.25rem 2.5rem;max-width:60rem;margin:0 auto}
+.map{width:min(100%,30rem);aspect-ratio:1;background:var(--white);border:1px solid var(--pale);border-radius:6px}
+.map .sea{fill:var(--pale)}
+.map .coast{fill:none;stroke:var(--blue);stroke-width:1.5}
+.map .road{fill:none;stroke:var(--ink);stroke-width:4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+.map .far{fill:none;stroke:var(--sign);stroke-width:3;stroke-dasharray:.02 .025;stroke-linecap:round}
+.map .ring{fill:var(--blue);fill-opacity:.12;stroke:var(--blue);stroke-width:1.5;stroke-dasharray:4 5}
+.map .town{fill:var(--ink)}
+.map .home{fill:var(--sign)}
+.map text{font:600 15px/1 var(--display);fill:var(--ink)}
+.map text.homet{font-weight:800;fill:var(--sign)}
+.map text.sm{font-size:13px;fill:var(--sign)}
+.legend{width:min(100%,30rem)}
+.scale{margin-top:.6rem;font:400 .8rem/1.3 var(--display);color:var(--ink-soft)}
+.signs{list-style:none;padding:0;display:grid;gap:.75rem;width:100%}
+.signs li{background:var(--sign);color:var(--white);border-radius:6px;padding:.85rem 1rem;border:2px solid var(--white);box-shadow:0 0 0 2px var(--sign)}
+.signs b{display:block;font:800 1.25rem/1.15 var(--display)}
+.signs span{display:block;font:400 .98rem/1.4 var(--display);margin-top:.2rem}
+.signs .dir{float:right;font:800 1.4rem/1 var(--display);margin-left:.5rem}
+
+.js-moment .track{height:200svh}
+.js-moment .stick{position:sticky;top:0;height:100svh;align-content:center;padding-top:.75rem;padding-bottom:.75rem}
+.js-moment .map{width:min(100%,30rem,58svh)}
+.js-moment .signs{position:relative;min-height:6.8rem}
+.js-moment .signs li{position:absolute;inset:0 0 auto 0;opacity:0;transform:translateY(8px);transition:opacity .25s ease,transform .25s ease}
+.js-moment .signs li.on{opacity:1;transform:none}
+@media (min-width:900px){
+  .js-moment .track{height:250svh}
+  .js-moment .stick,.stick{grid-template-columns:auto 22rem;align-items:center;column-gap:3rem}
+  .js-moment .map{width:min(34rem,74svh)}
+}
+
+.cer{max-width:72rem;margin:0 auto;padding:4rem 1.25rem}
+.cer h2{font-size:clamp(1.9rem,6.5vw,3rem);max-width:16ch}
+.cer ul{list-style:none;padding:0;margin-top:1.75rem;border-top:2px solid var(--ink)}
+.cer li{font:800 clamp(1.35rem,5vw,2.2rem)/1.15 var(--display);padding:.9rem 0;border-bottom:1px solid #c6d1e6;display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.cer li small{font:400 .95rem/1.3 var(--text);color:var(--ink-soft);text-align:right}
+.photo{background:var(--ink);color:#fff;padding:4rem 1.25rem}
+.photo .in{max-width:72rem;margin:0 auto;display:grid;gap:2rem}
+.photo figure{max-width:675px}
+.photo figcaption{color:#c7d0e4}
+.photo h2{font-size:clamp(1.7rem,6vw,2.6rem)}
+.photo p{margin-top:.9rem;max-width:38ch;color:#dfe5f1}
+.fill{display:inline-block;margin-top:1.25rem;border:1px dashed #9fb2d9;color:#dfe5f1;padding:.75rem 1rem;font:400 .95rem/1.4 var(--display);max-width:30rem}
+@media (min-width:900px){.photo .in{grid-template-columns:minmax(0,675px) 1fr;align-items:end}}
+.enq{max-width:46rem;margin:0 auto;padding:4rem 1.25rem 7rem}
+.enq h2{font-size:clamp(1.9rem,6.5vw,3rem)}
+.enq > p{margin-top:.75rem;color:var(--ink-soft)}
+.direct{margin-top:1.25rem;font:600 1.05rem/1.6 var(--display)}
+form{margin-top:1.75rem;display:grid;gap:1.1rem}
+label{display:block;font:600 .95rem/1.3 var(--display);margin-bottom:.35rem}
+input,textarea{width:100%;font:400 1rem/1.4 var(--text);padding:.8rem .85rem;border:1.5px solid #9aa8c4;border-radius:4px;background:#fff;color:var(--ink)}
+textarea{min-height:7rem}
+.formmsg{font:400 .95rem/1.4 var(--display);min-height:1.5em}
+footer{border-top:1px solid #c6d1e6;padding:2rem 1.25rem 6rem;font:400 .9rem/1.5 var(--display);color:var(--ink-soft);text-align:center}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(243,246,251,.97);border-top:1px solid #c6d1e6;z-index:10;transition:transform .25s ease,visibility 0s}
+.bar.away{transform:translateY(110%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
+.bar .btn{width:min(100%,24rem);text-align:center}
+@media (min-width:900px){.bar{display:none}}
+@media (prefers-reduced-motion:reduce){.bar,.js-moment .signs li{transition:none}}
+/* Landscape phones: no stick, the finished map and every sign. */
+@media (orientation:landscape) and (max-height:520px){
+  .js-moment .track{height:auto}
+  .js-moment .stick{position:static;height:auto;grid-template-columns:auto 1fr;align-items:start}
+  .js-moment .map,.map{width:min(82svh,22rem)}
+  .stick{grid-template-columns:auto minmax(0,1fr);align-items:start;column-gap:1.5rem}
+  .legend{width:100%}
+  .js-moment .signs li{position:static;opacity:1;transform:none}
+  .bar{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from Kelly's public directory listing. It isn't Kelly's live site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main">Inspired By Love Ceremonies</a>
+  <a class="tel" href="tel:+61418638853">0418 638 853</a>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <div>
+      <h1 id="h1">Kelly Anable <span>Marriage celebrant in Goulburn</span></h1>
+      <p class="lede">Weddings, including same sex, from Goulburn out to Canberra, the Southern Highlands, the Illawarra and the South Coast.</p>
+      <div class="actions">
+        <a class="btn" href="#enquire">Ask about your date</a>
+        <a class="tel" href="tel:+61418638853">or call 0418 638 853</a>
+      </div>
+    </div>
+    <figure>
+      <img src="img/hydrangeas.jpg" width="847" height="847" fetchpriority="high" alt="A couple in wedding clothes smiling at each other in front of blue hydrangeas.">
+      <figcaption>From Kelly's directory gallery.</figcaption>
+    </figure>
+  </section>
+
+  <section class="words" aria-label="In Kelly's words">
+    <blockquote>
+      <p>&ldquo;Passionate wedding celebrant with over 20 years experience and willing to travel (nearly anywhere).&rdquo;</p>
+      <cite>Kelly Anable</cite>
+    </blockquote>
+  </section>
+
+  <section class="moment" id="moment" aria-labelledby="mh">
+    <div class="intro">
+      <h2 id="mh">The road out of Goulburn</h2>
+      <p>Kelly's listing puts her in Goulburn, with five service areas. Here's where she'll come to you.</p>
+    </div>
+    <div class="track">
+      <div class="stick">
+        <svg class="map" viewBox="0 0 400 400" role="img" aria-labelledby="mapt">
+          <title id="mapt">A drawn map, not to scale: lines from Goulburn to Canberra, the Southern Highlands, the Illawarra and the South Coast, a ring around the region, and a dashed line off the map.</title>
+          <path class="sea" d="M352 0 C340 60 372 110 352 160 C334 210 346 260 318 310 C300 350 306 380 296 400 L400 400 L400 0 Z"/>
+          <path class="coast" d="M352 0 C340 60 372 110 352 160 C334 210 346 260 318 310 C300 350 306 380 296 400"/>
+          <circle class="ring" data-step="4" cx="190" cy="200" r="150"/>
+          <path class="road" data-step="0" pathLength="1" d="M190 200 C160 230 130 255 100 300"/>
+          <path class="road" data-step="1" pathLength="1" d="M190 200 C215 170 240 140 262 118"/>
+          <path class="road" data-step="2" pathLength="1" d="M190 200 C240 175 290 120 338 96"/>
+          <path class="road" data-step="3" pathLength="1" d="M190 200 C240 230 280 270 312 318"/>
+          <path class="far" data-step="5" pathLength="1" d="M190 200 C140 170 70 150 2 120"/>
+          <circle class="town" cx="100" cy="300" r="5"/><text x="58" y="326">Canberra</text>
+          <circle class="town" cx="262" cy="118" r="5"/><text x="160" y="102">Southern Highlands</text>
+          <circle class="town" cx="338" cy="96" r="5"/><text x="282" y="76">Wollongong</text>
+          <circle class="town" cx="312" cy="318" r="5"/><text x="222" y="346">South Coast</text>
+          <circle class="home" cx="190" cy="200" r="8"/><text class="homet" x="150" y="230">Goulburn</text>
+          <text class="sm" x="10" y="108">nearly anywhere</text>
+        </svg>
+        <div class="legend">
+          <ol class="signs" aria-label="Where Kelly travels">
+            <li data-step="0"><i class="dir" aria-hidden="true">&#8601;</i><b>Canberra and the ACT</b><span>South-west, down to the capital.</span></li>
+            <li data-step="1"><i class="dir" aria-hidden="true">&#8599;</i><b>Southern Highlands</b><span>North-east, up into the Highlands.</span></li>
+            <li data-step="2"><i class="dir" aria-hidden="true">&#8594;</i><b>Illawarra and Wollongong</b><span>East, over to the coast.</span></li>
+            <li data-step="3"><i class="dir" aria-hidden="true">&#8600;</i><b>South Coast</b><span>The Shoalhaven and Eurobodalla.</span></li>
+            <li data-step="4"><b>Regional NSW and the ACT</b><span>Her fifth listed service area.</span></li>
+            <li data-step="5"><i class="dir" aria-hidden="true">&#8598;</i><b>Nearly anywhere</b><span>Kelly's own words. Ask her about yours.</span></li>
+          </ol>
+          <p class="scale">Drawn, not to scale.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cer" aria-labelledby="ch">
+    <h2 id="ch">Ceremonies Kelly leads</h2>
+    <ul>
+      <li>Weddings <small>including same sex</small></li>
+      <li>Renewal of vows</li>
+      <li>Commitment ceremonies</li>
+      <li>Naming ceremonies</li>
+      <li>Funerals</li>
+    </ul>
+  </section>
+
+  <section class="photo" aria-labelledby="ph">
+    <div class="in">
+      <figure>
+        <img src="img/groomsmen.jpg" width="675" height="849" loading="lazy" alt="Three groomsmen in navy check blazers with white flowers in their lapels, standing by a pool.">
+        <figcaption>From Kelly's directory gallery.</figcaption>
+      </figure>
+      <div>
+        <h2 id="ph">Over 20 years as a celebrant</h2>
+        <p>This page is a starting point built from Kelly's public listing, so some parts are waiting on her.</p>
+        <p class="fill">[For Kelly: a photo of you, your packages, and a few words from couples you've married go here.]</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="enq" id="enquire" aria-labelledby="eh">
+    <h2 id="eh">Ask Kelly about your date</h2>
+    <p>This is a preview, so this form doesn't send anything yet.</p>
+    <p class="direct">Call or text <a href="tel:+61418638853">0418 638 853</a><br>Instagram <a href="https://www.instagram.com/inspiredbylove_ceremonies" rel="noopener">@inspiredbylove_ceremonies</a></p>
+    <form id="f" novalidate>
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name"></div>
+      <div><label for="d">Wedding date, if you have one</label><input id="d" name="date"></div>
+      <div><label for="w">Where it is</label><input id="w" name="where" placeholder="Town or venue"></div>
+      <div><label for="m">Anything Kelly should know</label><textarea id="m" name="message"></textarea></div>
+      <div><button class="btn" type="button">Send (preview, sends nothing)</button></div>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Kelly Anable, Inspired By Love Ceremonies, Goulburn NSW.</p>
+  <p>Preview by Lampbound Studio. It asks search engines not to list it.</p>
+</footer>
+<div class="bar" id="bar"><a class="btn" href="#enquire">Ask about your date</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.querySelector('button').addEventListener('click',function(){f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+
+  var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var land=window.matchMedia('(orientation: landscape) and (max-height: 520px)');
+  var sec=document.getElementById('moment'), track=sec.querySelector('.track');
+  var roads=sec.querySelectorAll('.road,.far'), ring=sec.querySelector('.ring'), signs=sec.querySelectorAll('.signs li');
+  var bar=document.getElementById('bar'), enq=document.getElementById('enquire');
+  var N=6, done=false, on=false;
+
+  function setStep(p){
+    var s=Math.min(N-1,Math.floor(p*N));
+    roads.forEach(function(r){
+      var i=+r.getAttribute('data-step'), t=Math.max(0,Math.min(1,p*N-i));
+      if(r.classList.contains('far')){r.style.opacity=t>0?1:0;r.style.strokeDashoffset=(1-t)*1.05;}
+      else r.style.strokeDashoffset=1-t;
+    });
+    var rt=Math.max(0,Math.min(1,p*N-4));
+    ring.style.opacity=rt; ring.style.transform='scale('+(0.4+0.6*rt)+')';
+    signs.forEach(function(li){li.classList.toggle('on',+li.getAttribute('data-step')===s);});
+  }
+  function finished(){
+    roads.forEach(function(r){r.style.strokeDashoffset=0;r.style.opacity=1;});
+    ring.style.opacity=1; ring.style.transform='none';
+    signs.forEach(function(li){li.classList.toggle('on',li.getAttribute('data-step')==='5');});
+  }
+  ring.style.transformOrigin='190px 200px';
+
+  function frame(){
+    var vh=window.innerHeight;
+    if(on){
+      var r=track.getBoundingClientRect(), span=r.height-vh;
+      var p=span>0?Math.max(0,Math.min(1,-r.top/span)):1;
+      if(p>=1) done=true;
+      if(done) finished(); else setStep(p);
+      var holding=r.top<=0 && r.bottom>=vh;
+      var e=enq.getBoundingClientRect();
+      bar.classList.toggle('away',holding || e.top<vh*0.9);
+    } else {
+      var e2=enq.getBoundingClientRect();
+      bar.classList.toggle('away',e2.top<vh*0.9);
+    }
+  }
+  function mode(){
+    on=!mq.matches && !land.matches;
+    document.documentElement.classList.toggle('js-moment',on);
+    if(!on){roads.forEach(function(r){r.style.strokeDashoffset=0;r.style.opacity=1;});ring.style.opacity=1;ring.style.transform='none';signs.forEach(function(li){li.classList.remove('on');});}
+    frame();
+  }
+  var ticking=false;
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(function(){ticking=false;frame();});}},{passive:true});
+  window.addEventListener('resize',frame);
+  (mq.addEventListener?mq.addEventListener('change',mode):mq.addListener(mode));
+  (land.addEventListener?land.addEventListener('change',mode):land.addListener(mode));
+  mode();
+})();
+</script>
+</body>
+</html>
