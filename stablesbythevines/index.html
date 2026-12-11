@@ -289,7 +289,7 @@ var sec=document.querySelector('.door'),body=sec.querySelector('.door-body'),svg
 photo=sec.querySelector('.photo'),caps=[].slice.call(sec.querySelectorAll('.caps li')),bar=document.querySelector('.bar'),tick=false,cur=-1;
 function stop(){if(!mq.matches)return;root.classList.add('rm');removeEventListener('scroll',ask);[svg,top,photo].forEach(function(e){e.removeAttribute('style')});caps.forEach(function(c){c.classList.remove('on')})}
 (mq.addEventListener?mq.addEventListener('change',stop):mq.addListener(stop));
-new IntersectionObserver(function(e){bar.classList.toggle('away',e[0].isIntersecting)},{rootMargin:'-'+Math.round(innerHeight*.5)+'px 0px -'+Math.round(innerHeight*.5)+'px 0px'}).observe(body);
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){bar.classList.toggle('away',e[0].isIntersecting)},{rootMargin:'-'+Math.round(innerHeight*.5)+'px 0px -'+Math.round(innerHeight*.5)+'px 0px'}).observe(body);
 function c(v){return Math.min(1,Math.max(0,v))}
 function e(v){return v<.5?2*v*v:1-Math.pow(-2*v+2,2)/2}
 function swing(el,t){var k=e(t);el.style.transform='scaleX('+(1-.9*k).toFixed(4)+') skewY('+(-6*k).toFixed(2)+'deg)'}
