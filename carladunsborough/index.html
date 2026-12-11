@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Carla, marriage celebrant, Dunsborough (preview)</title>
+<meta name="description" content="A preview site for Carla, marriage celebrant, @carla_dunsboroughcelebrant.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Carla, marriage celebrant in Dunsborough, a preview">
+<meta property="og:description" content="Morning, garden, cape: Hannah and Gareth's Yallingup wedding.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/carladunsborough/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/carladunsborough/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2324607a'/%3E%3Cpath d='M4 22c6-3 9 1 14-2s8 0 10-1' fill='none' stroke='%23edf1f0' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='23' cy='11' r='3.4' fill='%23c46a33'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Tokens from Hannah and Gareth's day at Yallingup, shot on film.
+   Fog: the washed light over the bay in the cape photos. Bark: peppermint tree trunk in the garden.
+   Ocean: the Indian Ocean below the cape. Granite: the rust on the cape's granite. Scrub: the coastal heath.
+   Bricolage Grotesque has the loose, hand-set feel of a surf-town sign; Atkinson Hyperlegible reads well on a phone in sun. */
+:root{
+  --fog:#edf1f0; --fog-2:#dfe6e4; --bark:#2b2722; --bark-soft:#5a544b;
+  --ocean:#24607a; --ocean-deep:#173f50; --granite:#a4521f; --scrub:#6e7148;
+  --display:"Bricolage Grotesque", "Trebuchet MS", sans-serif;
+  --text:"Atkinson Hyperlegible", system-ui, sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--fog);color:var(--bark);font:400 1.0625rem/1.6 var(--text)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--ocean)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--granite);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--bark);color:var(--fog);padding:.6rem 1rem}
+.skip:focus{left:0;z-index:30}
+.note{background:var(--bark);color:var(--fog);font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:var(--fog)}
+.note a:focus-visible{outline-color:var(--fog)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:.9rem 1.25rem}
+.word{font:700 1.05rem/1 var(--display);color:var(--bark);text-decoration:none}
+.top a.go{font-weight:700;font-size:.95rem;padding:.7rem .2rem;display:inline-block}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.04;text-wrap:balance;letter-spacing:-.01em}
+p{text-wrap:pretty}
+.btn{display:inline-block;background:var(--ocean);color:#fff;font:700 1rem/1 var(--text);padding:1rem 1.4rem;border-radius:3px;text-decoration:none;border:0;cursor:pointer;min-height:48px}
+.btn:hover{background:var(--ocean-deep)}
+
+/* Hero */
+.hero{padding:.5rem 1.25rem 0}
+.hero h1{font-size:clamp(2.5rem,11vw,5.6rem)}
+.hero h1 span{display:block;font-weight:500;font-size:.42em;color:var(--bark-soft);margin-top:.5rem;letter-spacing:0}
+.hero .lede{margin:1rem 0 1.25rem;max-width:34ch}
+.hero figure{margin:1.5rem -1.25rem 0}
+.hero figure img{width:100%;max-height:78svh;object-fit:cover;object-position:50% 40%}
+figcaption,.cap{font-size:.82rem;color:var(--bark-soft);padding:.5rem 1.25rem 0}
+
+/* Signature moment: one day, three places */
+.day{padding:4.5rem 1.25rem 2rem}
+.day>header{max-width:36rem}
+.day h2{font-size:clamp(2rem,8vw,3.6rem)}
+.day>header p{margin-top:.9rem}
+.steps{list-style:none;padding:0;margin-top:2rem;display:grid;gap:2.5rem}
+.step h3{font-size:1.6rem;display:flex;align-items:baseline;gap:.6rem}
+.step h3 b{font:700 .8rem/1 var(--text);color:#fff;background:var(--granite);border-radius:50%;width:1.7rem;height:1.7rem;display:inline-grid;place-items:center;flex:none;transform:translateY(-.2rem)}
+.step p{margin-top:.4rem;max-width:32ch}
+.step img{margin-top:1rem;width:100%;aspect-ratio:4/5;object-fit:cover}
+.frame{display:none}
+.route{width:100%;max-width:300px;margin-top:2rem}
+.route text{font:700 12px var(--text);fill:var(--bark)}
+.route .tag{font-weight:400;font-style:italic;font-size:10.5px;fill:var(--bark-soft)}
+
+/* Live mode: sticky picture, captions move */
+.day.live .step img{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);margin:0}
+.day.live .frame{display:block;position:sticky;top:0;z-index:2;background:var(--fog);padding-top:.75rem;margin:1.5rem -1.25rem 0}
+.frame .pics{position:relative;height:52svh;overflow:hidden;margin:0 1.25rem}
+.frame .pics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .7s var(--ease),transform 1.2s var(--ease)}
+.frame .pics img.on{opacity:1;transform:none}
+.frame .route{position:absolute;right:1.6rem;bottom:.6rem;width:150px;margin:0;background:rgba(237,241,240,.92);border-radius:3px;padding:.2rem .3rem}
+.frame .route .tag{display:none}
+.route .dot{transition:transform .8s var(--ease)}
+.route .trail{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);transition:stroke-dashoffset .8s var(--ease)}
+.day.live .steps{gap:0;margin-top:0}
+.day.live .step{min-height:46svh;padding-top:1.4rem;opacity:.35;transition:opacity .4s var(--ease)}
+.day.live .step.on{opacity:1}
+.day.live .step:last-child{min-height:34svh}
+.day.live>.route{display:none}
+
+/* Spread */
+.spread{display:grid;grid-template-columns:5fr 4fr;gap:.6rem;padding:3rem 0 0}
+.spread img{width:100%;height:100%;object-fit:cover}
+.spread .b{margin-top:3.5rem}
+.spread .cap{grid-column:1/-1}
+
+/* Next */
+.next{padding:4rem 1.25rem;max-width:40rem}
+.next h2{font-size:clamp(1.8rem,7vw,2.8rem)}
+.next p{margin-top:.8rem}
+
+/* Enquire */
+.ask{background:var(--ocean-deep);color:var(--fog);padding:4rem 1.25rem 4.5rem}
+.ask h2{font-size:clamp(2rem,8vw,3.2rem)}
+.ask a{color:#f3c9a6}
+.ask a:focus-visible,.ask button:focus-visible,.ask input:focus-visible,.ask textarea:focus-visible{outline-color:#f3c9a6}
+.ask p{margin-top:.8rem;max-width:36ch}
+form{margin-top:1.75rem;display:grid;gap:1rem;max-width:30rem}
+label{display:block;font-weight:700;font-size:.95rem;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.8rem;border:1px solid #8fb0bd;border-radius:3px;background:#fff;color:var(--bark)}
+textarea{min-height:7rem}
+.ask .btn{background:var(--granite);justify-self:start}
+.ask .btn:hover{background:#8a4419}
+.formmsg{font-size:.95rem;min-height:1.5em}
+footer{padding:2rem 1.25rem 6.5rem;font-size:.9rem;color:var(--bark-soft)}
+footer p+p{margin-top:.5rem}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(237,241,240,.97);border-top:1px solid var(--fog-2);z-index:10;transition:transform .25s ease}
+.bar .btn{width:100%;max-width:26rem;text-align:center}
+.bar.away{transform:translateY(110%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
+
+@media (min-width:900px){
+  header.top,.hero,.day,.next,.ask,footer{padding-left:4rem;padding-right:4rem}
+  .hero{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end}
+  .hero figure{margin:0}
+  .hero figure img{max-height:82vh}
+  .day.live{display:grid;grid-template-columns:1.1fr 1fr;column-gap:4rem}
+  .day.live>header{grid-column:1/-1}
+  .day.live .frame{grid-column:1;grid-row:2;margin:2rem 0 0;top:2vh;height:96vh}
+  .frame .pics{height:88vh;margin:0}
+  .frame .route{right:1rem;bottom:1rem;width:190px}
+  .day.live .steps{grid-column:2;grid-row:2;padding-top:30vh}
+  .day.live .step{min-height:60vh}
+  .day:not(.live) .steps{grid-template-columns:repeat(3,1fr)} /* slop-ok: a real three-place sequence, desktop still version */
+  .spread{padding:4rem 4rem 0;grid-template-columns:3fr 2fr}
+  .spread .cap{padding-left:0}
+  .ask{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+  .bar{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A website idea made by Lampbound Studio for Carla. Not her official site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main">Carla, celebrant</a>
+  <a class="go" href="#enquire">Enquire</a>
+</header>
+
+<main id="main" tabindex="-1">
+<section class="hero">
+  <div>
+    <h1>Carla<span>Marriage celebrant, Dunsborough</span></h1>
+    <p class="lede">Carla married Hannah and Gareth in the garden at Caves House Hotel, Yallingup, on the coast Hannah grew up on.</p>
+    <a class="btn" href="#enquire">Ask Carla about your date</a>
+  </div>
+  <figure>
+    <img src="img/cape-kiss.jpg" width="900" height="1224" fetchpriority="high" alt="Hannah and Gareth kiss on the granite above the ocean at Yallingup, her veil lifting in the wind.">
+    <figcaption>Hannah and Gareth, Yallingup. Photo: Amelia Claire Photography.</figcaption>
+  </figure>
+</section>
+
+<section class="day" id="day" aria-labelledby="day-h">
+  <header>
+    <h2 id="day-h">Morning, garden, cape</h2>
+    <p>Hannah grew up playing in the Caves House gardens and loved the ocean off this coast. She wanted both in her day.</p>
+  </header>
+
+  <div class="frame" aria-hidden="true">
+    <div class="pics">
+      <img src="img/dress.jpg" width="1100" height="825" alt="" class="on">
+      <img src="img/aisle.jpg" width="1100" height="733" alt="">
+      <img src="img/cape-walk.jpg" width="900" height="1350" alt="">
+    </div>
+    <svg class="route" viewBox="0 0 300 96"><use href="#routeArt"/></svg>
+  </div>
+
+  <ol class="steps">
+    <li class="step" data-i="0">
+      <h3><b>1</b>Getting ready</h3>
+      <p>The lace gown, off its hanger and on.</p>
+      <img src="img/dress.jpg" width="1100" height="825" loading="lazy" alt="Two frames: Hannah holds up her lace gown on its hanger, then wears it as a guest settles her veil.">
+    </li>
+    <li class="step" data-i="1">
+      <h3><b>2</b>The garden</h3>
+      <p>The ceremony, on the garden lawn. This was Carla's part of the day.</p>
+      <img src="img/aisle.jpg" width="1100" height="733" loading="lazy" alt="Hannah and Gareth walk back up the garden aisle as guests cheer under the trees.">
+    </li>
+    <li class="step" data-i="2">
+      <h3><b>3</b>The cape</h3>
+      <p>Portraits on the granite above the ocean.</p>
+      <img src="img/cape-walk.jpg" width="900" height="1350" loading="lazy" alt="Gareth leads Hannah across the coastal heath above a curving beach.">
+    </li>
+  </ol>
+
+  <svg class="route" viewBox="0 0 300 96" role="img" aria-label="A drawn line from getting ready, to the garden, to the cape.">
+    <defs>
+      <g id="routeArt">
+        <path d="M24 70 C60 40 90 78 140 56 S220 20 274 34" fill="none" stroke="#c9d3d1" stroke-width="3" stroke-linecap="round"/>
+        <path class="trail" d="M24 70 C60 40 90 78 140 56 S220 20 274 34" fill="none" stroke="#a4521f" stroke-width="3" stroke-linecap="round" style="--len:280"/>
+        <circle cx="24" cy="70" r="5" fill="#2b2722"/><circle cx="140" cy="56" r="5" fill="#2b2722"/><circle cx="274" cy="34" r="5" fill="#2b2722"/>
+        <text x="8" y="92">Morning</text><text x="120" y="84">Garden</text><text x="252" y="20">Cape</text>
+        <circle class="dot" cx="24" cy="70" r="8" fill="#24607a" stroke="#edf1f0" stroke-width="2.5"/>
+      </g>
+    </defs>
+    <use href="#routeArt"/>
+    <text class="tag" x="8" y="12">Drawn for this page, not a map</text>
+  </svg>
+</section>
+
+<section class="spread" aria-label="Details from the day">
+  <img class="a" src="img/garden-veil.jpg" width="900" height="1348" loading="lazy" alt="Hannah in the garden, holding calla lilies, her long veil caught by the breeze.">
+  <img class="b" src="img/callas.jpg" width="1100" height="824" loading="lazy" alt="Two frames: white calla lilies tied with ribbon, on the verandah and beside the invitation.">
+  <p class="cap">Calla lilies by Bohemian Flowers. Gown by Grace Loves Lace. Photos: Amelia Claire Photography.</p>
+</section>
+
+<section class="next" aria-labelledby="next-h">
+  <h2 id="next-h">What Carla would add</h2>
+  <p>This page holds one wedding, from one photographer's blog. As Carla's own site it would show more of her ceremonies, what she offers and what it costs, in her words and with her photos.</p>
+</section>
+
+<section class="ask" id="enquire" aria-labelledby="ask-h">
+  <div>
+    <h2 id="ask-h">Ask about your date</h2>
+    <p>Tell Carla where and when. This is a preview, so the form doesn't send anything yet.</p>
+    <p>Her Instagram, as the photographer credits her: <a href="https://www.instagram.com/carla_dunsboroughcelebrant/" rel="noopener">@carla_dunsboroughcelebrant</a>.</p>
+  </div>
+  <form id="f" novalidate>
+    <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name"></div>
+    <div><label for="d">Date, or the month you're thinking of</label><input id="d" name="date"></div>
+    <div><label for="w">Where</label><input id="w" name="where"></div>
+    <div><label for="m">Anything else</label><textarea id="m" name="message"></textarea></div>
+    <button class="btn" type="button">Send to Carla</button>
+    <p class="formmsg" role="status" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p>A preview made by Lampbound Studio for Carla. Not affiliated, not live.</p>
+  <p>Photos from Hannah and Gareth's wedding by Amelia Claire Photography, ameliaclairephoto.com, used for this preview only.</p>
+</footer>
+
+<div class="bar" id="bar"><a class="btn" href="#enquire">Ask Carla about your date</a></div>
+
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.querySelector('button').addEventListener('click',function(){f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+
+  var bar=document.getElementById('bar'),ask=document.getElementById('enquire');
+  var day=document.getElementById('day');
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)');var reduce=rm.matches;
+  var landscape=window.matchMedia('(max-height: 520px)');
+  var steps=[].slice.call(day.querySelectorAll('.step'));
+  var pics=[].slice.call(day.querySelectorAll('.frame .pics img'));
+  var frame=day.querySelector('.frame');
+  var dot=frame.querySelector('.dot');
+  var pos=[[24,70],[140,56],[274,34]], trailAt=[280,150,0];
+  var cur=-1;
+
+  function live(){return !reduce && !landscape.matches;}
+  function set(i){
+    if(i===cur)return; cur=i;
+    steps.forEach(function(s,k){s.classList.toggle('on',k===i);});
+    pics.forEach(function(p,k){p.classList.toggle('on',k===i);});
+    // the dot and trail live inside <use>, so move the shared art itself
+    var art=document.querySelector('#routeArt');
+    art.querySelector('.dot').setAttribute('transform','translate('+(pos[i][0]-24)+' '+(pos[i][1]-70)+')');
+    art.querySelector('.trail').style.strokeDashoffset=trailAt[i];
+  }
+  function onScroll(){
+    var r=ask.getBoundingClientRect();
+    var dr=day.getBoundingClientRect();
+    var inDay=day.classList.contains('live') && dr.top<window.innerHeight*.5 && dr.bottom>window.innerHeight*.5;
+    bar.classList.toggle('away', r.top<window.innerHeight || inDay);
+    if(!day.classList.contains('live'))return;
+    var edge=frame.getBoundingClientRect().bottom;
+    if(window.innerWidth>=900) edge=window.innerHeight*.6;
+    var i=0;
+    steps.forEach(function(s,k){ if(s.getBoundingClientRect().top < edge+8) i=k; });
+    set(i);
+  }
+  function mode(){
+    day.classList.toggle('live', live());
+    if(!live()){ set(2); }
+    cur=-1; onScroll();
+  }
+  landscape.addEventListener('change',mode);rm.addEventListener('change',function(){reduce=rm.matches;mode();});
+  mode();
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+})();
+</script>
+</body>
+</html>
