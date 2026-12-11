@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cheryl Landsberry, marriage celebrant in the Redlands (preview)</title>
+<meta name="description" content="A website idea for Cheryl Landsberry, authorised marriage celebrant on Brisbane's bayside and in the Redlands since 2003. A preview by Lampbound Studio.">
+<meta property="og:title" content="Cheryl Landsberry, marriage celebrant in the Redlands">
+<meta property="og:description" content="A website idea made by Lampbound Studio for Cheryl Landsberry. Not her official site.">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/cheryllandsberry/img/og.jpg">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/cheryllandsberry/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,400;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --water:#DCE9EC; --water-deep:#C9DDE2; --ink:#12303F; --ink-soft:#3E5866;
+  --teal:#2F7387; --sand:#E7DCC2; --marker:#B8402F; --blush:#E9C9C3; --paper:#F3F7F7;
+  --serif:"Alegreya", Georgia, serif; --sans:"Alegreya Sans", system-ui, sans-serif;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.55 var(--sans);-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--marker);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0 0 1em;text-wrap:pretty}
+.notice{background:var(--ink);color:#E6EEF0;font-size:.9rem;padding:.55rem 1rem;text-align:center}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+
+/* hero */
+.hero{padding:1.5rem 0 2.5rem}
+.hero .name{font-family:var(--serif);font-size:clamp(2.6rem,11vw,5.2rem);letter-spacing:-.01em}
+.hero .what{font-size:1.2rem;color:var(--ink-soft);max-width:34rem;margin:.9rem 0 1.4rem}
+.hero figure{margin:1.5rem 0 0}
+.hero figcaption,.credit{font-size:.85rem;color:var(--ink-soft);margin-top:.5rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7rem 1.3rem;border-radius:4px;background:var(--marker);color:#fff;font:700 1.05rem/1 var(--sans);text-decoration:none;border:0;cursor:pointer}
+.btn.quiet{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero .row{display:flex;gap:.75rem;flex-wrap:wrap}
+@media (min-width:900px){
+  .hero .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:3rem;align-items:center}
+  .hero figure{margin:0}
+}
+
+/* intro line */
+.intro{background:var(--water);padding:3rem 0}
+.intro p{font-family:var(--serif);font-style:italic;font-size:clamp(1.4rem,4.6vw,2.1rem);line-height:1.3;max-width:46rem;margin:0}
+
+/* the chart: signature moment */
+.chart{position:relative;background:var(--water);padding:0 0 3rem}
+.chart h2{font-size:clamp(1.9rem,6vw,3rem);padding:2.5rem 0 .5rem}
+.chart .lede{color:var(--ink-soft);max-width:36rem}
+.chart .layout{display:grid;gap:0}
+.map{position:sticky;top:0;z-index:2;margin:0;height:44svh;background:var(--water);padding:.4rem 0;border-bottom:1px solid var(--water-deep)}
+.map svg{width:100%;height:100%;display:block}
+.map .note{position:absolute;right:0;bottom:.3rem;font-size:.75rem;color:var(--ink-soft);font-style:italic;font-family:var(--serif)}
+.land{fill:var(--sand)}
+.neat{fill:none;stroke:var(--ink);stroke-width:1.2}
+.island{fill:var(--sand)}
+.sound{font:italic 400 9px var(--serif);fill:#7C97A2}
+.water-name{font:italic 500 13px var(--serif);fill:var(--teal);letter-spacing:.04em}
+.land-name{font:500 9.5px var(--sans);fill:var(--ink-soft);letter-spacing:.08em}
+.route{fill:none;stroke:var(--marker);stroke-width:2;stroke-dasharray:5 5}
+.pin circle.dot{fill:var(--marker)}
+.pin circle.ring{fill:none;stroke:var(--marker);stroke-width:1.5}
+.pin text{font:italic 500 12px var(--serif);fill:var(--ink)}
+.home circle{fill:var(--ink)}
+.home text{font:700 10px var(--sans);fill:var(--ink)}
+/* default (no JS, reduced motion): everything lit */
+.js-live .seg,.js-live .pin{opacity:.0;transition:opacity .7s var(--ease)}
+.js-live .pin .ring{transform-box:fill-box;transform-origin:center;transform:scale(.4);transition:transform .7s var(--ease)}
+.js-live .seg.on,.js-live .pin.on{opacity:1}
+.js-live .pin.on .ring{transform:scale(1)}
+.steps{list-style:none;margin:0;padding:1.25rem 0 0}
+.step{padding:1.25rem 0 2.25rem;min-height:62svh}
+.step .place{font-family:var(--serif);font-style:italic;color:var(--teal);font-size:1.05rem}
+.step h3{font-size:1.6rem;margin:.2rem 0 .6rem}
+.step img{border-radius:3px;margin:.9rem 0 .3rem;width:100%}
+@media (min-width:900px){
+  .chart .layout{grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
+  .map{top:6vh;height:82vh;border:0}
+  .step{min-height:80vh;padding-top:18vh}
+  .step:first-child{padding-top:8vh}
+}
+@media (max-height:500px) and (orientation:landscape){
+  .map{position:relative;height:auto;max-height:none}
+  .map svg{height:auto;max-height:80vh}
+  .step{min-height:0}
+}
+
+/* ceremonies */
+.cer{padding:3.5rem 0}
+.cer h2{font-size:clamp(1.9rem,6vw,3rem);margin-bottom:1.25rem}
+.kinds{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;font-family:var(--serif);font-size:1.35rem;margin:0 0 2rem;padding:0;list-style:none}
+.kinds li{border-bottom:2px solid var(--blush)}
+.choices{display:grid;gap:1.5rem 3rem;margin:0;padding:0;list-style:none}
+.choices h3{font-size:1.25rem;margin-bottom:.3rem}
+.choices p{color:var(--ink-soft);margin:0}
+@media (min-width:760px){.choices{grid-template-columns:1.3fr 1fr}.choices li:first-child{grid-row:span 2}.choices li:first-child h3{font-size:1.7rem}}
+
+.how{background:var(--ink);color:#E6EEF0;padding:3.5rem 0}
+.how h2{font-size:clamp(1.8rem,5.6vw,2.7rem);margin-bottom:1rem}
+.how p{max-width:40rem;color:#C9D7DC}
+.quote{margin:2.5rem 0 0;padding:0;max-width:40rem}
+.quote p{font-family:var(--serif);font-style:italic;font-size:1.45rem;line-height:1.35;color:#fff}
+.quote cite{font-style:normal;font-size:.95rem;color:#AFC3CA}
+
+/* enquiry */
+.ask{padding:3.5rem 0 7rem}
+.ask h2{font-size:clamp(1.9rem,6vw,3rem);margin-bottom:.6rem}
+form{display:grid;gap:1rem;max-width:34rem;margin-top:1.5rem}
+label{font-weight:700;display:block;margin-bottom:.3rem}
+input,textarea,select{width:100%;font:inherit;padding:.75rem;border:1.5px solid var(--ink-soft);border-radius:3px;background:#fff;color:var(--ink);min-height:48px}
+.formnote{font-size:.95rem;color:var(--ink-soft)}
+#sent{font-weight:700;color:var(--teal)}
+.other{margin-top:2rem}
+footer{border-top:1px solid var(--water-deep);padding:1.5rem 0 6.5rem;font-size:.9rem;color:var(--ink-soft)}
+
+/* thumb bar */
+.thumb{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(243,247,247,.97);border-top:1px solid var(--water-deep);display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:transform .3s var(--ease)}
+.thumb span{font-family:var(--serif);font-style:italic;font-size:1rem}
+.thumb.away{transform:translateY(110%)}
+@media (min-width:900px){.thumb{display:none}footer{padding-bottom:2rem}.ask{padding-bottom:4rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="notice">A website idea made by Lampbound Studio for Cheryl Landsberry. Not her official site.</div>
+
+<header class="hero">
+  <div class="wrap grid">
+    <div>
+      <h1 class="name">Cheryl Landsberry</h1>
+      <p class="what">Authorised marriage celebrant on Brisbane's bayside and in the Redlands since 2003. Weddings, renewals of vows, commitment ceremonies and baby namings, planned with you at her home office in Birkdale.</p>
+      <div class="row">
+        <a class="btn" href="#ask">Ask about your date</a>
+        <a class="btn quiet" href="#chart">Where she has married couples</a>
+      </div>
+    </div>
+    <figure>
+      <img src="img/p3.jpg" width="1400" height="933" fetchpriority="high" alt="Catherine and Mark sign their marriage certificate on a lawn beside the Raby Bay canal, with Cheryl standing behind them.">
+      <figcaption>Catherine and Mark sign at Raby Bay, Cheryl behind them. Photo: Papillon Studio.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main id="main">
+<section class="intro">
+  <div class="wrap"><p>Garden decks over the canal, a fig tree on the foreshore, a golf club lawn, a beach on Straddie. Cheryl's journal of 2026 weddings keeps coming back to Moreton Bay.</p></div>
+</section>
+
+<section class="chart" id="chart" aria-labelledby="chart-h">
+  <div class="wrap">
+    <h2 id="chart-h">A chart of her year</h2>
+    <p class="lede">Four weddings from Cheryl's own journal of 2026. Scroll and each one is marked on the bay.</p>
+    <div class="layout">
+      <figure class="map" aria-hidden="true">
+        <svg viewBox="0 0 400 420" preserveAspectRatio="xMidYMid meet" role="presentation">
+          <rect class="neat" x="1" y="1" width="398" height="418"/>
+          <!-- mainland, drawn for this page -->
+          <path class="land" d="M0 0 H150 C150 30 132 52 140 74 C150 96 176 88 178 108 C180 128 150 134 158 160 C166 182 196 178 200 200 C204 222 186 236 188 258 C190 286 168 300 172 330 C176 360 160 390 168 420 H0 Z"/>
+          <!-- Wellington Point spit -->
+          <path class="land" d="M140 74 C160 70 178 60 192 52 C196 56 186 66 170 78 Z"/>
+          <!-- Straddie -->
+          <path class="island" d="M322 30 C348 24 372 36 378 52 C372 120 366 220 360 330 C356 380 350 410 346 420 H324 C330 360 334 250 330 150 C328 100 318 60 322 30 Z"/>
+          <!-- Coochiemudlo -->
+          <ellipse class="island" cx="228" cy="300" rx="12" ry="8"/>
+          <text class="water-name" x="230" y="150" transform="rotate(-8 230 150)">Moreton Bay</text>
+          <text class="sound" x="250" y="90">7</text><text class="sound" x="280" y="200">5</text><text class="sound" x="240" y="230">3</text><text class="sound" x="270" y="360">4</text><text class="sound" x="215" y="70">6</text>
+          <text class="land-name" x="40" y="60">BIRKDALE</text>
+          <text class="land-name" x="40" y="215">CLEVELAND</text>
+          <text class="land-name" x="40" y="360">REDLAND BAY</text>
+          <text class="land-name" x="300" y="250" transform="rotate(-86 300 250)">NORTH STRADBROKE</text>
+          <g class="home"><circle cx="122" cy="72" r="4"/><text x="58" y="88">Home office</text></g>
+          <!-- route segments -->
+          <path class="route seg" data-seg="1" d="M126 76 C150 110 170 150 178 178"/>
+          <path class="route seg" data-seg="2" d="M178 178 C186 190 194 198 198 206"/>
+          <path class="route seg" data-seg="3" d="M198 206 C196 250 184 300 176 344"/>
+          <path class="route seg" data-seg="4" d="M176 344 C240 300 300 120 362 52"/>
+          <g class="pin" data-pin="1"><circle class="ring" cx="178" cy="178" r="11"/><circle class="dot" cx="178" cy="178" r="4"/><text x="162" y="170" text-anchor="end">Raby Bay</text></g>
+          <g class="pin" data-pin="2"><circle class="ring" cx="198" cy="206" r="11"/><circle class="dot" cx="198" cy="206" r="4"/><text x="212" y="214">G.J. Walter Park</text></g>
+          <g class="pin" data-pin="3"><circle class="ring" cx="176" cy="344" r="11"/><circle class="dot" cx="176" cy="344" r="4"/><text x="160" y="333" text-anchor="end">Redland Bay Golf Club</text></g>
+          <g class="pin" data-pin="4"><circle class="ring" cx="362" cy="52" r="11"/><circle class="dot" cx="362" cy="52" r="4"/><text x="268" y="30">Point Lookout</text></g>
+        </svg>
+        <figcaption class="note">Drawn for this page, not to scale.</figcaption>
+      </figure>
+
+      <ol class="steps">
+        <li class="step" data-step="1">
+          <p class="place">Raby Bay, Cleveland</p>
+          <h3>Catherine and Mark</h3>
+          <p>A ceremony in the garden of Catherine's parents' home, guests on the deck above the canal. They walked out together and said vows they wrote for each other, in front of a white wrought-iron heart an uncle made.</p>
+          <p class="credit">Their signing is the photo at the top of this page.</p>
+        </li>
+        <li class="step" data-step="2">
+          <p class="place">G.J. Walter Park, Cleveland</p>
+          <h3>Carly and Josh</h3>
+          <p>Four special guests and a Moreton Bay fig. Carly arrived with her dad in a 1951 Jaguar, and they took hands under the tree. Then dinner at the Grand View, where the guests thought they had come to an engagement party.</p>
+          <img src="img/p2.jpg" width="1400" height="932" loading="lazy" alt="A cream 1951 Jaguar parked on the grass while a small ceremony takes place under a huge fig tree by the bay.">
+          <p class="credit">Photo: Romana Saeheng</p>
+        </li>
+        <li class="step" data-step="3">
+          <p class="place">Redland Bay Golf Club</p>
+          <h3>Alana and Jeremy</h3>
+          <p>Short and sweet, fun and relaxed, in pale pink. As they walked back up the aisle, confetti cannons went off around them.</p>
+          <img src="img/p4.jpg" width="1400" height="934" loading="lazy" alt="Alana and Jeremy kiss in the aisle on a lawn scattered with petals while guests cheer.">
+          <p class="credit">Photo: Wildly Ever After Weddings</p>
+        </li>
+        <li class="step" data-step="4">
+          <p class="place">Point Lookout, North Stradbroke Island</p>
+          <h3>Samantha and Scott</h3>
+          <p>A wooden sun arbour with sunflowers at Deadman's Beach. Whales came close to shore, and a kookaburra sat in a nearby tree through the ceremony.</p>
+          <img src="img/p1.jpg" width="1400" height="933" loading="lazy" alt="White chairs and a wooden sun arbour with sunflowers on the grass above Deadman's Beach, the sea behind.">
+          <p class="credit">Photo: Romana Saeheng</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="cer" aria-labelledby="cer-h">
+  <div class="wrap">
+    <h2 id="cer-h">The ceremony is yours to shape</h2>
+    <ul class="kinds"><li>Weddings</li><li>Renewal of vows</li><li>Commitment ceremonies</li><li>Baby namings</li></ul>
+    <ul class="choices">
+      <li><h3>The legal words, then everything else</h3><p>Australian law needs a few set sentences from the celebrant and one from each of you. Once those are said, the rest of the ceremony can be built around you.</p></li>
+      <li><h3>Family in the ceremony</h3><p>Parents walking you in or signing as witnesses, and children given a small role that suits their age.</p></li>
+      <li><h3>Remembering people who can't be there</h3><p>A spoken word, a quiet moment, a rose or a photo on a front-row chair, or a candle.</p></li>
+      <li><h3>Your backgrounds and this place</h3><p>A reading, blessing, ritual or language from your families, and an acknowledgement of the Traditional Custodians if it matters to you.</p></li>
+      <li><h3>An unplugged ceremony</h3><p>Cheryl can ask guests to put phones away before you walk in, so they are with you rather than watching through a screen.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h">Planning with a local celebrant</h2>
+    <p>Cheryl meets couples at her home office in Birkdale, in the evenings or on weekends, to talk through the day and complete the Notice of Intended Marriage. A rehearsal is offered too.</p>
+    <p>Places she has married couples this year include the Lighthouse Restaurant and Cleveland Point, Cherbon Waters at Burbank, Sirromet at Mount Cotton, Sure Thing Chapel at Capalaba and the beaches of Straddie.</p>
+    <blockquote class="quote">
+      <p>"Cheryl was absolutely amazing and helped make our wedding day so special. She made us feel comfortable, supported and relaxed."</p>
+      <cite>Yasmyn, married at Redland Bay Golf Club, from Cheryl's blog</cite>
+    </blockquote>
+  </div>
+</section>
+
+<section class="ask" id="ask" aria-labelledby="ask-h">
+  <div class="wrap">
+    <h2 id="ask-h">Ask Cheryl about your date</h2>
+    <p class="formnote">This is a preview, so the form below doesn't send anywhere. On a real site it would send your enquiry to Cheryl.</p>
+    <form id="f" novalidate>
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name"></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email"></div>
+      <div><label for="d">Date, or roughly when</label><input id="d" name="date"></div>
+      <div><label for="k">Ceremony</label><select id="k" name="kind"><option>Wedding</option><option>Renewal of vows</option><option>Commitment ceremony</option><option>Baby naming</option></select></div>
+      <div><label for="w">Where you're thinking</label><input id="w" name="where"></div>
+      <div><label for="m">Anything else</label><textarea id="m" name="msg" rows="4"></textarea></div>
+      <button class="btn" type="submit">Send enquiry (preview)</button>
+      <p id="sent" role="status" aria-live="polite"></p>
+    </form>
+    <p class="other">For now, Cheryl's <a href="https://wellingtonpointweddingcelebrant.blogspot.com/" rel="noopener">blog</a> has a contact form, and her Instagram is <a href="https://www.instagram.com/cheryl_landsberry_marriage_cel/" rel="noopener">@cheryl_landsberry_marriage_cel</a>.</p>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">A preview made by Lampbound Studio for Cheryl Landsberry. Not affiliated, not live. Words and wedding details from Cheryl's blog; photos by the photographers named under each one.</div></footer>
+
+<div class="thumb" id="thumb"><span>Cheryl Landsberry, celebrant</span><a class="btn" href="#ask">Ask about your date</a></div>
+
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.addEventListener('submit',function(e){e.preventDefault();document.getElementById('sent').textContent='Preview only: nothing was sent.';});
+  var thumb=document.getElementById('thumb'),ask=document.getElementById('ask'),chart=document.getElementById('chart');
+  if(!('IntersectionObserver' in window))return;
+  var inChart=false,atAsk=false;
+  function bar(){thumb.classList.toggle('away',inChart||atAsk)}
+  new IntersectionObserver(function(es){es.forEach(function(x){atAsk=x.isIntersecting});bar()}).observe(ask);
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var svg=chart.querySelector('svg');
+  if(!still)chart.classList.add('js-live');
+  var steps=[].slice.call(chart.querySelectorAll('.step'));
+  function light(n){
+    svg.querySelectorAll('.pin').forEach(function(p){p.classList.toggle('on',+p.dataset.pin<=n)});
+    svg.querySelectorAll('.seg').forEach(function(s){s.classList.toggle('on',+s.dataset.seg<=n)});
+  }
+  function check(){
+    var map=chart.querySelector('.map').getBoundingClientRect();
+    var line=window.innerWidth>=900?window.innerHeight*0.6:map.bottom+40;
+    var n=0;
+    steps.forEach(function(s){if(s.getBoundingClientRect().top<line)n=+s.dataset.step});
+    var r=chart.getBoundingClientRect();
+    if(r.bottom<window.innerHeight*0.5)n=4; /* released: finished chart stays */
+    if(!still)light(n);
+    inChart=r.top<0&&r.bottom>window.innerHeight*0.6; bar();
+  }
+  var t=false;
+  window.addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(function(){t=false;check()})}},{passive:true});
+  window.addEventListener('resize',check);
+  check();
+})();
+</script>
+</body>
+</html>
