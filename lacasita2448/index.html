@@ -41,8 +41,18 @@ p{margin:0 0 1em;max-width:60ch;text-wrap:pretty}
 .hero .say{font:700 1.05rem/1.4 var(--text);color:var(--soft);margin:1rem 0 0}
 .hero .lede{font-size:1.15rem;max-width:34ch;margin:.8rem 0 1.4rem}
 .hero .act{margin:0 0 1.6rem}
-.hero .art{background:var(--forest);}
-.hero .art svg{width:100%;height:auto}
+.hero .art{margin:0;background:var(--forest)}
+.hero .art img{width:100%;height:min(86vw,62svh);object-fit:cover;object-position:50% 88%}
+figure{margin:0}
+.pic{width:100%;border-radius:6px}
+figcaption{font-size:.92rem;color:var(--soft);margin-top:.45rem}
+.intro .pic{margin-top:1.8rem;aspect-ratio:4/3;object-fit:cover}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.6rem}
+.grid .wide{grid-column:1/-1}
+.grid img{width:100%;border-radius:6px;aspect-ratio:1;object-fit:cover}
+.grid .wide img{aspect-ratio:4/3}
+.near figure{margin-top:1.6rem}.near .pic{aspect-ratio:4/5;object-fit:cover;max-width:420px}
+.book .pic{aspect-ratio:4/3;object-fit:cover}
 
 .intro .wrap{display:grid;gap:2.2rem}
 .intro .big{font:700 clamp(1.45rem,6vw,2.3rem)/1.2 var(--head);max-width:22ch;margin:0}
@@ -76,12 +86,10 @@ p{margin:0 0 1em;max-width:60ch;text-wrap:pretty}
 .inside li{padding:1.1rem 0;border-top:1px solid var(--line)}
 .inside li:last-child{border-bottom:1px solid var(--line)}
 .inside h3{margin:0 0 .3rem}.inside li p{margin:0}
-.photos{background:var(--ground2);padding:1.6rem 1.4rem;border-radius:8px}
-.photos p{margin:.5rem 0 0}
 
 .shower{background:var(--blue);color:#eef2fa}
 .shower .wrap{display:grid;gap:2rem;align-items:center}
-.shower svg{max-width:420px}
+.shower .pic{max-width:420px;aspect-ratio:3/4;object-fit:cover}
 .shower .q{font:700 clamp(1.3rem,5.2vw,1.9rem)/1.25 var(--head);max-width:24ch;margin:1.4rem 0 .4rem}
 .shower cite{color:#cbd7ee}
 
@@ -108,6 +116,7 @@ footer{background:#000;color:#d0d0c8;padding:2rem 0;font-size:.95rem}footer p{ma
 body{padding-bottom:0}.bar{display:none}
 .hero{padding-top:2.6rem}
 .hero .wrap{display:grid;grid-template-columns:1fr auto;align-items:end;gap:0 3rem}
+.hero .art{width:min(1120px,100% - 2.5rem);margin:0 auto;border-radius:6px;overflow:hidden}.hero .art img{height:min(560px,62svh);object-position:50% 80%}
 .intro .wrap,.inside .wrap{grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
 .day-head{width:min(1120px,100% - 2.5rem);margin:auto;padding:6rem 0 2rem}
 .js:not(.rm) .stage{grid-template-rows:none;grid-template-columns:1.4fr 1fr}
@@ -138,19 +147,14 @@ body{padding-bottom:0}.bar{display:none}
     </div>
     <p class="act"><a class="btn" href="https://www.airbnb.com.au/rooms/31677505">Check dates on Airbnb</a></p>
   </div>
-  <div class="art" aria-hidden="true"><svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice"><rect width="1200" height="420" fill="#a9d6e8"/><circle cx="980" cy="90" r="34" fill="#f0b429"/>
-<path d="M0 230 C60 190 120 214 170 186 C220 160 260 200 320 176 C380 150 420 196 480 172 C540 150 600 190 660 166 C720 144 770 186 830 164 C890 142 950 182 1010 160 C1070 140 1130 176 1200 158 V300 H0 Z" fill="#1f4a35"/>
-<path d="M0 280 C120 262 260 276 400 266 C560 254 720 276 880 262 C1000 252 1100 268 1200 260 V310 H0 Z" fill="#173a29"/>
-<rect y="300" width="1200" height="120" fill="#5f8a4a"/>
-<g transform="translate(380 0)"><rect x="0" y="226" width="210" height="78" fill="#3e4b53"/><path d="M6 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M13 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M20 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M27 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M34 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M41 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M48 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M55 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M62 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M69 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M76 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M83 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M90 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M97 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M104 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M111 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M118 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M125 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M132 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M139 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M146 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M153 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M160 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M167 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M174 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M181 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M188 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M195 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M202 230 V300" stroke="#334047" stroke-width="1.2"/><rect x="0" y="226" width="210" height="4" fill="#2c383f"/><rect x="0" y="300" width="210" height="4" fill="#2c383f"/><rect x="216" y="226" width="210" height="78" fill="#3e4b53"/><path d="M222 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M229 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M236 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M243 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M250 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M257 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M264 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M271 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M278 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M285 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M292 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M299 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M306 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M313 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M320 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M327 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M334 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M341 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M348 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M355 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M362 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M369 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M376 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M383 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M390 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M397 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M404 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M411 230 V300" stroke="#334047" stroke-width="1.2"/><path d="M418 230 V300" stroke="#334047" stroke-width="1.2"/><rect x="216" y="226" width="210" height="4" fill="#2c383f"/><rect x="216" y="300" width="210" height="4" fill="#2c383f"/><rect x="60" y="246" width="52" height="34" fill="#24323a"/><rect x="60" y="246" width="52" height="34" fill="#f6c766" opacity=".9"/><path d="M-18 222 H446 L454 214 H-26 Z" fill="#2c383f"/><g fill="#8b6a4a"><rect x="-14" y="222" width="6" height="86"/><rect x="208" y="222" width="6" height="86"/><rect x="430" y="222" width="6" height="86"/></g><rect x="-24" y="304" width="474" height="12" fill="#8b6a4a"/></g>
-<g transform="translate(300 110) scale(1.6)"><ellipse cx="0" cy="0" rx="9" ry="4" fill="#4c9a3f"/><path d="M-2 -1 L-12 -9 L-6 0 Z" fill="#4c9a3f"/><path d="M-2 1 L-12 8 L-6 1 Z" fill="#3c7e31"/><circle cx="8" cy="-1" r="3.4" fill="#24549c"/><path d="M5 1 L9 2 L6 3 Z" fill="#c9382a"/><path d="M10.5 -1 L13 0 L10.5 1 Z" fill="#e0742b"/><path d="M-9 0 L-16 1.5 L-9 1.5 Z" fill="#4c9a3f"/></g><g transform="translate(350 90) scale(1.3)"><ellipse cx="0" cy="0" rx="9" ry="4" fill="#4c9a3f"/><path d="M-2 -1 L-12 -9 L-6 0 Z" fill="#4c9a3f"/><path d="M-2 1 L-12 8 L-6 1 Z" fill="#3c7e31"/><circle cx="8" cy="-1" r="3.4" fill="#24549c"/><path d="M5 1 L9 2 L6 3 Z" fill="#c9382a"/><path d="M10.5 -1 L13 0 L10.5 1 Z" fill="#e0742b"/><path d="M-9 0 L-16 1.5 L-9 1.5 Z" fill="#4c9a3f"/></g>
-</svg></div>
+  <figure class="art"><img src="img/dusk-veranda.jpg" width="1200" height="1200" alt="The two containers at dusk, with string lights along the veranda and the French doors open" fetchpriority="high"></figure>
 </header>
 
 <section class="sec intro">
   <div class="wrap">
     <div>
       <p class="big">Just under 30 square metres, with a wraparound veranda, a pop out bar and a shower under the open sky.</p>
+      <img class="pic" src="img/containers-day.jpg" width="1000" height="1000" loading="lazy" alt="One of the high top containers on its posts in daylight, with a garden bed in front">
     </div>
     <div>
       <dl>
@@ -209,8 +213,12 @@ body{padding-bottom:0}.bar{display:none}
   <div class="wrap">
     <div>
       <h2>Tiny, but it works</h2>
-      <p style="margin-top:1rem">The two high top containers are light, open and airy inside,, with room for two.</p>
-      <div class="photos"><h3>Your photos go here</h3><p>This preview uses drawings for now. Your own photos of the containers, the veranda and the inside would take their place.</p></div>
+      <p style="margin-top:1rem">The two high top containers are light, open and airy inside, with room for two.</p>
+      <div class="grid">
+        <figure class="wide"><img src="img/lounge.jpg" width="1000" height="739" loading="lazy" alt="The lounge end of the container, white walls, a swivel chair and French doors"><figcaption>Sun drenched lounge with view of the forest.</figcaption></figure>
+        <figure><img src="img/bedroom.jpg" width="900" height="1350" loading="lazy" alt="The queen bed with striped green linen under a ceiling fan"><figcaption>The queen bed.</figcaption></figure>
+        <figure><img src="img/coffee.jpg" width="800" height="800" loading="lazy" alt="A gooseneck kettle, a pour over and a plunger at the coffee station"><figcaption>Your perfect brew awaits.</figcaption></figure>
+      </div>
     </div>
     <ul>
       <li><h3>The bed</h3><p>A full-size queen with a memory foam mattress and comfy linen.</p></li>
@@ -224,12 +232,7 @@ body{padding-bottom:0}.bar{display:none}
 
 <section class="sec shower">
   <div class="wrap">
-    <svg viewBox="0 0 300 340" role="img" aria-label="A drawing of an outdoor shower on a deck, with lorikeets flying over"><rect width="300" height="340" fill="#1b4280"/>
-<g transform="translate(80 60) scale(1.6)"><ellipse cx="0" cy="0" rx="9" ry="4" fill="#4c9a3f"/><path d="M-2 -1 L-12 -9 L-6 0 Z" fill="#4c9a3f"/><path d="M-2 1 L-12 8 L-6 1 Z" fill="#3c7e31"/><circle cx="8" cy="-1" r="3.4" fill="#24549c"/><path d="M5 1 L9 2 L6 3 Z" fill="#c9382a"/><path d="M10.5 -1 L13 0 L10.5 1 Z" fill="#e0742b"/><path d="M-9 0 L-16 1.5 L-9 1.5 Z" fill="#4c9a3f"/></g><g transform="translate(140 40) scale(1.3)"><ellipse cx="0" cy="0" rx="9" ry="4" fill="#4c9a3f"/><path d="M-2 -1 L-12 -9 L-6 0 Z" fill="#4c9a3f"/><path d="M-2 1 L-12 8 L-6 1 Z" fill="#3c7e31"/><circle cx="8" cy="-1" r="3.4" fill="#24549c"/><path d="M5 1 L9 2 L6 3 Z" fill="#c9382a"/><path d="M10.5 -1 L13 0 L10.5 1 Z" fill="#e0742b"/><path d="M-9 0 L-16 1.5 L-9 1.5 Z" fill="#4c9a3f"/></g><g transform="translate(200 72) scale(1.1)"><ellipse cx="0" cy="0" rx="9" ry="4" fill="#4c9a3f"/><path d="M-2 -1 L-12 -9 L-6 0 Z" fill="#4c9a3f"/><path d="M-2 1 L-12 8 L-6 1 Z" fill="#3c7e31"/><circle cx="8" cy="-1" r="3.4" fill="#24549c"/><path d="M5 1 L9 2 L6 3 Z" fill="#c9382a"/><path d="M10.5 -1 L13 0 L10.5 1 Z" fill="#e0742b"/><path d="M-9 0 L-16 1.5 L-9 1.5 Z" fill="#4c9a3f"/></g>
-<rect x="40" y="300" width="220" height="16" fill="#8b6a4a"/><rect x="40" y="316" width="220" height="24" fill="#6c5037"/>
-<rect x="196" y="120" width="8" height="180" fill="#c9cfd4"/><path d="M200 124 H150" stroke="#c9cfd4" stroke-width="8" stroke-linecap="round"/><ellipse cx="146" cy="134" rx="22" ry="7" fill="#c9cfd4"/>
-<g stroke="#a9d6e8" stroke-width="2" stroke-dasharray="6 8"><path d="M132 144 L124 292"/><path d="M140 144 L136 292"/><path d="M148 144 L148 292"/><path d="M156 144 L160 292"/><path d="M164 144 L172 292"/></g>
-<rect x="208" y="210" width="12" height="16" fill="#8b6a4a"/></svg>
+    <img class="pic" src="img/outdoor-shower.jpg" width="900" height="1200" loading="lazy" alt="The outdoor shower: a brass rain head against green herringbone tiles, with trees beyond">
     <div>
       <h2>Look up in the shower</h2>
       <p style="margin-top:1rem">The outdoor shower is on the south side deck, fully private, with hot and cold running water. Rinse off after the beach and watch the lorikeets go over.</p>
@@ -249,6 +252,7 @@ body{padding-bottom:0}.bar{display:none}
         <li><span>The beach and the town centre</span><b>a few minutes</b></li>
       </ul>
       <p style="margin-top:1.2rem;color:var(--soft)">In a quiet cul de sac.</p>
+      <figure><img class="pic" src="img/kangaroo.jpg" width="900" height="1200" loading="lazy" alt="A kangaroo lying in the grass under a banana plant"><figcaption>Our resident kangaroo.</figcaption></figure>
     </div>
     <div class="said">
       <h2>Guests wrote</h2>
@@ -269,10 +273,11 @@ body{padding-bottom:0}.bar{display:none}
       <dl><dt>Guests</dt><dd>Up to 2 adults</dd><dt>Bed</dt><dd>One queen</dd><dt>Hosts</dt><dd>Dana and CJ, on the same block</dd></dl>
       <a class="btn" href="https://www.airbnb.com.au/rooms/31677505">Check dates on Airbnb</a>
     </div>
+    <img class="pic" src="img/veranda-doors.jpg" width="1000" height="1000" loading="lazy" alt="The veranda with two chairs and the French doors open">
   </div>
 </section>
 </main>
-<footer><div class="wrap"><p>A preview made by Lampbound Studio for La Casita 2448. Not affiliated, not live. Words are from the La Casita 2448 listing on Airbnb, reviews from Airbnb, and the drawings are ours. Booking goes to Airbnb for now; a booking page of your own would go here.</p></div></footer>
+<footer><div class="wrap"><p>A preview made by Lampbound Studio for La Casita 2448. Not affiliated, not live. Words and photos are from the La Casita 2448 listing on Airbnb, reviews from Airbnb, and the day scene is drawn by us. Booking goes to Airbnb for now; a booking page of your own would go here.</p></div></footer>
 <div class="bar"><span>La Casita 2448</span><a class="btn" href="https://www.airbnb.com.au/rooms/31677505">Check dates</a></div>
 <script>
 (function(){
