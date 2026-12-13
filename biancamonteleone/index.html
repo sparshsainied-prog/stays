@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bianca Celebrates | Bianca Monteleone, authorised celebrant in Adelaide</title>
+<meta name="description" content="Bianca Monteleone, authorised celebrant in Norwood, Adelaide. Weddings, elopements, vow renewals and baby namings. A preview by Lampbound Studio.">
+<meta property="og:title" content="Bianca Celebrates | Authorised celebrant in Adelaide">
+<meta property="og:description" content="Where every story is honoured with warmth and heart. A preview by Lampbound Studio.">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/biancamonteleone/img/og.jpg">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/biancamonteleone/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 30V14a10 10 0 0 1 20 0v16z' fill='%23A9B39E'/%3E%3Crect x='14' y='14' width='4' height='12' fill='%23fff'/%3E%3Cpath d='M16 7c2 3 2 5 0 6c-2-1-2-3 0-6z' fill='%23E8962C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400;0,600;0,700;1,400&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<style>
+/* Tokens come from Bianca's own logo: a candle standing in a soft sage arch, her name in a
+   flowing script, "CELEBRATES" in spaced capitals. The sage is her brand colour, not a default
+   (slop-ok). Night and flame are the candle once it is lit, used only in the signature moment
+   and the buttons. Familjen Grotesk: a warm grotesk close to the capitals in her logo, easy to
+   read for grandparents on a phone. Mrs Saint Delafield: a script like the one in her logo,
+   used for her first name only. */
+:root{
+  --ground:#F1F2EE;
+  --ground-2:#E2E6DC;
+  --sage:#A9B39E;      /* slop-ok: her logo */
+  --moss:#3D4836;
+  --ink:#211E1D;
+  --ink-soft:#55524D;
+  --night:#1B1A1F;
+  --flame:#E8962C;
+  --wax:#FBF8F1;
+  --r-s:6px; --r-arch:999px 999px 10px 10px;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --text:"Familjen Grotesk",system-ui,sans-serif;
+  --script:"Mrs Saint Delafield",cursive;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.0625rem/1.6 var(--text);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance;font-weight:700}
+p{margin:0 0 1em;text-wrap:pretty}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:var(--r-s);z-index:50}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--moss);outline-offset:3px}
+.night :focus-visible,.thumb :focus-visible{outline-color:var(--flame)}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+.notice{background:var(--ink);color:#E4E2DC;font-size:.85rem;padding:8px 20px;text-align:center}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:.14em;font-size:.82rem}
+.brand svg{width:26px;height:32px;flex:none}
+.top .ask{font-weight:600;text-decoration:none;border-bottom:2px solid var(--flame);padding:8px 0}
+
+/* hero */
+.hero{display:grid;gap:24px;padding:10px 0 48px}
+.hero .name{font-family:var(--script);font-weight:400;font-size:clamp(4.6rem,24vw,8.5rem);line-height:.9;color:var(--moss);margin:0 0 -6px}
+.hero .word{letter-spacing:.32em;font-weight:600;font-size:.9rem;margin:0 0 20px;padding-left:.2em}
+.hero h1{font-size:clamp(1.45rem,6vw,2.3rem);max-width:20ch}
+.hero .line{font-size:1.15rem;margin:12px 0 18px;color:var(--ink-soft);max-width:34ch}
+.hero .where{font-size:.98rem;margin:0 0 22px;max-width:40ch}
+.btn{display:inline-block;background:var(--moss);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:var(--r-s);min-height:48px}
+.btn:hover{background:#2E3829}
+.portrait{border-radius:var(--r-arch);overflow:hidden;background:var(--ground-2);max-width:360px;justify-self:start}
+.portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%}
+@media (min-width:820px){
+  .hero{grid-template-columns:1.15fr .85fr;align-items:end;padding:30px 0 80px}
+  .portrait{justify-self:end;max-width:400px}
+}
+
+/* about */
+.about{padding:56px 0;border-top:1px solid var(--ground-2)}
+.about h2{font-size:clamp(1.7rem,6vw,2.6rem);margin-bottom:18px}
+.about .cols{display:grid;gap:8px}
+.about .honey{font-size:clamp(1.2rem,4.4vw,1.5rem);line-height:1.4;color:var(--moss);max-width:30ch}
+@media (min-width:820px){.about .cols{grid-template-columns:.9fr 1.1fr;gap:56px}}
+
+/* signature moment: the candle in her logo */
+.night{background:var(--night);color:#ECE9E2;padding:64px 0 40px}
+.night .intro h2{font-size:clamp(1.8rem,6.6vw,3rem);max-width:16ch}
+.night .intro p{color:#BDB8AE;max-width:40ch;margin-top:12px}
+.moment{position:relative;margin-top:28px}
+.stage{position:sticky;top:0;height:40svh;display:flex;align-items:center;justify-content:center;z-index:2;background:var(--night)}
+.stage svg{height:88%;width:auto;overflow:visible}
+.arch-fill{fill:#2A2A2C;transition:fill .7s var(--ease)}
+.glow{opacity:0;transform-origin:110px 120px;transform:scale(.6);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.flame{opacity:0;transform-origin:110px 112px;transform:scale(.2);transition:opacity .5s var(--ease),transform .7s var(--ease)}
+.wick{stroke:#6B6660;transition:stroke .5s}
+.drip{opacity:0;transition:opacity .6s var(--ease) .2s}
+.stage[data-step="1"] .wick{stroke:#2B2724}
+.stage[data-step="2"] .flame{opacity:1;transform:scale(.45)}
+.stage[data-step="2"] .glow{opacity:.35;transform:scale(.7)}
+.stage[data-step="3"] .flame,.stage[data-step="4"] .flame{opacity:1;transform:scale(.8)}
+.stage[data-step="3"] .glow{opacity:.6;transform:scale(.9)}
+.stage[data-step="3"] .arch-fill{fill:#55604C}
+.stage[data-step="4"] .flame{transform:scale(1)}
+.stage[data-step="4"] .glow{opacity:1;transform:scale(1.1)}
+.stage[data-step="4"] .arch-fill{fill:var(--sage)}
+.stage[data-step="4"] .drip{opacity:1}
+.steps{list-style:none;margin:0;padding:12px 0 4svh;position:relative;z-index:1}
+.step{min-height:27svh;padding:14px 0;opacity:.45;transition:opacity .5s var(--ease)}
+.step.on{opacity:1}
+.step h3{font-size:1.35rem;margin-bottom:8px;color:#fff}
+.step p{color:#CFCAC0;max-width:38ch;margin:0}
+.step .n{display:block;font-size:.85rem;color:var(--flame);margin-bottom:6px;font-weight:600}
+.after{color:#BDB8AE;max-width:44ch;padding-top:8px}
+@media (min-width:820px){
+  .moment{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .stage{height:100svh;top:0}
+  .steps{padding:30svh 0 30svh}
+  .step{min-height:52svh}
+}
+@media (orientation:landscape) and (max-height:520px){
+  .moment{display:block}
+  .stage{position:relative;height:42vh}
+  .steps{padding:0}.step{min-height:0;opacity:1}
+}
+
+/* packages */
+.packages{padding:64px 0}
+.packages h2{font-size:clamp(1.7rem,6vw,2.6rem);margin-bottom:10px}
+.packages .lead{color:var(--ink-soft);max-width:46ch}
+.pk{display:grid;gap:0;margin-top:26px;border-top:2px solid var(--ink)}
+.pk article{padding:24px 0;border-bottom:1px solid #C9CCC2}
+.pk h3{font-size:1.4rem}
+.pk .tag{font-style:italic;color:var(--moss);margin:6px 0 12px}
+.pk ul{margin:0;padding-left:1.1em}
+.pk li{margin-bottom:6px}
+.pk li b{font-weight:600}
+@media (min-width:820px){.pk article{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}}
+.note{font-size:.95rem;color:var(--ink-soft);margin-top:18px}
+
+/* words */
+.words{background:var(--ground-2);padding:56px 0}
+.words blockquote{margin:0;font-size:clamp(1.25rem,4.8vw,1.8rem);line-height:1.38;max-width:34ch}
+.words cite{display:block;font-style:normal;margin-top:14px;font-size:1rem;color:var(--ink-soft)}
+
+/* other ceremonies */
+.other{padding:64px 0}
+.other h2{font-size:clamp(1.7rem,6vw,2.6rem);margin-bottom:22px}
+.other .grid{display:grid;gap:28px}
+.other dl{margin:0}
+.other dt{font-weight:700;font-size:1.15rem;margin-top:18px}
+.other dt:first-child{margin-top:0}
+.other dd{margin:4px 0 0;color:var(--ink-soft);max-width:44ch}
+.other figure{margin:0;max-width:320px}
+.other figure img{border-radius:var(--r-arch)}
+@media (min-width:820px){.other .grid{grid-template-columns:1.3fr .7fr;align-items:start}}
+
+/* areas */
+.areas{padding:0 0 56px}
+.areas h2{font-size:1.4rem;margin-bottom:12px}
+.areas ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.areas li{border:1px solid var(--sage);padding:8px 14px;border-radius:999px;font-size:.98rem}
+.areas .inc{margin-top:22px;max-width:46ch}
+
+/* enquire */
+.enquire{background:var(--moss);color:#F1F2EE;padding:64px 0 80px}
+.enquire h2{font-size:clamp(1.8rem,6.6vw,2.8rem);margin-bottom:10px}
+.enquire .direct{margin:0 0 26px}
+.enquire .direct a{font-weight:600}
+form{display:grid;gap:14px;max-width:560px}
+label{display:block;font-weight:600;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;padding:12px;border-radius:var(--r-s);border:1px solid #8A9480;background:#FBFBF8;color:var(--ink);min-height:48px}
+textarea{min-height:120px}
+.err{color:#FFD9A8;font-size:.95rem;margin-top:6px;min-height:0}
+.form-note{font-size:.92rem;color:#D3D8CB}
+.send{background:var(--flame);color:var(--night);border:0;font:inherit;font-weight:700;padding:14px 22px;border-radius:var(--r-s);min-height:48px;cursor:pointer;justify-self:start}
+.status{font-weight:600;min-height:1.4em}
+.ack{margin-top:36px;max-width:52ch;font-size:.95rem;color:#D3D8CB}
+
+footer{background:var(--ink);color:#C9C5BD;padding:28px 0 100px;font-size:.92rem}
+footer p{margin:0 0 6px}
+
+/* thumb bar */
+.thumb{position:fixed;left:12px;right:12px;bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--night);color:#fff;padding:10px 10px 10px 16px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.25);transform:translateY(140%);transition:transform .3s var(--ease);z-index:20}
+.thumb.show{transform:none}
+.thumb span{font-size:.95rem}
+.thumb a{background:var(--flame);color:var(--night);text-decoration:none;font-weight:700;padding:12px 16px;border-radius:8px;min-height:44px}
+@media (min-width:820px){.thumb{left:auto;right:20px;width:360px}}
+@media (orientation:landscape) and (max-height:520px){.thumb{display:none}}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important}
+  .moment{display:block}
+  .stage{position:relative;height:auto;padding:10px 0}
+  .stage svg{height:220px}
+  .steps{padding:0}.step{min-height:0;opacity:1}
+  .thumb{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice">A website idea made by Lampbound Studio for Bianca Monteleone. Not her official site.</div>
+
+<header class="top">
+  <a class="brand" href="#main" aria-label="Bianca Celebrates, top of page">
+    <svg viewBox="0 0 26 32" aria-hidden="true"><path d="M1 31V13a12 12 0 0 1 24 0v18z" fill="#A9B39E"/><rect x="11" y="13" width="4" height="13" rx="1" fill="#FBF8F1"/><path d="M13 6c2 3 2 5 0 6c-2-1-2-3 0-6z" fill="#E8962C"/></svg>
+    BIANCA CELEBRATES
+  </a>
+  <a class="ask" href="#enquire">Ask about your date</a>
+</header>
+
+<main id="main">
+<section class="wrap hero" aria-labelledby="hero-title">
+  <div>
+    <p class="name" aria-hidden="true">Bianca</p>
+    <p class="word" aria-hidden="true">CELEBRATES</p>
+    <h1 id="hero-title">Bianca Monteleone, authorised celebrant in Adelaide</h1>
+    <p class="line">Where every story is honoured with warmth and heart.</p>
+    <p class="where">Weddings, elopements, vow renewals and baby namings, from her home base in Norwood to the Adelaide Hills, the Barossa Valley and McLaren Vale.</p>
+    <a class="btn" id="hero-ask" href="#enquire">Ask about your date</a>
+  </div>
+  <figure class="portrait">
+    <img src="img/bianca.jpg" width="800" height="1200" alt="Bianca Monteleone smiling, in a pale green satin dress" fetchpriority="high">
+  </figure>
+</section>
+
+<section class="about" aria-labelledby="about-title">
+  <div class="wrap cols">
+    <div>
+      <h2 id="about-title">Hi there, I'm Bianca</h2>
+      <p class="honey">I've been compared to Miss Honey from Matilda, which I'll happily take as one of the loveliest compliments.</p>
+    </div>
+    <div>
+      <p>Ever since I was a child, weddings felt like stepping into a fairytale. Being a bridesmaid at my cousin's wedding is when I knew I wanted to help other couples make memories that meaningful.</p>
+      <p>I'm also a pre-school and primary teacher, with a Bachelor of Early Childhood Education (Honours) and years in inclusive education. It taught me how much respectful relationships matter, and I bring that to every couple: listening to your story, your values and your personalities, then writing a ceremony that sounds like the two of you.</p>
+      <p>Big celebration, an intimate wedding with just you and your witnesses, or something in between, I'll guide you through the legal side, help with your vows, and be the calm presence on the day.</p>
+    </div>
+  </div>
+</section>
+
+<section class="night" aria-labelledby="sig-title">
+  <div class="wrap">
+    <div class="intro">
+      <h2 id="sig-title">The Signature Experience, lit one step at a time</h2>
+      <p>The candle in Bianca's logo, from the first chat to the moment you're married.</p>
+    </div>
+    <div class="moment">
+      <div class="stage" id="stage" data-step="0" aria-hidden="true">
+        <svg viewBox="0 0 220 300" role="presentation">
+          <defs>
+            <radialGradient id="g" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#E8962C" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#E8962C" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <path class="arch-fill" d="M20 296V110a90 90 0 0 1 180 0v186z"/>
+          <circle class="glow" cx="110" cy="120" r="90" fill="url(#g)"/>
+          <rect x="94" y="128" width="32" height="150" rx="4" fill="#FBF8F1"/>
+          <path class="drip" d="M120 128v26a5 5 0 0 1-10 0v-26z" fill="#EFE9DC"/>
+          <line class="wick" x1="110" y1="128" x2="110" y2="114" stroke-width="3" stroke-linecap="round"/>
+          <g class="flame">
+            <path d="M110 62c16 22 18 38 0 52c-18-14-16-30 0-52z" fill="#E8962C"/>
+            <path d="M110 84c7 10 8 18 0 26c-8-8-7-16 0-26z" fill="#FFE3A6"/>
+          </g>
+        </svg>
+      </div>
+      <ol class="steps" id="steps">
+        <li class="step" data-step="1"><span class="n">First</span><h3>Let's get acquainted</h3><p>A complimentary, no-obligation first chat about your plans, in person or by video.</p></li>
+        <li class="step" data-step="2"><span class="n">Then</span><h3>Your story, your ceremony</h3><p>A personalised script, written to reflect your relationship and your love story.</p></li>
+        <li class="step" data-step="3"><span class="n">Behind the scenes</span><h3>The legalities, taken care of</h3><p>Preparation, completion and lodgement of all the marriage paperwork.</p></li>
+        <li class="step" data-step="4"><span class="n">On the day</span><h3>The moment that matters</h3><p>Your marriage solemnised, the legal words included, and a commemorative certificate to keep.</p></li>
+      </ol>
+    </div>
+    <p class="after">Also in the Signature Experience: a planning meeting, a PA and microphone if you need one, help with your music, a check-in before the day, travel within her area, and support by phone and email throughout your planning.</p>
+  </div>
+</section>
+
+<section class="wrap packages" aria-labelledby="pk-title">
+  <h2 id="pk-title">Three ways to say I do</h2>
+  <p class="lead">Pick the one that fits your day, then ask Bianca for pricing.</p>
+  <div class="pk">
+    <article>
+      <div><h3>The Signature Experience</h3><p class="tag">A love story worth celebrating, every step of the way.</p></div>
+      <ul>
+        <li><b>Let's get acquainted:</b> a free first consultation</li>
+        <li><b>A little planning goes a long way:</b> one dedicated planning meeting</li>
+        <li><b>Your story, your ceremony:</b> a personalised script</li>
+        <li><b>Soundtrack to your love story:</b> PA and microphone if needed</li>
+        <li><b>The moment that matters:</b> solemnisation and a commemorative certificate</li>
+      </ul>
+    </article>
+    <article>
+      <div><h3>The intimate experience</h3><p class="tag">Elopements. Just because you're keeping things small doesn't mean they have to mean any less.</p></div>
+      <ul>
+        <li><b>Let's get acquainted:</b> a free first consultation</li>
+        <li><b>Short, sweet and personal:</b> a script that captures the heart of your relationship</li>
+        <li><b>I'll come to you:</b> travel to your elopement spot, within her area</li>
+      </ul>
+    </article>
+    <article>
+      <div><h3>The Little Legal Affair</h3><p class="tag">Just the two of you, making it official.</p></div>
+      <ul>
+        <li><b>The paperwork, taken care of:</b> one meeting to complete the legal documents</li>
+        <li><b>The legalities, sorted:</b> preparation and lodgement of everything required</li>
+        <li><b>The final countdown:</b> a check-in before the ceremony</li>
+      </ul>
+    </article>
+  </div>
+  <p class="note">Once your marriage is registered, Bianca can guide you on getting your official marriage certificate (that certificate costs extra).</p>
+</section>
+
+<section class="words" aria-label="What a couple said">
+  <div class="wrap">
+    <blockquote>
+      <p>"Bianca made our day feel truly special. She was warm, professional, and handled everything so smoothly that we could just relax and enjoy every moment."</p>
+      <cite>Thomas and Savannah</cite>
+    </blockquote>
+  </div>
+</section>
+
+<section class="wrap other" aria-labelledby="other-title">
+  <h2 id="other-title">Other moments worth marking</h2>
+  <div class="grid">
+    <dl>
+      <dt>Baby namings</dt><dd>Joyful, meaningful ceremonies to welcome your little one.</dd>
+      <dt>Vow renewals</dt><dd>For a milestone, or simply to say it all again, built around your story together.</dd>
+      <dt>Funerals and memorials</dt><dd>Gentle, compassionate support, and a ceremony that reflects their story and the love they leave behind.</dd>
+      <dt>Other life events</dt><dd>Commitment ceremonies, coming-of-age celebrations, pet memorials and other milestones that matter to you.</dd>
+    </dl>
+    <figure><img src="img/dress.jpg" width="1000" height="1000" alt="A small white dress with puffed sleeves on a hanger" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="wrap areas" aria-labelledby="areas-title">
+  <h2 id="areas-title">Where Bianca marries couples</h2>
+  <ul>
+    <li>Adelaide CBD</li><li>North Adelaide</li><li>Adelaide Hills</li><li>Barossa Valley</li><li>McLaren Vale</li>
+  </ul>
+  <p class="inc">An inclusive space where every love story is honoured.</p>
+</section>
+
+<section class="enquire" id="enquire" aria-labelledby="enq-title">
+  <div class="wrap">
+    <h2 id="enq-title">Ask about your date</h2>
+    <p class="direct">Or call Bianca on <a href="tel:0432695126">0432 695 126</a>, or message her on Instagram at <a href="https://www.instagram.com/biancacelebrates" rel="noopener">@biancacelebrates</a>.</p>
+    <form id="form" method="dialog" novalidate>
+      <div><label for="f-name">Your names</label><input id="f-name" name="name" autocomplete="name" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+      <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" aria-describedby="e-email"><p class="err" id="e-email"></p></div>
+      <div><label for="f-type">What are you planning?</label>
+        <select id="f-type" name="type"><option>Wedding ceremony</option><option>Elopement</option><option>Vow renewal</option><option>Baby naming</option><option>Funeral or memorial</option><option>Other life event</option></select></div>
+      <div><label for="f-date">Date, if you have one</label><input id="f-date" name="date" type="date"></div>
+      <div><label for="f-msg">Tell her a little about you</label><textarea id="f-msg" name="msg"></textarea></div>
+      <p class="form-note">This is a preview, so the form doesn't send anything yet.</p>
+      <button class="send" type="submit">Send enquiry</button>
+      <p class="status" id="status" role="status"></p>
+    </form>
+    <p class="ack">I acknowledge the Kaurna people as the Traditional Custodians of the land on which I live, work and celebrate. I pay my respects to Kaurna Elders past and present, and recognise their continuing connection to Country, culture and community.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>A preview made by Lampbound Studio for Bianca Monteleone. Not affiliated, not live.</p>
+    <p>Words from Bianca's own site and directory profile.</p>
+  </div>
+</footer>
+
+<div class="thumb" id="thumb"><span>Bianca Celebrates</span><a href="#enquire">Ask about your date</a></div>
+
+<script>
+(function(){
+  var stage=document.getElementById('stage');
+  var steps=[].slice.call(document.querySelectorAll('.step'));
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var landscape=window.matchMedia('(orientation: landscape) and (max-height: 520px)');
+  var thumb=document.getElementById('thumb');
+  var hero=document.getElementById('hero-ask');
+  var enq=document.getElementById('enquire');
+  var sig=document.querySelector('.night');
+  var ticking=false;
+  function update(){
+    ticking=false;
+    var vh=window.innerHeight;
+    if(reduce.matches||landscape.matches){
+      stage.setAttribute('data-step','4');
+      steps.forEach(function(s){s.classList.add('on');});
+    }else{
+      var line=stage.getBoundingClientRect().bottom;
+      if(window.innerWidth>=820) line=vh*0.6;
+      var n=0;
+      steps.forEach(function(s,i){
+        var on=s.getBoundingClientRect().top<line+(window.innerWidth>=820?0:48);
+        if(on) n=i+1;
+        s.classList.toggle('on',on);
+      });
+      stage.setAttribute('data-step',String(n));
+    }
+    var hb=hero.getBoundingClientRect().bottom;
+    var sr=sig.getBoundingClientRect();
+    var inSig=sr.top<vh*0.5&&sr.bottom>vh*0.5;
+    var atForm=enq.getBoundingClientRect().top<vh;
+    thumb.classList.toggle('show',hb<0&&!inSig&&!atForm);
+  }
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(update);}}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  update();
+
+  var form=document.getElementById('form');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=true;
+    var name=form.name.value.trim(), email=form.email.value.trim();
+    var en=document.getElementById('e-name'), ee=document.getElementById('e-email');
+    en.textContent='';ee.textContent='';
+    form.name.removeAttribute('aria-invalid');form.email.removeAttribute('aria-invalid');
+    if(!name){en.textContent='Please add your names.';form.name.setAttribute('aria-invalid','true');ok=false;}
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ee.textContent='Please check your email address.';form.email.setAttribute('aria-invalid','true');ok=false;}
+    var st=document.getElementById('status');
+    if(!ok){st.textContent='';(name?form.email:form.name).focus();return;}
+    st.textContent='Thanks. This preview doesn’t send enquiries, so nothing was sent.';
+  });
+})();
+</script>
+</body>
+</html>
