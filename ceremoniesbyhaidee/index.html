@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ceremonies by Haidee | Haidee Sullivan, celebrant in the Riverina (preview)</title>
+<meta name="description" content="A preview site for Ceremonies by Haidee, Haidee Sullivan, authorised civil celebrant for the Riverina.">
+<meta property="og:title" content="Ceremonies by Haidee, a preview">
+<meta property="og:description" content="Haidee Sullivan, celebrant for the Riverina, as a one-page site.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/ceremoniesbyhaidee/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/ceremoniesbyhaidee/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231f2e1c'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='%23e46a33' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+/* Haidee's ceremonies are country ones in the Riverina, and she runs the show with a folder in hand.
+   Colours come from her own photos: gum-leaf green for the ground, the poppy orange of her floral dress,
+   wheat-paddock gold and a dry-grass paper for the running sheet. Caprasimo is a soft, chunky display face
+   with the cheer of a country show sign; Figtree is plain and easy to read on a phone. */
+:root{
+  --gum:#1f2e1c; --gum-2:#2a3d26; --leaf:#4f6b3a;
+  --paper:#f0ece2; --paper-soft:#cfd6c4; --ink:#1f2e1c;
+  --poppy:#e46a33; --poppy-ink:#1d0f06; --wheat:#e6c26e; --blush:#f2b9a6;
+  --display:"Caprasimo", Georgia, serif; --text:"Figtree", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--gum);color:var(--paper);font:400 1.0625rem/1.6 var(--text)}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--wheat)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--wheat);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--paper);color:var(--ink);padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--paper);color:var(--ink);font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:var(--ink)}
+.note a:focus-visible{outline-color:var(--ink)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem}
+.word{font:400 1.15rem/1 var(--display);color:var(--paper);text-decoration:none}
+.top nav a{font-weight:600;font-size:.95rem;text-decoration:none;padding:.7rem .2rem;display:inline-block}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;text-wrap:balance}
+p{text-wrap:pretty}
+.check{background:#fff3c4;color:#3d3000;border:1px dashed #8a6d00;padding:.1rem .4rem;font:400 .85rem/1.5 var(--text)}
+.credit{font-size:.82rem;color:var(--paper-soft);margin-top:.45rem}
+
+.hero{padding:.4rem 1.25rem 3rem}
+.hero h1{font-size:clamp(2.8rem,14vw,6rem);color:var(--paper)}
+.hero h1 span{display:block;color:var(--wheat)}
+.hero .who{margin-top:1rem;font-size:1.15rem;max-width:33ch}
+.hero .who b{font-weight:800}
+.trio{list-style:none;padding:0;margin-top:1rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.trio li{border:2px solid var(--leaf);border-radius:999px;padding:.2rem .8rem;font-weight:600;font-size:.95rem}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;background:var(--poppy);color:var(--poppy-ink);font-weight:800;text-decoration:none;padding:.85rem 1.3rem;border-radius:6px;min-height:48px}
+.btn:hover{background:#f07c45}
+.hero figure{margin-top:2rem;max-width:520px}
+.hero figure img{border-radius:6px}
+
+/* Signature moment: Haidee's running sheet. The card ticks itself off as you scroll, from the
+   weekend weddings she ran at 8 to a couple hitched, while the photo beside it moves with each step. */
+.sheet{position:relative;height:230vh;height:230svh;background:var(--gum-2)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1rem;padding:1rem 1.25rem calc(1rem + env(safe-area-inset-bottom));overflow:hidden}
+.frame{position:relative;width:min(88vw,420px);height:min(34svh,520px);border-radius:6px;overflow:hidden;background:var(--leaf)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s ease-out}
+.frame img.on{opacity:1}
+.card{width:min(88vw,420px);background:var(--paper);color:var(--ink);border-radius:4px;padding:1rem 1.1rem 1.1rem;box-shadow:0 10px 24px rgba(0,0,0,.28);transform:rotate(-1.2deg)}
+.card h2{font-size:1.35rem;color:var(--ink);display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.card h2 small{font:600 .8rem/1 var(--text);color:#5d6b52}
+.card ol{list-style:none;padding:0;margin-top:.6rem}
+.card li{display:grid;grid-template-columns:1.9rem 1fr;align-items:center;gap:.5rem;padding:.42rem 0;border-top:1px dashed #b9b29f;font-weight:600;line-height:1.3}
+.card li span{transition:color .3s}
+.card li.done span{color:#58624e}
+.card svg{width:1.6rem;height:1.6rem;display:block}
+.card .box{fill:none;stroke:#8c8471;stroke-width:1.6}
+.card .tick{fill:none;stroke:var(--poppy);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:30;stroke-dashoffset:30}
+.say{width:min(88vw,420px);min-height:4.6em;position:relative}
+.say p{position:absolute;inset:0 0 auto 0;opacity:0;transition:opacity .3s ease-out;font-size:1rem}
+.say p.on{opacity:1}
+.no-motion .sheet{height:auto}
+.no-motion .stage{position:static;height:auto;padding:3.5rem 1.25rem}
+.no-motion .say{min-height:0}
+.no-motion .say p{position:static;opacity:1;margin-top:.6rem}
+.no-motion .frame img{opacity:0}.no-motion .frame img:first-child{opacity:1}
+
+section.body{padding:3.5rem 1.25rem;max-width:64rem}
+section.body h2{font-size:clamp(2rem,9vw,3.3rem)}
+section.body p{margin-top:1rem;max-width:40rem}
+.split{border-top:1px solid rgba(240,236,226,.18)}
+.age{margin-top:1.6rem;max-width:40rem;padding:1.1rem 1.2rem;background:var(--leaf);border-radius:6px}
+.age b{font:400 2.4rem/1 var(--display);color:var(--wheat);display:block}
+.age p{margin-top:.4rem}
+.duo{display:grid;gap:1.4rem;margin-top:1.8rem}
+.duo img{border-radius:6px}
+.wide{margin-top:2rem;max-width:56rem}
+.wide img{border-radius:6px}
+.price{margin-top:1.2rem;font-weight:800;font-size:1.1rem;color:var(--wheat)}
+.enq{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:.7rem}
+footer{padding:2rem 1.25rem 7rem;border-top:1px solid rgba(240,236,226,.18);font-size:.9rem;color:var(--paper-soft)}
+footer p+p{margin-top:.5rem}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(31,46,28,.97);border-top:1px solid rgba(240,236,226,.25);z-index:10;transition:transform .25s ease}
+.bar.away{transform:translateY(110%)}
+.bar a{background:var(--poppy);color:var(--poppy-ink);text-decoration:none;font-weight:800;padding:.8rem 1.4rem;border-radius:6px;min-height:48px;width:100%;max-width:26rem;text-align:center;display:flex;align-items:center;justify-content:center}
+@media (min-width:900px){
+  .hero{padding:2rem 4rem 4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:0 4rem;align-items:start}
+  .hero figure{margin-top:1rem;grid-row:1/4;grid-column:2}
+  .stage{display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:4rem;row-gap:1rem;align-content:center;justify-content:center}
+  .frame{grid-row:1/3;width:min(36vw,440px);height:min(78svh,640px)}
+  .card,.say{width:26rem}
+  .say{align-self:start}
+  section.body{padding:5rem 4rem}
+  .duo{grid-template-columns:1fr 1fr;max-width:56rem}
+  .bar{display:none}
+  footer{padding:2rem 4rem}
+}
+@media (max-height:700px) and (orientation:portrait){.frame{height:26svh}.card li{padding:.3rem 0}.say p{font-size:.95rem}}
+@media (max-height:520px) and (orientation:landscape){
+  .sheet{height:auto}.stage{position:static;height:auto;padding:2.5rem 1.25rem;flex-direction:row;flex-wrap:wrap;align-items:flex-start}
+  .hero figure{max-width:280px}.frame{height:220px;width:300px}.say{min-height:0}.say p{position:static;opacity:1;margin-top:.6rem}
+  .bar{display:none}
+}
+@media (prefers-reduced-motion:reduce){.sheet{height:auto}.stage{position:static;height:auto}.frame img,.say p,.card li span{transition:none}}
+</style>
+<noscript><style>.sheet{height:auto}.stage{position:static;height:auto}.say{min-height:0}.say p{position:static;opacity:1;margin-top:.6rem}.frame img:first-child{opacity:1}.card .tick{stroke-dashoffset:0}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A website idea made by Lampbound Studio for Ceremonies by Haidee. Not Haidee's official site. <a href="#enquire">The enquiry button opens the form Haidee already uses.</a></p>
+<header class="top">
+  <a class="word" href="#main">Ceremonies by Haidee</a>
+  <nav aria-label="Page"><a href="#enquire">Enquire</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero">
+    <h1>Ceremonies <span>by Haidee</span></h1>
+    <div>
+      <p class="who"><b>Haidee Sullivan</b>, authorised civil celebrant in Narrandera, marrying couples across the Riverina and surrounding areas.</p>
+      <ul class="trio"><li>Fun</li><li>Friendly</li><li>Fuss-free</li></ul>
+      <div class="btns"><a class="btn" href="#enquire">Ask Haidee about your date</a></div>
+    </div>
+    <figure>
+      <img src="img/platform.jpg" width="900" height="1350" fetchpriority="high" alt="Haidee, microphone in hand, beside a bride and groom on a round white platform, flowers around them and farmland stretching to the horizon.">
+      <p class="credit">Photo: Jessica Sim Photography</p>
+    </figure>
+  </section>
+
+  <section class="sheet" aria-label="Haidee's running sheet, ticked off one step at a time">
+    <div class="stage">
+      <div class="frame" aria-hidden="true">
+        <img class="on" src="img/haidee-mic.jpg" width="900" height="1350" alt="">
+        <img src="img/shed.jpg" width="1400" height="933" alt="" loading="lazy">
+        <img src="img/hillside.jpg" width="900" height="1350" alt="" loading="lazy">
+        <img src="img/hedge.jpg" width="1400" height="934" alt="" loading="lazy">
+      </div>
+      <div class="card">
+        <h2>The running sheet <small>Haidee</small></h2>
+        <ol>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="box" x="3" y="3" width="18" height="18" rx="2"/><path class="tick" d="M6 12.5l4 4 8-9"/></svg><span>Run the show (since age 8)</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="box" x="3" y="3" width="18" height="18" rx="2"/><path class="tick" d="M6 12.5l4 4 8-9"/></svg><span>The legal bits, sorted</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="box" x="3" y="3" width="18" height="18" rx="2"/><path class="tick" d="M6 12.5l4 4 8-9"/></svg><span>The fun stuff, full of you</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="box" x="3" y="3" width="18" height="18" rx="2"/><path class="tick" d="M6 12.5l4 4 8-9"/></svg><span>Hitched</span></li>
+        </ol>
+      </div>
+      <div class="say">
+        <p class="on">At 8, Haidee put on weddings every weekend with her sisters and cousins, and of course she officiated.</p>
+        <p>She guides you through everything you need to get sorted, starting with the legal bits.</p>
+        <p>She takes the time to get to know you, so the ceremony is one of a kind and full of personal touches.</p>
+        <p>The ceremony should be the best part of your wedding day. Haidee is the calm presence that helps you relax.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="body">
+    <h2>Meet Haidee</h2>
+    <p>Haidee is a teacher by trade, and now a professional hitcher too. She loves to travel, cook, organise all the social occasions and spend time with family and friends.</p>
+    <div class="age"><b>Age 8</b><p>That's when the calling came. She put on epic weddings every weekend with her sisters and cousins, and of course she officiated, because she just lives to run the show.</p></div>
+    <p>She's friendly and down to earth, all about fun and a laugh or two. She makes the planning enjoyable, and on the day she's the calm presence that helps you relax.</p>
+  </section>
+
+  <section class="body split">
+    <h2>Country ceremonies</h2>
+    <p>Haidee specialises in unique, heartfelt and chilled country wedding ceremonies. She takes the stress out of the day by guiding you through everything you need to get sorted, from the legal bits to the fun stuff.</p>
+    <p>She gets to know each couple, so the ceremony is a one of a kind, full of personal touches.</p>
+    <p class="price">Price on enquiry</p>
+    <figure class="wide"><img src="img/shed.jpg" width="1400" height="933" loading="lazy" alt="Guests seated under white parasols for a ceremony in front of a dark timber shed, tall gums behind."><p class="credit">Photo: Emma Johnson Photography</p></figure>
+  </section>
+
+  <section class="body split">
+    <h2>From her couples</h2>
+    <p>Haidee's couples have left their words on her Google reviews. <a href="https://g.co/kgs/MmVB7h" rel="noopener">Read them on Google</a>. <span class="check">Haidee to choose: two or three reviews to show here</span></p>
+    <figure class="wide"><img src="img/hedge.jpg" width="1400" height="934" loading="lazy" alt="Haidee with a bride and groom in front of a tall clipped hedge."><p class="credit">Photo: Ellen May Photography</p></figure>
+  </section>
+
+  <section class="body split" id="enquire">
+    <h2>Ask Haidee about your date</h2>
+    <p>Wanna book in, or need more info? Haidee's enquiry form asks for your names, date and venue.</p>
+    <div class="enq"><a class="btn" href="https://app.studioninja.co/contactform/hosted/0a800fc8-79a3-1e3f-8179-ad7edc846406/0a800fc8-7d56-1dae-817d-5b454be83e03" rel="noopener">Open Haidee's enquiry form</a></div>
+    <p>This button goes to the enquiry form Haidee already uses, so it reaches her. <span class="check">Haidee to confirm: keep this form or use a new one</span></p>
+  </section>
+</main>
+<footer>
+  <p>Ceremonies by Haidee, Haidee Sullivan, authorised civil celebrant, Narrandera NSW. Instagram <a href="https://www.instagram.com/ceremonies_by_haidee/" rel="noopener">@ceremonies_by_haidee</a>.</p>
+  <p>A preview made by Lampbound Studio for Ceremonies by Haidee. Not affiliated, not live.</p>
+</footer>
+<div class="bar"><a href="#enquire">Ask Haidee about your date</a></div>
+<script>
+(function(){
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),land=window.matchMedia('(max-height:520px) and (orientation:landscape)');
+  var bar=document.querySelector('.bar'),sec=document.querySelector('.sheet'),stage=sec.querySelector('.stage');
+  var items=sec.querySelectorAll('.card li'),ticks=sec.querySelectorAll('.tick'),says=sec.querySelectorAll('.say p'),pics=sec.querySelectorAll('.frame img');
+  var n=items.length,cur=-1,ticking=false;
+  function clamp(v){return v<0?0:v>1?1:v}
+  function setStep(i){
+    if(i===cur)return;cur=i;
+    for(var k=0;k<n;k++){says[k].classList.toggle('on',k===i);pics[k].classList.toggle('on',k===i);}
+  }
+  function tick(t){
+    /* t 0..n: each whole unit is one line ticked; the tick draws as its step plays */
+    for(var k=0;k<n;k++){var v=clamp(t-k);ticks[k].style.strokeDashoffset=(30*(1-v)).toFixed(1);items[k].classList.toggle('done',v>=1);}
+  }
+  function all(){for(var k=0;k<n;k++){says[k].classList.add('on');}tick(n);}
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var away=r.top<vh*0.5&&r.bottom>vh*0.5&&!rm.matches&&!land.matches;bar.classList.toggle('away',away);bar.inert=away;
+    if(rm.matches||land.matches){tick(n);return;}
+    var h=sec.offsetHeight-stage.offsetHeight,p=clamp(-r.top/h);
+    var i=Math.min(n-1,Math.floor(p*n));setStep(i);
+    tick(clamp(p*1.08)*n);
+  }
+  function mode(){
+    document.documentElement.classList.toggle('no-motion',rm.matches);
+    if(rm.matches){cur=-1;all();}else{cur=-1;for(var k=0;k<n;k++)says[k].classList.remove('on');draw();}
+  }
+  if(rm.addEventListener)rm.addEventListener('change',mode);
+  if(land.addEventListener)land.addEventListener('change',mode);
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',draw);
+  mode();
+})();
+</script>
+</body>
+</html>
