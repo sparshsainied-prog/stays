@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Heartheld Ceremonies | Kirsten Asche-Woodger, celebrant in Bendigo (preview)</title>
+<meta name="description" content="A preview site for Heartheld Ceremonies, Kirsten Asche-Woodger, celebrant based in Bendigo.">
+<meta property="og:title" content="Heartheld Ceremonies, a preview">
+<meta property="og:description" content="Kirsten Asche-Woodger, celebrant in Bendigo, as a one-page site.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/heartheld/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/heartheld/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23183766'/%3E%3Crect x='5' y='8' width='9' height='9' fill='%23e2477d'/%3E%3Crect x='18' y='8' width='9' height='9' fill='%23f3a224'/%3E%3Crect x='11' y='19' width='10' height='8' fill='%23e8552c' transform='rotate(45 16 23)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Kirsten paints and teaches mosaic in Castlemaine, so the page is set like a mosaic:
+   a smalti-blue ground, lime-mortar white for words, and tesserae colours taken from
+   the flower wall and the proteas in her own photos. Bricolage Grotesque has ink traps
+   that read like a nipped tile edge; Atkinson Hyperlegible is clear for every age at a wedding. */
+:root{
+  --ground:#183766; --raised:#20447a; --deep:#10284d;
+  --ink:#f4f0e8; --soft:#c2cbdc;
+  --rose:#e2477d; --poppy:#e8552c; --marigold:#f3a224; --saffron:#f7cf4a; --gum:#7e9c63; --sky:#8fb6e0;
+  --act:#f3a224; --act-ink:#1b1406;
+  --display:"Bricolage Grotesque", "Arial Narrow", sans-serif; --text:"Atkinson Hyperlegible", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--ground);color:var(--ink);font:400 1.0625rem/1.6 var(--text)}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--saffron)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--saffron);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--deep);padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--ink);color:var(--deep);font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:var(--deep)}
+.note a:focus-visible{outline-color:var(--deep)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem}
+.word{font:800 1.05rem/1 var(--display);color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:.5rem}
+.word i{display:inline-block;width:.7rem;height:.7rem;background:var(--rose);transform:rotate(8deg)}
+.top nav a{font-weight:700;font-size:.95rem;text-decoration:none;padding:.7rem .2rem;display:inline-block}
+h1,h2,h3{font-family:var(--display);line-height:1.02;text-wrap:balance}
+p{text-wrap:pretty}
+.check{background:#fff3c4;color:#3d3000;border:1px dashed #8a6d00;padding:.1rem .4rem;font:400 .85rem/1.5 var(--text)}
+
+/* hero: name, who, where, the button, then her photo at its own size */
+.hero{padding:.5rem 1.25rem 3rem}
+.hero h1{font-weight:800;font-size:clamp(2.9rem,15vw,6.4rem);letter-spacing:-.02em}
+.hero .who{margin-top:.9rem;font-size:1.15rem;max-width:34ch}
+.hero .who b{font-weight:700}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;background:var(--act);color:var(--act-ink);font-weight:700;text-decoration:none;padding:.85rem 1.3rem;border-radius:2px;min-height:48px}
+.btn:hover{background:#ffb640}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--soft)}
+.btn.line:hover{box-shadow:inset 0 0 0 2px var(--ink)}
+.hero figure{margin-top:2rem;max-width:560px}
+.hero figure img{border:6px solid var(--ink)}
+figcaption{font-size:.85rem;color:var(--soft);margin-top:.5rem}
+.facts{list-style:none;padding:0;margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;font-weight:700}
+.facts li{display:flex;align-items:center;gap:.5rem}
+.facts li::before{content:"";width:.6rem;height:.6rem;background:var(--c,var(--marigold));transform:rotate(12deg)}
+
+/* signature moment: loose tesserae set into a heart, one step of her process at a time */
+.mosaic{position:relative;height:210vh;height:210svh;background:var(--deep)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:1rem 1.25rem calc(1rem + env(safe-area-inset-bottom));overflow:hidden}
+.stage h2{font-size:clamp(1.9rem,8.5vw,3.2rem);font-weight:800;width:min(90vw,460px)}
+.heart{width:min(78vw,40svh,440px);margin-top:.8rem}
+.heart svg{display:block;width:100%;height:auto;overflow:visible}
+.t{transform-box:fill-box;transform-origin:center;will-change:transform}
+.steps{list-style:none;padding:0;width:min(90vw,460px);margin-top:1rem;min-height:6.8em;position:relative}
+.steps li{position:absolute;inset:0 0 auto 0;opacity:0;transition:opacity .3s ease-out}
+.steps li.on{opacity:1}
+.steps b{display:block;font:700 1.3rem/1.15 var(--display);color:var(--saffron)}
+.steps span{display:block;margin-top:.3rem}
+.heart-cap{font-size:.8rem;color:var(--soft);margin-top:.6rem;text-align:center}
+.done .heart svg{filter:none}
+.no-motion .mosaic{height:auto}
+.no-motion .stage{position:static;height:auto;padding:3.5rem 1.25rem}
+.no-motion .steps{min-height:0}
+.no-motion .steps li{position:static;opacity:1;margin-top:1rem}
+
+section.body{padding:3.5rem 1.25rem;max-width:62rem}
+section.body h2{font-size:clamp(2rem,9vw,3.4rem);font-weight:800}
+section.body p{margin-top:1rem;max-width:40rem}
+.split{border-top:1px solid rgba(244,240,232,.2)}
+.pair{display:grid;gap:1.4rem;margin-top:1.8rem}
+.pair img{border:6px solid var(--ink)}
+.studio{margin-top:2rem;padding:1.2rem 1.2rem 1.3rem;background:var(--raised);max-width:40rem}
+.studio h3{font-size:1.4rem;color:var(--saffron)}
+.studio p{margin-top:.5rem}
+.services{list-style:none;padding:0;margin-top:1.6rem;max-width:40rem}
+.services li{display:grid;grid-template-columns:1.1rem 1fr;gap:.9rem;align-items:baseline;padding:.95rem 0;border-top:1px solid rgba(244,240,232,.2)}
+.services li::before{content:"";width:.8rem;height:.8rem;background:var(--c);transform:rotate(-8deg) translateY(.1rem)}
+.services b{font:700 1.25rem/1.2 var(--display)}
+.services span{display:block;color:var(--soft);font-size:.98rem}
+.quotes{margin-top:1.8rem;display:grid;gap:1.6rem;max-width:44rem}
+blockquote{font:500 clamp(1.4rem,6vw,2rem)/1.22 var(--display)}
+blockquote cite{display:block;font:400 .88rem/1.4 var(--text);color:var(--soft);margin-top:.6rem;font-style:normal}
+.wall{margin-top:2rem;max-width:520px}
+.wall img{border:6px solid var(--ink)}
+form{margin-top:1.5rem;display:grid;gap:1rem;max-width:36rem}
+label{font-weight:700;display:block;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid var(--soft);border-radius:2px;background:var(--deep);color:var(--ink)}
+textarea{min-height:7rem}
+button{font:inherit;font-weight:700;background:var(--act);color:var(--act-ink);border:0;border-radius:2px;padding:.9rem 1.4rem;min-height:48px;cursor:pointer}
+button:hover{background:#ffb640}
+.formmsg{min-height:1.5em}
+.reach{margin-top:1.4rem;font-size:1.05rem}
+.reach a{font-weight:700}
+footer{padding:2rem 1.25rem 7rem;border-top:1px solid rgba(244,240,232,.2);font-size:.9rem;color:var(--soft)}
+footer p+p{margin-top:.5rem}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:.6rem;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(16,40,77,.97);border-top:1px solid rgba(244,240,232,.25);z-index:10;transition:transform .25s ease}
+.bar.away{transform:translateY(110%)}
+.bar a{text-decoration:none;font-weight:700;padding:.8rem 1rem;border-radius:2px;min-height:48px;text-align:center;display:flex;align-items:center;justify-content:center}
+.bar .call{color:var(--ink);box-shadow:inset 0 0 0 2px var(--soft);flex:0 0 auto}
+.bar .ask{background:var(--act);color:var(--act-ink);flex:1;max-width:22rem}
+@media (min-width:900px){
+  .hero{padding:2rem 4rem 4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:0 4rem;align-items:start}
+  .hero figure{margin-top:1rem;grid-row:1/4;grid-column:2}
+  .stage{flex-direction:row;gap:5rem}
+  .stage .copy{width:27rem}
+  .stage h2,.steps{width:auto}
+  .heart{width:min(66svh,520px)}
+  section.body{padding:5rem 4rem}
+  .pair{grid-template-columns:1fr 1fr;max-width:52rem}
+  .bar{display:none}
+  footer{padding:2rem 4rem}
+}
+@media (max-height:700px) and (orientation:portrait){.heart{width:min(70vw,34svh)}.steps span{font-size:.95rem}}
+@media (max-height:520px) and (orientation:landscape){
+  .mosaic{height:auto}.stage{position:static;height:auto;padding:2.5rem 1.25rem;flex-direction:row;gap:2rem}
+  .heart{width:240px}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:.8rem}
+  .bar{display:none}
+}
+@media (prefers-reduced-motion:reduce){.mosaic{height:auto}.stage{position:static;height:auto}.steps li{transition:none}.t{will-change:auto}}
+</style>
+<noscript><style>.mosaic{height:auto}.stage{position:static;height:auto}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A website idea made by Lampbound Studio for Heartheld Ceremonies. Not Kirsten's official site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main"><i aria-hidden="true"></i>Heartheld Ceremonies</a>
+  <nav aria-label="Page"><a href="#enquire">Enquire</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero">
+    <h1>Heartheld Ceremonies</h1>
+    <div>
+      <p class="who"><b>Kirsten Asche-Woodger</b>, celebrant, based in Bendigo. More than 2,000 weddings officiated. Before going private, Kirsten worked at the Marriage Registry in Melbourne.</p>
+      <ul class="facts">
+        <li style="--c:var(--rose)">Bendigo</li>
+        <li style="--c:var(--marigold)">Castlemaine</li>
+        <li style="--c:var(--sky)">Melbourne</li>
+        <li style="--c:var(--gum)">All over Victoria</li>
+      </ul>
+      <div class="btns">
+        <a class="btn" href="#enquire">Ask Kirsten about your date</a>
+        <a class="btn line" href="tel:0403678446">Call 0403 678 446</a>
+      </div>
+    </div>
+    <figure>
+      <img src="img/hill.jpg" width="800" height="800" fetchpriority="high" alt="A ceremony on a grassy hilltop: the bride under a draped timber arch, the wedding party and the celebrant standing in the long grass, a green ridge behind.">
+      <figcaption>From Kirsten's gallery. <span class="check">Kirsten to confirm: photographer credit</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="mosaic" aria-label="How Kirsten works with a couple, in three steps, set as a mosaic heart">
+    <div class="stage">
+      <div class="copy">
+        <h2>Truly heart held</h2>
+        <ol class="steps">
+          <li class="on"><b>A first chat</b><span>In person or online, so you can see if Kirsten is the right celebrant for you.</span></li>
+          <li><b>Your story, set in place</b><span>Kirsten loves hearing how couples met. Together you make a deeply personal ceremony, tailored exactly to your wishes.</span></li>
+          <li><b>Fun, and the occasion honoured</b><span>A balance of having fun while still honouring the weight of the occasion.</span></li>
+        </ol>
+      </div>
+      <div class="heart">
+        <svg viewBox="0 10 340 300" role="img" aria-label="A heart made of coloured mosaic tiles">
+<g class="t" data-m="86,162,39,0.131"><rect x="60.9" y="41.9" width="17.2" height="17.6" rx="1.5" fill="#f7cf4a" transform="rotate(-3.8 69.5 50.8)"/></g>
+<g class="t" data-m="256,147,-116,0.556"><rect x="80.5" y="42.3" width="17.4" height="15.6" rx="1.5" fill="#e2477d" transform="rotate(-4.5 89.2 50.1)"/></g>
+<g class="t" data-m="-75,-117,112,0.385"><rect x="102.4" y="40.9" width="16.6" height="16.6" rx="1.5" fill="#7e9c63" transform="rotate(-4.3 110.7 49.2)"/></g>
+<g class="t" data-m="166,131,136,0.484"><rect x="122.7" y="41.9" width="17.7" height="17.1" rx="1.5" fill="#8fb6e0" transform="rotate(1.9 131.5 50.5)"/></g>
+<g class="t" data-m="-107,-141,-40,0.26"><rect x="141.6" y="42.1" width="15.8" height="17.2" rx="1.5" fill="#f3a224" transform="rotate(-0.7 149.5 50.7)"/></g>
+<g class="t" data-m="201,89,-103,0.301"><rect x="180.9" y="41.0" width="17.7" height="16.9" rx="1.5" fill="#f7cf4a" transform="rotate(0.6 189.8 49.4)"/></g>
+<g class="t" data-m="-186,135,95,0.447"><rect x="201.8" y="41.4" width="15.5" height="16.6" rx="1.5" fill="#f7cf4a" transform="rotate(4.4 209.6 49.7)"/></g>
+<g class="t" data-m="107,57,6,0.46"><rect x="220.7" y="41.3" width="17.7" height="17.7" rx="1.5" fill="#f7cf4a" transform="rotate(3.6 229.5 50.2)"/></g>
+<g class="t" data-m="42,40,-39,0.509"><rect x="242.5" y="42.0" width="16.1" height="16.7" rx="1.5" fill="#e2477d" transform="rotate(4.3 250.5 50.4)"/></g>
+<g class="t" data-m="-173,-31,27,0.565"><rect x="261.1" y="41.0" width="15.9" height="17.2" rx="1.5" fill="#f7cf4a" transform="rotate(-4.7 269.1 49.6)"/></g>
+<g class="t" data-m="259,-167,-56,0.188"><rect x="42.0" y="62.6" width="17.6" height="17.1" rx="1.5" fill="#f3a224" transform="rotate(0.3 50.8 71.2)"/></g>
+<g class="t" data-m="-94,-152,17,0.373"><rect x="61.7" y="60.5" width="16.7" height="16.4" rx="1.5" fill="#e2477d" transform="rotate(4.0 70.1 68.7)"/></g>
+<g class="t" data-m="124,-106,52,0.594"><rect x="82.3" y="60.8" width="16.0" height="17.5" rx="1.5" fill="#f3a224" transform="rotate(-1.5 90.3 69.6)"/></g>
+<g class="t" data-m="73,-33,-51,0.322"><rect x="100.9" y="61.7" width="16.4" height="16.1" rx="1.5" fill="#f7cf4a" transform="rotate(-2.6 109.1 69.8)"/></g>
+<g class="t" data-m="-10,24,-47,0.203"><rect x="120.5" y="60.4" width="17.8" height="17.1" rx="1.5" fill="#e8552c" transform="rotate(-2.3 129.4 69.0)"/></g>
+<g class="t" data-m="-100,45,-59,0.243"><rect x="141.3" y="60.6" width="17.7" height="15.8" rx="1.5" fill="#f7cf4a" transform="rotate(3.9 150.2 68.5)"/></g>
+<g class="t" data-m="18,-163,85,0.226"><rect x="160.5" y="61.5" width="17.0" height="17.0" rx="1.5" fill="#8fb6e0" transform="rotate(-0.8 169.0 70.0)"/></g>
+<g class="t" data-m="-213,190,-120,0.185"><rect x="182.4" y="61.6" width="15.8" height="15.5" rx="1.5" fill="#f3a224" transform="rotate(-3.0 190.3 69.4)"/></g>
+<g class="t" data-m="-159,-47,-125,0.383"><rect x="202.3" y="60.4" width="16.1" height="17.6" rx="1.5" fill="#e8552c" transform="rotate(-3.1 210.3 69.2)"/></g>
+<g class="t" data-m="-104,203,-57,0.061"><rect x="220.4" y="61.8" width="17.9" height="17.4" rx="1.5" fill="#e2477d" transform="rotate(-1.6 229.4 70.5)"/></g>
+<g class="t" data-m="260,136,-21,0.435"><rect x="240.4" y="60.4" width="17.3" height="15.8" rx="1.5" fill="#e8552c" transform="rotate(2.6 249.1 68.3)"/></g>
+<g class="t" data-m="-49,-49,-31,0.106"><rect x="262.3" y="62.0" width="16.2" height="17.4" rx="1.5" fill="#7e9c63" transform="rotate(-4.7 270.4 70.7)"/></g>
+<g class="t" data-m="227,-111,98,0.597"><rect x="280.7" y="61.0" width="16.8" height="16.8" rx="1.5" fill="#f7cf4a" transform="rotate(-2.7 289.1 69.4)"/></g>
+<g class="t" data-m="41,202,-10,0.536"><rect x="21.3" y="82.7" width="17.4" height="16.7" rx="1.5" fill="#e8552c" transform="rotate(-2.9 30.0 91.0)"/></g>
+<g class="t" data-m="-195,-218,-103,0.056"><rect x="42.0" y="82.3" width="15.6" height="17.8" rx="1.5" fill="#f3a224" transform="rotate(-0.2 49.8 91.2)"/></g>
+<g class="t" data-m="-246,14,78,0.477"><rect x="62.5" y="81.7" width="17.3" height="15.6" rx="1.5" fill="#e2477d" transform="rotate(2.5 71.1 89.5)"/></g>
+<g class="t" data-m="-143,-211,-114,0.221"><rect x="81.0" y="81.8" width="17.1" height="17.3" rx="1.5" fill="#7e9c63" transform="rotate(-0.9 89.6 90.5)"/></g>
+<g class="t" data-m="13,217,-74,0.357"><rect x="101.5" y="81.7" width="17.7" height="17.8" rx="1.5" fill="#e2477d" transform="rotate(1.8 110.4 90.6)"/></g>
+<g class="t" data-m="94,97,47,0.413"><rect x="120.3" y="81.2" width="15.9" height="16.7" rx="1.5" fill="#f3a224" transform="rotate(-1.8 128.3 89.5)"/></g>
+<g class="t" data-m="57,5,77,0.613"><rect x="140.9" y="80.6" width="17.3" height="17.0" rx="1.5" fill="#f3a224" transform="rotate(-5.3 149.6 89.1)"/></g>
+<g class="t" data-m="14,-97,-34,0.087"><rect x="161.2" y="82.3" width="16.7" height="16.9" rx="1.5" fill="#e8552c" transform="rotate(-1.0 169.6 90.7)"/></g>
+<g class="t" data-m="163,125,136,0.313"><rect x="180.8" y="81.1" width="16.9" height="17.4" rx="1.5" fill="#7e9c63" transform="rotate(5.2 189.3 89.8)"/></g>
+<g class="t" data-m="17,216,95,0.372"><rect x="201.3" y="81.7" width="17.4" height="15.7" rx="1.5" fill="#f3a224" transform="rotate(-3.4 210.0 89.5)"/></g>
+<g class="t" data-m="81,201,15,0.44"><rect x="221.3" y="81.6" width="15.5" height="17.1" rx="1.5" fill="#e8552c" transform="rotate(4.5 229.1 90.2)"/></g>
+<g class="t" data-m="34,169,45,0.496"><rect x="241.1" y="82.7" width="15.9" height="16.0" rx="1.5" fill="#e2477d" transform="rotate(-5.3 249.0 90.7)"/></g>
+<g class="t" data-m="10,9,79,0.122"><rect x="262.0" y="82.2" width="17.6" height="15.9" rx="1.5" fill="#e2477d" transform="rotate(-5.4 270.8 90.2)"/></g>
+<g class="t" data-m="212,-97,60,0.068"><rect x="282.0" y="81.3" width="16.6" height="16.1" rx="1.5" fill="#e2477d" transform="rotate(-2.6 290.3 89.4)"/></g>
+<g class="t" data-m="65,-176,-2,0.419"><rect x="301.9" y="80.7" width="17.6" height="17.9" rx="1.5" fill="#f7cf4a" transform="rotate(-2.9 310.7 89.6)"/></g>
+<g class="t" data-m="-88,-60,-139,0.621"><rect x="20.4" y="102.4" width="16.9" height="15.8" rx="1.5" fill="#e8552c" transform="rotate(-0.3 28.8 110.4)"/></g>
+<g class="t" data-m="219,91,37,0.098"><rect x="40.5" y="100.5" width="17.5" height="17.5" rx="1.5" fill="#e2477d" transform="rotate(-0.6 49.3 109.3)"/></g>
+<g class="t" data-m="128,-173,68,0.394"><rect x="61.1" y="101.3" width="16.6" height="16.4" rx="1.5" fill="#8fb6e0" transform="rotate(-2.1 69.4 109.5)"/></g>
+<g class="t" data-m="-47,-128,-97,0.665"><rect x="81.8" y="102.6" width="17.5" height="17.0" rx="1.5" fill="#e8552c" transform="rotate(3.2 90.6 111.1)"/></g>
+<g class="t" data-m="29,-44,94,0.416"><rect x="102.2" y="101.3" width="16.5" height="17.8" rx="1.5" fill="#e8552c" transform="rotate(-1.2 110.5 110.1)"/></g>
+<g class="t" data-m="127,172,16,0.389"><rect x="121.6" y="102.2" width="16.6" height="16.8" rx="1.5" fill="#e8552c" transform="rotate(3.0 129.9 110.6)"/></g>
+<g class="t" data-m="143,-136,114,0.28"><rect x="140.8" y="100.9" width="16.6" height="16.7" rx="1.5" fill="#e2477d" transform="rotate(4.8 149.0 109.3)"/></g>
+<g class="t" data-m="-51,133,66,0.395"><rect x="161.8" y="101.4" width="16.0" height="17.4" rx="1.5" fill="#e2477d" transform="rotate(-1.3 169.8 110.0)"/></g>
+<g class="t" data-m="-51,165,-103,0.671"><rect x="181.3" y="100.4" width="17.2" height="16.6" rx="1.5" fill="#e2477d" transform="rotate(2.7 189.9 108.7)"/></g>
+<g class="t" data-m="-229,131,39,0.168"><rect x="200.5" y="102.6" width="17.0" height="16.6" rx="1.5" fill="#e2477d" transform="rotate(5.2 209.0 110.9)"/></g>
+<g class="t" data-m="-44,-202,-62,0.561"><rect x="220.6" y="101.3" width="17.8" height="17.7" rx="1.5" fill="#e2477d" transform="rotate(-0.4 229.5 110.1)"/></g>
+<g class="t" data-m="34,-90,55,0.673"><rect x="241.6" y="100.7" width="15.9" height="17.6" rx="1.5" fill="#f3a224" transform="rotate(5.7 249.5 109.4)"/></g>
+<g class="t" data-m="-226,42,-31,0.488"><rect x="261.9" y="101.5" width="17.0" height="16.1" rx="1.5" fill="#e8552c" transform="rotate(-0.4 270.4 109.5)"/></g>
+<g class="t" data-m="92,218,-100,0.44"><rect x="280.8" y="102.5" width="17.3" height="16.5" rx="1.5" fill="#e8552c" transform="rotate(-3.5 289.4 110.7)"/></g>
+<g class="t" data-m="2,-31,87,0.28"><rect x="301.8" y="100.7" width="15.8" height="16.1" rx="1.5" fill="#e8552c" transform="rotate(0.3 309.8 108.8)"/></g>
+<g class="t" data-m="-22,94,86,0.13"><rect x="21.3" y="122.2" width="16.2" height="17.4" rx="1.5" fill="#e8552c" transform="rotate(-5.9 29.4 130.9)"/></g>
+<g class="t" data-m="84,185,-104,0.231"><rect x="40.3" y="122.1" width="17.9" height="16.9" rx="1.5" fill="#e2477d" transform="rotate(1.3 49.3 130.6)"/></g>
+<g class="t" data-m="-30,-189,109,0.077"><rect x="62.7" y="120.3" width="16.5" height="15.8" rx="1.5" fill="#8fb6e0" transform="rotate(-5.6 70.9 128.2)"/></g>
+<g class="t" data-m="197,-14,60,0.327"><rect x="81.2" y="121.8" width="17.2" height="17.7" rx="1.5" fill="#e8552c" transform="rotate(-3.9 89.8 130.7)"/></g>
+<g class="t" data-m="137,157,105,0.417"><rect x="102.0" y="122.6" width="16.3" height="17.3" rx="1.5" fill="#e2477d" transform="rotate(-1.9 110.2 131.3)"/></g>
+<g class="t" data-m="-112,137,-23,0.138"><rect x="122.6" y="120.7" width="16.9" height="15.7" rx="1.5" fill="#e8552c" transform="rotate(1.0 131.0 128.5)"/></g>
+<g class="t" data-m="-14,81,-21,0.05"><rect x="140.8" y="121.7" width="16.5" height="15.6" rx="1.5" fill="#f7cf4a" transform="rotate(-2.3 149.0 129.5)"/></g>
+<g class="t" data-m="-103,-13,42,0.369"><rect x="161.8" y="120.8" width="15.8" height="17.0" rx="1.5" fill="#e2477d" transform="rotate(2.1 169.7 129.3)"/></g>
+<g class="t" data-m="-191,203,-126,0.108"><rect x="180.4" y="121.0" width="17.5" height="17.5" rx="1.5" fill="#e2477d" transform="rotate(-6.0 189.1 129.8)"/></g>
+<g class="t" data-m="-153,-178,137,0.039"><rect x="202.1" y="122.1" width="17.2" height="16.1" rx="1.5" fill="#e8552c" transform="rotate(4.4 210.7 130.2)"/></g>
+<g class="t" data-m="-254,105,-87,0.663"><rect x="220.8" y="121.2" width="17.7" height="17.6" rx="1.5" fill="#7e9c63" transform="rotate(4.1 229.7 129.9)"/></g>
+<g class="t" data-m="-30,-90,17,0.045"><rect x="242.6" y="120.5" width="17.3" height="16.1" rx="1.5" fill="#e2477d" transform="rotate(-4.7 251.3 128.5)"/></g>
+<g class="t" data-m="-225,-168,-79,0.474"><rect x="261.3" y="121.9" width="17.7" height="15.8" rx="1.5" fill="#e8552c" transform="rotate(4.7 270.1 129.8)"/></g>
+<g class="t" data-m="94,204,-9,0.295"><rect x="282.6" y="121.1" width="16.1" height="17.0" rx="1.5" fill="#e8552c" transform="rotate(-2.2 290.7 129.6)"/></g>
+<g class="t" data-m="-11,-190,-99,0.589"><rect x="301.3" y="121.2" width="16.5" height="15.9" rx="1.5" fill="#e2477d" transform="rotate(-2.4 309.5 129.2)"/></g>
+<g class="t" data-m="128,-50,-96,0.458"><rect x="21.1" y="142.3" width="17.0" height="17.1" rx="1.5" fill="#e2477d" transform="rotate(-1.7 29.7 150.8)"/></g>
+<g class="t" data-m="-195,153,-29,0.342"><rect x="42.6" y="142.0" width="16.5" height="17.1" rx="1.5" fill="#f7cf4a" transform="rotate(0.0 50.8 150.6)"/></g>
+<g class="t" data-m="-256,143,91,0.348"><rect x="61.5" y="140.8" width="16.9" height="17.7" rx="1.5" fill="#e8552c" transform="rotate(-0.6 70.0 149.6)"/></g>
+<g class="t" data-m="168,-201,122,0.531"><rect x="81.0" y="140.7" width="17.2" height="17.3" rx="1.5" fill="#7e9c63" transform="rotate(4.4 89.6 149.4)"/></g>
+<g class="t" data-m="-245,-181,21,0.325"><rect x="102.6" y="142.1" width="17.7" height="17.7" rx="1.5" fill="#8fb6e0" transform="rotate(4.9 111.5 151.0)"/></g>
+<g class="t" data-m="152,153,-137,0.075"><rect x="121.1" y="141.3" width="15.5" height="16.1" rx="1.5" fill="#f7cf4a" transform="rotate(-3.9 128.9 149.4)"/></g>
+<g class="t" data-m="-204,128,7,0.084"><rect x="140.9" y="142.7" width="16.6" height="17.4" rx="1.5" fill="#8fb6e0" transform="rotate(-3.8 149.2 151.4)"/></g>
+<g class="t" data-m="206,31,-69,0.633"><rect x="161.7" y="142.5" width="17.6" height="15.6" rx="1.5" fill="#e8552c" transform="rotate(5.2 170.5 150.3)"/></g>
+<g class="t" data-m="-172,-1,96,0.138"><rect x="181.5" y="141.7" width="16.7" height="17.6" rx="1.5" fill="#e8552c" transform="rotate(2.8 189.8 150.6)"/></g>
+<g class="t" data-m="-180,186,15,0.058"><rect x="200.9" y="141.4" width="17.8" height="17.3" rx="1.5" fill="#e2477d" transform="rotate(4.3 209.8 150.1)"/></g>
+<g class="t" data-m="-81,50,-83,0.397"><rect x="220.8" y="141.3" width="17.5" height="17.6" rx="1.5" fill="#7e9c63" transform="rotate(3.1 229.6 150.1)"/></g>
+<g class="t" data-m="131,-74,104,0.641"><rect x="242.4" y="142.1" width="16.5" height="17.7" rx="1.5" fill="#e2477d" transform="rotate(0.8 250.7 151.0)"/></g>
+<g class="t" data-m="-222,-27,-104,0.341"><rect x="260.5" y="141.3" width="16.9" height="16.3" rx="1.5" fill="#f7cf4a" transform="rotate(-3.1 268.9 149.5)"/></g>
+<g class="t" data-m="-107,-89,65,0.406"><rect x="280.8" y="140.3" width="17.9" height="16.0" rx="1.5" fill="#f3a224" transform="rotate(-5.5 289.8 148.3)"/></g>
+<g class="t" data-m="-7,124,108,0.365"><rect x="301.4" y="142.0" width="15.7" height="16.5" rx="1.5" fill="#e2477d" transform="rotate(4.5 309.2 150.2)"/></g>
+<g class="t" data-m="-120,-148,-50,0.445"><rect x="40.6" y="160.6" width="17.2" height="16.4" rx="1.5" fill="#e2477d" transform="rotate(0.3 49.2 168.7)"/></g>
+<g class="t" data-m="-168,-203,111,0.142"><rect x="61.2" y="160.8" width="16.2" height="16.1" rx="1.5" fill="#e2477d" transform="rotate(-2.1 69.3 168.9)"/></g>
+<g class="t" data-m="-230,78,-120,0.187"><rect x="82.5" y="161.8" width="17.9" height="16.7" rx="1.5" fill="#e8552c" transform="rotate(-2.9 91.5 170.1)"/></g>
+<g class="t" data-m="224,-209,25,0.23"><rect x="101.4" y="161.4" width="17.8" height="17.0" rx="1.5" fill="#e8552c" transform="rotate(-1.9 110.3 170.0)"/></g>
+<g class="t" data-m="-172,-192,77,0.168"><rect x="121.5" y="160.7" width="16.5" height="16.4" rx="1.5" fill="#e2477d" transform="rotate(-0.4 129.8 168.9)"/></g>
+<g class="t" data-m="258,-71,-111,0.393"><rect x="141.5" y="161.3" width="17.6" height="17.0" rx="1.5" fill="#f3a224" transform="rotate(-5.5 150.3 169.8)"/></g>
+<g class="t" data-m="-255,8,-23,0.208"><rect x="161.7" y="161.5" width="17.9" height="16.8" rx="1.5" fill="#f7cf4a" transform="rotate(-1.6 170.6 169.9)"/></g>
+<g class="t" data-m="-91,-151,-124,0.432"><rect x="180.7" y="161.5" width="15.6" height="15.6" rx="1.5" fill="#f7cf4a" transform="rotate(-1.0 188.5 169.4)"/></g>
+<g class="t" data-m="40,92,-80,0.522"><rect x="202.5" y="162.0" width="17.2" height="17.6" rx="1.5" fill="#e2477d" transform="rotate(-1.1 211.1 170.8)"/></g>
+<g class="t" data-m="132,-97,8,0.143"><rect x="221.5" y="161.9" width="15.5" height="16.5" rx="1.5" fill="#f7cf4a" transform="rotate(2.2 229.3 170.1)"/></g>
+<g class="t" data-m="86,72,41,0.316"><rect x="241.5" y="162.3" width="17.9" height="17.3" rx="1.5" fill="#e8552c" transform="rotate(-2.7 250.4 170.9)"/></g>
+<g class="t" data-m="-96,-142,9,0.327"><rect x="261.1" y="160.6" width="17.7" height="17.4" rx="1.5" fill="#f7cf4a" transform="rotate(1.8 269.9 169.3)"/></g>
+<g class="t" data-m="34,41,110,0.644"><rect x="281.9" y="162.4" width="16.5" height="16.4" rx="1.5" fill="#e2477d" transform="rotate(2.5 290.1 170.6)"/></g>
+<g class="t" data-m="-139,-201,128,0.32"><rect x="40.4" y="182.6" width="15.7" height="16.9" rx="1.5" fill="#e8552c" transform="rotate(-0.0 48.3 191.1)"/></g>
+<g class="t" data-m="-82,56,-129,0.383"><rect x="61.4" y="181.3" width="16.2" height="15.6" rx="1.5" fill="#f7cf4a" transform="rotate(0.7 69.5 189.1)"/></g>
+<g class="t" data-m="-148,-142,22,0.484"><rect x="82.0" y="182.6" width="17.5" height="16.2" rx="1.5" fill="#e2477d" transform="rotate(1.1 90.7 190.7)"/></g>
+<g class="t" data-m="61,-62,-39,0.169"><rect x="100.7" y="181.5" width="16.9" height="16.7" rx="1.5" fill="#e8552c" transform="rotate(-2.2 109.2 189.9)"/></g>
+<g class="t" data-m="-112,-168,-91,0.573"><rect x="121.1" y="180.4" width="16.9" height="16.4" rx="1.5" fill="#e2477d" transform="rotate(-3.5 129.6 188.5)"/></g>
+<g class="t" data-m="-84,33,97,0.238"><rect x="141.4" y="181.1" width="15.7" height="16.8" rx="1.5" fill="#e2477d" transform="rotate(-4.9 149.2 189.5)"/></g>
+<g class="t" data-m="-2,198,125,0.034"><rect x="160.7" y="180.4" width="16.4" height="18.0" rx="1.5" fill="#f7cf4a" transform="rotate(4.3 168.9 189.4)"/></g>
+<g class="t" data-m="-14,-87,-45,0.613"><rect x="182.4" y="180.6" width="15.7" height="16.1" rx="1.5" fill="#e8552c" transform="rotate(-1.5 190.3 188.6)"/></g>
+<g class="t" data-m="-26,76,120,0.447"><rect x="202.2" y="182.1" width="17.2" height="17.1" rx="1.5" fill="#e8552c" transform="rotate(0.4 210.8 190.7)"/></g>
+<g class="t" data-m="-133,-197,64,0.324"><rect x="221.2" y="180.4" width="16.7" height="16.9" rx="1.5" fill="#e2477d" transform="rotate(-2.7 229.5 188.9)"/></g>
+<g class="t" data-m="64,-66,25,0.678"><rect x="241.0" y="182.2" width="16.8" height="15.6" rx="1.5" fill="#8fb6e0" transform="rotate(-0.5 249.4 190.0)"/></g>
+<g class="t" data-m="-195,-128,2,0.086"><rect x="262.6" y="182.2" width="17.9" height="17.5" rx="1.5" fill="#f7cf4a" transform="rotate(-1.7 271.6 190.9)"/></g>
+<g class="t" data-m="179,40,-56,0.29"><rect x="281.7" y="181.6" width="16.0" height="17.4" rx="1.5" fill="#e8552c" transform="rotate(-5.0 289.8 190.3)"/></g>
+<g class="t" data-m="-253,25,-6,0.375"><rect x="61.7" y="201.2" width="17.6" height="15.8" rx="1.5" fill="#7e9c63" transform="rotate(-2.0 70.5 209.1)"/></g>
+<g class="t" data-m="162,-170,-140,0.692"><rect x="81.4" y="202.4" width="16.0" height="15.9" rx="1.5" fill="#f3a224" transform="rotate(-3.0 89.5 210.3)"/></g>
+<g class="t" data-m="-237,-124,-31,0.472"><rect x="102.6" y="201.0" width="16.8" height="15.6" rx="1.5" fill="#f3a224" transform="rotate(0.1 111.0 208.8)"/></g>
+<g class="t" data-m="-26,24,132,0.098"><rect x="122.3" y="202.6" width="16.6" height="17.4" rx="1.5" fill="#f7cf4a" transform="rotate(5.5 130.6 211.3)"/></g>
+<g class="t" data-m="-169,-157,-65,0.424"><rect x="142.2" y="202.3" width="16.2" height="16.8" rx="1.5" fill="#e8552c" transform="rotate(-5.1 150.3 210.7)"/></g>
+<g class="t" data-m="-179,-199,77,0.254"><rect x="162.6" y="201.9" width="17.4" height="17.6" rx="1.5" fill="#e2477d" transform="rotate(-0.3 171.3 210.6)"/></g>
+<g class="t" data-m="-96,3,64,0.477"><rect x="180.5" y="201.6" width="16.5" height="16.2" rx="1.5" fill="#e2477d" transform="rotate(3.0 188.8 209.7)"/></g>
+<g class="t" data-m="-135,155,-138,0.57"><rect x="201.4" y="201.9" width="17.1" height="17.8" rx="1.5" fill="#e8552c" transform="rotate(2.2 209.9 210.8)"/></g>
+<g class="t" data-m="-171,120,-125,0.034"><rect x="220.3" y="201.8" width="16.2" height="15.9" rx="1.5" fill="#f3a224" transform="rotate(2.9 228.4 209.7)"/></g>
+<g class="t" data-m="-54,144,-93,0.608"><rect x="242.6" y="201.4" width="16.3" height="16.5" rx="1.5" fill="#f7cf4a" transform="rotate(4.6 250.7 209.6)"/></g>
+<g class="t" data-m="-37,-46,25,0.157"><rect x="261.2" y="202.4" width="15.8" height="17.1" rx="1.5" fill="#e8552c" transform="rotate(-5.0 269.1 210.9)"/></g>
+<g class="t" data-m="-146,39,-131,0.148"><rect x="61.3" y="222.4" width="15.8" height="17.6" rx="1.5" fill="#e2477d" transform="rotate(-2.4 69.2 231.2)"/></g>
+<g class="t" data-m="194,-58,-14,0.61"><rect x="80.9" y="221.7" width="17.0" height="16.9" rx="1.5" fill="#e2477d" transform="rotate(-4.1 89.4 230.2)"/></g>
+<g class="t" data-m="92,160,103,0.69"><rect x="100.4" y="221.7" width="15.8" height="17.5" rx="1.5" fill="#e8552c" transform="rotate(2.1 108.3 230.5)"/></g>
+<g class="t" data-m="-38,133,123,0.2"><rect x="122.1" y="222.2" width="17.6" height="15.6" rx="1.5" fill="#e2477d" transform="rotate(1.8 130.9 230.0)"/></g>
+<g class="t" data-m="143,-114,87,0.227"><rect x="141.1" y="222.2" width="16.6" height="17.7" rx="1.5" fill="#e2477d" transform="rotate(-1.5 149.4 231.0)"/></g>
+<g class="t" data-m="55,-122,100,0.699"><rect x="161.1" y="222.6" width="16.8" height="16.7" rx="1.5" fill="#8fb6e0" transform="rotate(4.3 169.5 231.0)"/></g>
+<g class="t" data-m="167,86,-81,0.523"><rect x="181.4" y="221.4" width="16.2" height="16.3" rx="1.5" fill="#f3a224" transform="rotate(5.0 189.5 229.6)"/></g>
+<g class="t" data-m="234,-49,-101,0.42"><rect x="201.9" y="221.7" width="16.8" height="17.8" rx="1.5" fill="#e2477d" transform="rotate(1.2 210.3 230.6)"/></g>
+<g class="t" data-m="-233,-42,5,0.45"><rect x="221.5" y="221.7" width="16.7" height="16.2" rx="1.5" fill="#7e9c63" transform="rotate(3.7 229.8 229.8)"/></g>
+<g class="t" data-m="-142,-177,-70,0.673"><rect x="241.9" y="221.5" width="16.4" height="17.3" rx="1.5" fill="#f7cf4a" transform="rotate(0.7 250.1 230.2)"/></g>
+<g class="t" data-m="-80,87,-27,0.148"><rect x="260.9" y="221.2" width="15.9" height="15.5" rx="1.5" fill="#e8552c" transform="rotate(-1.6 268.8 228.9)"/></g>
+<g class="t" data-m="129,24,-65,0.253"><rect x="81.5" y="240.7" width="16.1" height="16.9" rx="1.5" fill="#8fb6e0" transform="rotate(2.7 89.5 249.2)"/></g>
+<g class="t" data-m="171,54,-102,0.159"><rect x="102.4" y="241.4" width="16.9" height="17.9" rx="1.5" fill="#f3a224" transform="rotate(-0.2 110.9 250.3)"/></g>
+<g class="t" data-m="146,-39,-86,0.26"><rect x="121.0" y="240.8" width="17.0" height="16.5" rx="1.5" fill="#e2477d" transform="rotate(-1.6 129.5 249.1)"/></g>
+<g class="t" data-m="-191,99,-72,0.229"><rect x="142.3" y="241.7" width="15.9" height="17.1" rx="1.5" fill="#8fb6e0" transform="rotate(-0.5 150.3 250.3)"/></g>
+<g class="t" data-m="-87,189,110,0.119"><rect x="161.0" y="241.8" width="16.1" height="15.6" rx="1.5" fill="#f3a224" transform="rotate(4.2 169.0 249.6)"/></g>
+<g class="t" data-m="-201,27,82,0.281"><rect x="180.7" y="241.8" width="16.3" height="15.8" rx="1.5" fill="#e2477d" transform="rotate(-4.3 188.8 249.7)"/></g>
+<g class="t" data-m="-15,-60,26,0.551"><rect x="201.9" y="240.4" width="16.7" height="16.4" rx="1.5" fill="#e2477d" transform="rotate(2.1 210.3 248.6)"/></g>
+<g class="t" data-m="-33,-81,-58,0.471"><rect x="222.0" y="240.9" width="17.6" height="16.0" rx="1.5" fill="#8fb6e0" transform="rotate(-5.3 230.8 248.9)"/></g>
+<g class="t" data-m="115,-219,-58,0.277"><rect x="241.3" y="240.5" width="16.2" height="16.6" rx="1.5" fill="#e8552c" transform="rotate(5.2 249.4 248.8)"/></g>
+<g class="t" data-m="245,37,-139,0.292"><rect x="101.8" y="262.1" width="17.2" height="16.0" rx="1.5" fill="#e2477d" transform="rotate(4.2 110.4 270.1)"/></g>
+<g class="t" data-m="-167,-153,-90,0.376"><rect x="122.5" y="260.5" width="16.8" height="17.4" rx="1.5" fill="#e8552c" transform="rotate(-4.5 130.9 269.3)"/></g>
+<g class="t" data-m="117,202,-16,0.384"><rect x="141.2" y="260.8" width="17.6" height="15.9" rx="1.5" fill="#7e9c63" transform="rotate(-0.6 150.0 268.8)"/></g>
+<g class="t" data-m="169,-72,129,0.479"><rect x="161.8" y="262.1" width="17.2" height="17.9" rx="1.5" fill="#e8552c" transform="rotate(4.1 170.4 271.1)"/></g>
+<g class="t" data-m="42,157,-30,0.41"><rect x="180.5" y="260.9" width="16.2" height="16.2" rx="1.5" fill="#e8552c" transform="rotate(-2.4 188.6 269.0)"/></g>
+<g class="t" data-m="36,212,-32,0.089"><rect x="200.8" y="262.6" width="16.9" height="16.6" rx="1.5" fill="#7e9c63" transform="rotate(4.3 209.2 270.9)"/></g>
+<g class="t" data-m="-220,-136,83,0.546"><rect x="221.2" y="261.5" width="16.0" height="16.0" rx="1.5" fill="#f3a224" transform="rotate(4.9 229.2 269.5)"/></g>
+<g class="t" data-m="-9,-50,135,0.489"><rect x="141.9" y="280.5" width="17.3" height="17.1" rx="1.5" fill="#f7cf4a" transform="rotate(-2.1 150.5 289.1)"/></g>
+<g class="t" data-m="-127,-219,95,0.142"><rect x="162.6" y="282.2" width="17.6" height="16.0" rx="1.5" fill="#e8552c" transform="rotate(2.9 171.4 290.2)"/></g>
+<g class="t" data-m="-228,70,114,0.606"><rect x="181.9" y="282.0" width="17.6" height="15.9" rx="1.5" fill="#7e9c63" transform="rotate(1.5 190.7 290.0)"/></g>
+<g class="t" data-m="0,-137,121,0.006"><rect x="160.4" y="301.3" width="17.5" height="15.8" rx="1.5" fill="#e8552c" transform="rotate(3.8 169.2 309.2)"/></g>
+        </svg>
+        <p class="heart-cap">Set in tiles for this page, after Kirsten's mosaic work. Not one of her pieces.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="body">
+    <h2>Meet Kirsten</h2>
+    <p>Kirsten has officiated at more than 2,000 weddings. She worked at the Marriage Registry in Melbourne before becoming a private celebrant, and she has spent the last decade meeting people from different walks of life, and she still loves hearing how two people found each other.</p>
+    <p>Her manner is calm and caring, so you can relax and enjoy the preparations while she guides you through them. She embraces all cultures and traditions, and she cherishes tying the knot for same sex couples.</p>
+    <div class="pair">
+      <figure><img src="img/arbor.jpg" width="800" height="800" loading="lazy" alt="The celebrant with a bride and groom under an arbor of gum branches hung with proteas, hills behind."><figcaption>Under the gum-branch arbor.</figcaption></figure>
+      <figure><img src="img/signed.jpg" width="800" height="800" loading="lazy" alt="A couple holding up their marriage certificate, flowers in hand, with their celebrant beside them."><figcaption>Certificate in hand.</figcaption></figure>
+    </div>
+    <div class="studio">
+      <h3>The mosaic studio</h3>
+      <p>Along with marrying couples, Kirsten paints and teaches mosaic in her studio in Castlemaine.</p>
+    </div>
+  </section>
+
+  <section class="body split">
+    <h2>Ceremonies</h2>
+    <ul class="services">
+      <li style="--c:var(--rose)"><div><b>Weddings</b><span>Across Victoria, including Bendigo, Castlemaine and Melbourne. Destination weddings too.</span></div></li>
+      <li style="--c:var(--marigold)"><div><b>Commitment ceremonies</b></div></li>
+      <li style="--c:var(--sky)"><div><b>Reaffirmation of vows</b></div></li>
+      <li style="--c:var(--gum)"><div><b>Funerals and life ceremonies</b></div></li>
+    </ul>
+    <p>Got an out-of-the-ordinary request for the day? Kirsten is happy to help bring it to life. <span class="check">Kirsten to fill in: what's included and prices</span></p>
+  </section>
+
+  <section class="body split">
+    <h2>From couples</h2>
+    <div class="quotes">
+      <blockquote>"Kirsten, you're such an awesome celebrant. We felt so comfortable with you doing the ceremony."<cite>Tiffany and Kent, on Bendigo.Love</cite></blockquote>
+      <blockquote>"Such an intimate ceremony in the pagoda. Thank you again for such a unique and meaningful day."<cite>Zen and Stefano, on Bendigo.Love</cite></blockquote>
+    </div>
+    <figure class="wall"><img src="img/flowers.jpg" width="800" height="800" loading="lazy" alt="A newly married couple standing beside a wall of bright pink, orange and yellow flowers."><figcaption>From Kirsten's gallery.</figcaption></figure>
+  </section>
+
+  <section class="body split" id="enquire">
+    <h2>Ask Kirsten about your date</h2>
+    <p>This is a preview, so this form doesn't send anything yet.</p>
+    <form id="f" novalidate>
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name"></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email"></div>
+      <div><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel"></div>
+      <div><label for="d">Venue and date</label><input id="d" name="date"></div>
+      <div><label for="m">Tell Kirsten how you met</label><textarea id="m" name="message"></textarea></div>
+      <button type="button">Send to Kirsten (preview, sends nothing)</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+    <p class="reach">Or call Kirsten on <a href="tel:0403678446">0403 678 446</a>, or email <a href="mailto:heartheldceremonies@gmail.com">heartheldceremonies@gmail.com</a>.</p>
+  </section>
+</main>
+<footer>
+  <p>Heartheld Ceremonies, Kirsten Asche-Woodger, celebrant, Bendigo. Instagram <a href="https://www.instagram.com/heartheldceremonies/" rel="noopener">@heartheldceremonies</a>.</p>
+  <p>A preview made by Lampbound Studio for Heartheld Ceremonies. Not affiliated, not live.</p>
+</footer>
+<div class="bar"><a class="call" href="tel:0403678446">Call</a><a class="ask" href="#enquire">Ask about your date</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.querySelector('button').addEventListener('click',function(){f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+  f.addEventListener('submit',function(ev){ev.preventDefault();});
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),land=window.matchMedia('(max-height:520px) and (orientation:landscape)');
+  var bar=document.querySelector('.bar'),sec=document.querySelector('.mosaic'),stage=sec.querySelector('.stage');
+  var steps=sec.querySelectorAll('.steps li'),tiles=[].slice.call(sec.querySelectorAll('.t')),cur=-1,ticking=false;
+  var m=tiles.map(function(t){return t.getAttribute('data-m').split(',').map(Number);});
+  function clamp(v){return v<0?0:v>1?1:v}
+  function ease(x){return 1-Math.pow(1-x,3)}
+  function setStep(i){if(i===cur)return;cur=i;for(var k=0;k<steps.length;k++)steps[k].classList.toggle('on',k===i);}
+  function place(p){
+    /* p 0..1: each tile flies in from its scatter over its own window and is set by p = 0.95 */
+    for(var k=0;k<tiles.length;k++){
+      var d=m[k],q=ease(clamp((p-d[3])/0.25)),r=1-q;
+      tiles[k].style.transform=r<0.001?'':'translate('+(d[0]*r).toFixed(1)+'px,'+(d[1]*r).toFixed(1)+'px) rotate('+(d[2]*r).toFixed(1)+'deg)';
+      tiles[k].style.opacity=(0.25+0.75*q).toFixed(2);
+    }
+  }
+  function settled(){for(var k=0;k<tiles.length;k++){tiles[k].style.transform='';tiles[k].style.opacity='';}}
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var away=r.top<vh*0.5&&r.bottom>vh*0.5&&!rm.matches&&!land.matches;bar.classList.toggle('away',away);bar.inert=away;
+    if(rm.matches||land.matches){settled();return;}
+    var h=sec.offsetHeight-stage.offsetHeight,p=clamp(-r.top/h);
+    setStep(p<0.33?0:p<0.66?1:2);
+    place(clamp(p/0.95));
+  }
+  function mode(){
+    document.documentElement.classList.toggle('no-motion',rm.matches);
+    if(rm.matches){for(var k=0;k<steps.length;k++)steps[k].classList.add('on');cur=-1;settled();}else{cur=-1;draw();}
+  }
+  if(rm.addEventListener)rm.addEventListener('change',mode);
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',draw);
+  mode();
+})();
+</script>
+</body>
+</html>
