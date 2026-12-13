@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Denise Nicholls | Marriage celebrant, Lalor (preview)</title>
+<meta name="description" content="A preview site for Denise Nicholls, marriage celebrant in Lalor, Melbourne.">
+<meta property="og:title" content="Denise Nicholls, marriage celebrant, a preview">
+<meta property="og:description" content="Ten years of ceremonies around Melbourne, and every guest hears every word.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/denisenicholls/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/denisenicholls/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231f2d52'/%3E%3Cpath d='M7 17l6 6 12-14' fill='none' stroke='%23e0545b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,700;1,400&family=Bree+Serif&display=swap" rel="stylesheet">
+<style>
+/* Tokens from Denise's own two facts: a primary school teacher, and guests who hear every word.
+   Ink navy: school ink. Page white and rule blue: an exercise book. Margin red: the margin line and the teacher's tick.
+   Bree Serif is a slab drawn from handwriting; Andika was designed for beginning readers. */
+:root{
+  --ink:#1f2d52; --ink-2:#26365f; --page:#f8f8f4; --rule:#a9bddf; --red:#c62f37; --red-lt:#ef7a80; --pencil:#5d6573; --soft:#c3cbe0;
+  --display:"Bree Serif", Georgia, serif; --text:"Andika", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--page);font:400 1.0625rem/1.6 var(--text)}
+a{color:var(--red-lt)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--red-lt);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--page);color:var(--ink);padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--page);color:var(--ink);font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:var(--ink)}
+.note a:focus-visible{outline-color:var(--ink)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem}
+.word{font:400 1.05rem/1 var(--display);color:var(--page);text-decoration:none}
+.top nav a{font-weight:700;font-size:.95rem;text-decoration:none;padding:.7rem .2rem;display:inline-block}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;text-wrap:balance}
+p{text-wrap:pretty}
+.hero{padding:.75rem 1.25rem 2.5rem}
+.hero h1{font-size:clamp(2.6rem,13vw,5.8rem)}
+.hero .role{font-size:clamp(1.1rem,4.6vw,1.45rem);color:var(--soft);margin-top:.5rem}
+.hero .lede{margin-top:1.2rem;max-width:34ch;font-size:1.15rem}
+.btn{display:inline-block;margin-top:1.4rem;background:var(--red);color:#fff;font-weight:700;text-decoration:none;padding:.9rem 1.4rem;border-radius:2px;min-height:44px}
+.btn:hover{background:#d63a42}
+.call{display:inline-block;margin:1.4rem 1.2rem 0 0;color:var(--page);font-weight:700}
+.places{margin-top:2.2rem;border-top:2px solid var(--red);padding-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;font-size:.98rem;color:var(--soft)}
+.places b{color:var(--page);font-weight:700}
+
+/* Signature moment: every row gets a tick. A seating plan ruled into an exercise book.
+   As you scroll, Denise's voice reaches further down the aisle and each row of chairs gets a red teacher's tick,
+   until the back row has one too. */
+.rows{position:relative;height:200vh;height:200svh;background:var(--ink-2)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem 1rem calc(1rem + env(safe-area-inset-bottom));overflow:hidden}
+.stage h2{font-size:clamp(1.8rem,8vw,2.8rem);width:min(90vw,440px)}
+.book{height:min(46svh,470px);aspect-ratio:300/340;margin-top:.9rem}
+.book svg{width:100%;height:calc(100% - 1.5em);display:block}
+.steps{list-style:none;padding:0;width:min(90vw,440px);margin-top:.9rem;min-height:7.2em;position:relative}
+.steps li{position:absolute;inset:0 0 auto 0;opacity:0;transition:opacity .3s ease-out}
+.steps li.on{opacity:1}
+.steps b{display:block;font:400 1.3rem/1.2 var(--display);color:var(--red-lt)}
+.steps span{display:block;font-size:1rem;margin-top:.3rem}
+.book-cap{font-size:.78rem;color:var(--soft);text-align:center;margin-top:.3rem}
+.tick{stroke-dasharray:40;stroke-dashoffset:40}
+.no-motion .rows{height:auto}
+.no-motion .stage{position:static;height:auto;padding:3rem 1rem}
+.no-motion .steps{min-height:0}
+.no-motion .steps li{position:static;opacity:1;margin-top:1rem}
+
+section.body{padding:3.5rem 1.25rem;max-width:48rem}
+section.body h2{font-size:clamp(1.9rem,8vw,3rem)}
+section.body p{margin-top:1rem}
+.said{margin-top:2rem;font:400 clamp(1.35rem,5.8vw,1.9rem)/1.3 var(--display);color:var(--page);padding-left:1rem;border-left:2px solid var(--red)}
+.said cite{display:block;font:400 .85rem/1.4 var(--text);color:var(--soft);margin-top:.7rem;font-style:normal}
+.kinds{list-style:none;padding:0;margin-top:1.5rem}
+.kinds li{padding:.9rem 0;border-top:1px solid rgba(248,248,244,.2);display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;align-items:baseline}
+.kinds li b{font:400 1.1rem/1.2 var(--display);color:var(--red-lt)}
+.check{background:#fff3c4;color:#3d3000;border:1px dashed #8a6d00;padding:.15rem .4rem;font-size:.9rem}
+.photos{margin-top:1.6rem;border:2px dashed var(--rule);padding:1.2rem}
+.split{border-top:1px solid rgba(248,248,244,.2)}
+form{margin-top:1.5rem;display:grid;gap:1rem}
+label{font-weight:700;display:block;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid var(--soft);border-radius:2px;background:var(--ink-2);color:var(--page)}
+textarea{min-height:7rem}
+button{font:inherit;font-weight:700;background:var(--red);color:#fff;border:0;border-radius:2px;padding:.9rem 1.4rem;min-height:48px;cursor:pointer}
+button:hover{background:#d63a42}
+.formmsg{font-size:.95rem;min-height:1.5em}
+footer{padding:2rem 1.25rem 6rem;border-top:1px solid rgba(248,248,244,.2);font-size:.9rem;color:var(--soft)}
+footer p+p{margin-top:.5rem}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:.6rem;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(31,45,82,.97);border-top:1px solid rgba(248,248,244,.3);z-index:10;transition:transform .25s ease}
+.bar.away{transform:translateY(110%)}
+.bar a{background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:.8rem 1rem;border-radius:2px;min-height:44px;flex:1;max-width:18rem;text-align:center}
+.bar a.ghost{background:transparent;border:1px solid var(--soft);color:var(--page);flex:0 0 auto}
+@media (min-width:900px){
+  .hero{padding:2.5rem 4rem 3.5rem;display:grid;grid-template-columns:1.1fr 1fr;gap:0 4rem;align-items:end}
+  .places{grid-column:1/-1}
+  .stage{flex-direction:row;gap:5rem}
+  .stage .copy{width:26rem}
+  .stage h2,.steps{width:auto}
+  .book{height:min(74svh,600px)}
+  section.body{padding:5rem 4rem}
+  .bar{display:none}
+  footer{padding:2rem 4rem}
+}
+@media (max-height:700px) and (orientation:portrait){.book{height:38svh}.steps span{font-size:.92rem}}
+@media (max-height:520px) and (orientation:landscape){
+  .rows{height:auto}.stage{position:static;height:auto;padding:2rem 1rem}
+  .book{height:300px}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}
+  .bar{display:none}
+}
+@media (prefers-reduced-motion:reduce){.rows{height:auto}.stage{position:static;height:auto}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem;transition:none}.tick{stroke-dashoffset:0}}
+</style>
+<noscript><style>.rows{height:auto}.stage{position:static;height:auto}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}.tick{stroke-dashoffset:0}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from public pages. It isn't Denise's live site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main">Denise Nicholls</a>
+  <nav aria-label="Page"><a href="#enquire">Enquire</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero">
+    <div>
+      <h1>Denise Nicholls</h1>
+      <p class="role">Marriage celebrant, Lalor, Melbourne</p>
+    </div>
+    <div>
+      <p class="lede">Ten years of weddings around Melbourne, from a former primary school teacher who makes sure your guests hear every word.</p>
+      <a class="btn" href="#enquire">Ask Denise about your date</a><br><a class="call" href="tel:0421116536">Or call 0421 116 536</a>
+    </div>
+    <p class="places"><b>Where Denise marries couples</b> Melbourne <span>Dandenong Ranges</span> <span>Mornington Peninsula</span> <span>Regional Victoria</span></p>
+  </section>
+
+  <section class="rows" aria-label="How a ceremony with Denise comes together, in three steps, shown as a seating plan where every row gets a tick">
+    <div class="stage">
+      <div class="copy">
+        <h2>Every row gets a tick</h2>
+        <ol class="steps">
+          <li class="on"><b>The first meeting</b><span>No obligation. Denise goes through the legal side of a wedding, so you know what has to be in it.</span></li>
+          <li><b>Your kind of ceremony</b><span>Traditional, informal, fun, formal or simple. Denise has ideas and resources, and you build it together.</span></li>
+          <li><b>The back row too</b><span>Years in front of a classroom made Denise a confident speaker. Every guest hears every word.</span></li>
+        </ol>
+      </div>
+      <div class="book">
+        <svg viewBox="0 0 300 340" aria-hidden="true">
+          <rect x="6" y="6" width="288" height="328" fill="#1a2547" transform="translate(4 6)"/>
+          <rect x="6" y="6" width="288" height="328" fill="#f8f8f4"/>
+          <g stroke="#a9bddf" stroke-width="1">
+            <line x1="6" y1="38" x2="294" y2="38"/><line x1="6" y1="62" x2="294" y2="62"/><line x1="6" y1="86" x2="294" y2="86"/><line x1="6" y1="110" x2="294" y2="110"/><line x1="6" y1="134" x2="294" y2="134"/><line x1="6" y1="158" x2="294" y2="158"/><line x1="6" y1="182" x2="294" y2="182"/><line x1="6" y1="206" x2="294" y2="206"/><line x1="6" y1="230" x2="294" y2="230"/><line x1="6" y1="254" x2="294" y2="254"/><line x1="6" y1="278" x2="294" y2="278"/><line x1="6" y1="302" x2="294" y2="302"/><line x1="6" y1="326" x2="294" y2="326"/>
+          </g>
+          <line x1="52" y1="6" x2="52" y2="334" stroke="#c62f37" stroke-width="1.4"/>
+          <!-- the arch, Denise at the front -->
+          <path d="M140 52 v-12 a32 22 0 0 1 64 0 v12" fill="none" stroke="#1f2d52" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="172" cy="46" r="5" fill="#1f2d52"/>
+          <text x="212" y="30" font-family="Andika, sans-serif" font-size="11" fill="#5d6573">Denise</text>
+          <!-- her voice, reaching down the aisle -->
+          <g fill="none" stroke="#c62f37" stroke-width="1.6" stroke-linecap="round">
+            <path class="arc" d="M148 70 q24 14 48 0" opacity="0"/>
+            <path class="arc" d="M136 116 q36 22 72 0" opacity="0"/>
+            <path class="arc" d="M124 164 q48 28 96 0" opacity="0"/>
+            <path class="arc" d="M112 212 q60 34 120 0" opacity="0"/>
+            <path class="arc" d="M100 260 q72 40 144 0" opacity="0"/>
+            <path class="arc" d="M90 304 q82 40 164 0" opacity="0"/>
+          </g>
+          <!-- six rows of chairs either side of the aisle -->
+          <g fill="#1f2d52" id="chairs"></g>
+          <!-- a teacher's tick in the margin for each row -->
+          <g fill="none" stroke="#c62f37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path class="tick" d="M20 78 l6 7 l14 -16"/>
+            <path class="tick" d="M20 126 l6 7 l14 -16"/>
+            <path class="tick" d="M20 174 l6 7 l14 -16"/>
+            <path class="tick" d="M20 222 l6 7 l14 -16"/>
+            <path class="tick" d="M20 270 l6 7 l14 -16"/>
+            <path class="tick" d="M20 316 l6 7 l14 -16"/>
+          </g>
+          <text x="172" y="334" font-family="Andika, sans-serif" font-size="10" text-anchor="middle" fill="#5d6573" dy="-2">back row</text>
+        </svg>
+        <p class="book-cap">A seating plan drawn for this page, not a real venue.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="body">
+    <h2>A ceremony that sounds like you</h2>
+    <p>Denise works with couples on a ceremony that reflects who they are and what they value. She is organised and approachable, and couples often say she keeps them calm and relaxed on the day.</p>
+    <p class="said">"I'd love to hear from you if you think I might be the celebrant for you."<cite>Denise, on her Wedding Diaries profile</cite></p>
+    <p class="photos"><span class="check">Denise to add: photos</span> Photos from Denise's ceremonies would go here, with each couple's yes.</p>
+  </section>
+
+  <section class="body split">
+    <h2>Ceremonies</h2>
+    <ul class="kinds">
+      <li><b>Formal</b><span>A traditional ceremony, with every legal part explained before the day.</span></li>
+      <li><b>Relaxed</b><span>Informal and fun, built around the two of you.</span></li>
+      <li><b>Simple</b><span>Pared back, and still heard from the back row.</span></li>
+    </ul>
+    <p>What's included, and how Denise's fees work, go here in her own words. <span class="check">Denise to fill in: inclusions and fees</span></p>
+  </section>
+
+  <section class="body split" id="enquire">
+    <h2>Ask Denise about your date</h2>
+    <p>First meetings are no-obligation. This is a preview, so this form doesn't send anything yet. Until then, call Denise on <a href="tel:0421116536">0421 116 536</a> or message her on Instagram, <a href="https://www.instagram.com/denisecelebrant/" rel="noopener">@denisecelebrant</a>.</p>
+    <form id="f" novalidate>
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name" required></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="d">Wedding date and place</label><input id="d" name="date"></div>
+      <div><label for="m">What kind of ceremony do you have in mind?</label><textarea id="m" name="message"></textarea></div>
+      <button type="button">Send to Denise (preview, sends nothing)</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Denise Nicholls, marriage celebrant, Lalor, Victoria. <a href="tel:0421116536">0421 116 536</a>. Instagram <a href="https://www.instagram.com/denisecelebrant/" rel="noopener">@denisecelebrant</a>.</p>
+  <p>A preview made by Lampbound Studio for Denise Nicholls. Not affiliated, not live, not indexed by search engines.</p>
+</footer>
+<div class="bar"><a class="ghost" href="tel:0421116536">Call</a><a href="#enquire">Ask about your date</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.querySelector('button').addEventListener('click',function(){f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+  f.addEventListener('submit',function(ev){ev.preventDefault();});
+  /* draw the chairs: six rows, three each side of the aisle */
+  var g=document.getElementById('chairs'),ns='http://www.w3.org/2000/svg',ys=[74,122,170,218,266,312];
+  ys.forEach(function(y){[74,96,118,226,248,270].forEach(function(x){var r=document.createElementNS(ns,'rect');r.setAttribute('x',x);r.setAttribute('y',y);r.setAttribute('width','16');r.setAttribute('height','12');r.setAttribute('rx','3');g.appendChild(r);});});
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),land=window.matchMedia('(max-height:520px) and (orientation:landscape)');
+  var bar=document.querySelector('.bar'),sec=document.querySelector('.rows'),stage=sec.querySelector('.stage');
+  var steps=sec.querySelectorAll('.steps li'),ticks=sec.querySelectorAll('.tick'),arcs=sec.querySelectorAll('.arc'),cur=-1,ticking=false;
+  function clamp(v){return v<0?0:v>1?1:v}
+  function setStep(i){if(i===cur)return;cur=i;for(var k=0;k<3;k++)steps[k].classList.toggle('on',k===i);}
+  function reach(t){ /* t 0..6: rows reached */
+    for(var k=0;k<6;k++){var v=clamp(t-k);ticks[k].style.strokeDashoffset=(40*(1-v)).toFixed(1);arcs[k].setAttribute('opacity',(v>0?0.35+0.65*v:0).toFixed(2));}
+  }
+  function mode(){
+    document.documentElement.classList.toggle('no-motion',rm.matches);
+    if(rm.matches){for(var k=0;k<3;k++)steps[k].classList.add('on');cur=-1;reach(6);}else{cur=-1;draw();}
+  }
+  if(rm.addEventListener)rm.addEventListener('change',mode);
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var away=r.top<vh*0.5&&r.bottom>vh*0.5&&!rm.matches&&!land.matches;bar.classList.toggle('away',away);bar.inert=away;
+    if(rm.matches||land.matches){reach(6);return;}
+    var h=sec.offsetHeight-stage.offsetHeight,p=clamp(-r.top/h);
+    var i=p<0.3?0:p<0.64?1:2;setStep(i);
+    /* two rows are ticked while each step shows; earlier rows stay ticked */
+    var t=i===0?2*clamp(p/0.26):i===1?2+2*clamp((p-0.3)/0.28):4+2*clamp((p-0.64)/0.3);
+    reach(t);
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',draw);
+  mode();
+})();
+</script>
+</body>
+</html>

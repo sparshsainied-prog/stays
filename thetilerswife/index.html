@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Tiler's Wife | Marriage celebrant, Perth (preview)</title>
+<meta name="description" content="A preview site for The Tiler's Wife, Tahnee Freestone, marriage celebrant in Perth.">
+<meta property="og:title" content="The Tiler's Wife, marriage celebrant, a preview">
+<meta property="og:description" content="Warm hugs over handshakes, and ceremonies as distinct as you are.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/thetilerswife/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/thetilerswife/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23cfc8bc'/%3E%3Crect x='2' y='2' width='13' height='13' fill='%230f5b5d'/%3E%3Crect x='17' y='2' width='13' height='13' fill='%23ead8b8'/%3E%3Crect x='2' y='17' width='13' height='13' fill='%23ead8b8'/%3E%3Crect x='17' y='17' width='13' height='13' fill='%23df6447'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,400;0,700;1,400&family=Righteous&display=swap" rel="stylesheet">
+<style>
+/* Tokens from her own name: a tiler's floor. Glaze teal, coral glaze and sand tiles, set in grey grout.
+   The finished floor is the dance floor, for her "dance floor enthusiasm".
+   Righteous has the rounded square capitals of old tile-shop signs; Karla is plain and clear on a phone. */
+:root{
+  --teal:#0f5b5d; --teal-2:#0c4a4c; --coral:#df6447; --coral-dk:#b8432a; --sand:#ead8b8; --grout:#cfc8bc; --ink:#1c2124; --white:#fbf7f0; --muted:#4b5357;
+  --display:"Righteous", "Arial Rounded MT Bold", sans-serif; --text:"Karla", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--white);color:var(--ink);font:400 1.0625rem/1.6 var(--text)}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--coral-dk);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--white);padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--ink);color:var(--white);font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:var(--white)}
+.note a:focus-visible{outline-color:var(--white)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem}
+.word{font:400 1.05rem/1 var(--display);color:var(--teal);text-decoration:none}
+.top nav a{font-weight:700;font-size:.95rem;text-decoration:none;padding:.7rem .2rem;display:inline-block}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.02;text-wrap:balance}
+p{text-wrap:pretty}
+.hero{padding:.5rem 1.25rem 0}
+.hero h1{font-size:clamp(3rem,15vw,6.4rem);color:var(--teal)}
+.hero .role{font-weight:700;font-size:clamp(1.05rem,4.4vw,1.35rem);margin-top:.6rem}
+.hero .lede{margin-top:1rem;max-width:34ch;font-size:1.15rem}
+.btn{display:inline-block;margin-top:1.4rem;background:var(--coral-dk);color:#fff;font-weight:700;text-decoration:none;padding:.9rem 1.4rem;border-radius:4px;min-height:44px}
+.btn:hover{background:#a63a23}
+.call{display:inline-block;margin-top:1rem;font-weight:700;color:var(--ink)}
+.strip{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;background:var(--grout);padding:4px;margin:2.2rem -1.25rem 0}
+.strip i{aspect-ratio:1;display:block;background:var(--sand)}
+.strip i:nth-child(3n+1){background:var(--teal)}
+.strip i:nth-child(4n){background:var(--coral)}
+
+/* Signature moment: the floor goes down. Tiles are laid course by course as you scroll, from the front row back,
+   and the finished floor is the dance floor. */
+.floor{position:relative;height:200vh;height:200svh;background:var(--teal-2);color:var(--white)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem 1rem calc(1rem + env(safe-area-inset-bottom));overflow:hidden}
+.stage h2{font-size:clamp(1.9rem,8.4vw,3rem);width:min(90vw,440px)}
+.pad{width:min(82vw,44svh,470px);margin-top:1rem}
+.pad svg{width:100%;height:auto;display:block}
+.steps{list-style:none;padding:0;width:min(90vw,440px);margin-top:.9rem;min-height:7em;position:relative}
+.steps li{position:absolute;inset:0 0 auto 0;opacity:0;transition:opacity .3s ease-out}
+.steps li.on{opacity:1}
+.steps b{display:block;font:400 1.3rem/1.2 var(--display);color:#f3a08b}
+.steps span{display:block;font-size:1rem;margin-top:.3rem}
+.pad-cap{font-size:.78rem;color:#bcd0cf;text-align:center;margin-top:.4rem}
+.tile{transition:none}
+.no-motion .floor{height:auto}
+.no-motion .stage{position:static;height:auto;padding:3rem 1rem}
+.no-motion .steps{min-height:0}
+.no-motion .steps li{position:static;opacity:1;margin-top:1rem}
+
+section.body{padding:3.5rem 1.25rem;max-width:48rem}
+section.body h2{font-size:clamp(2rem,8.4vw,3.2rem);color:var(--teal)}
+section.body p{margin-top:1rem}
+.traits{list-style:none;padding:0;margin-top:1.6rem}
+.traits li{padding:1rem 0;border-top:4px solid var(--grout);display:grid;grid-template-columns:2.2rem 1fr;gap:1rem;align-items:start}
+.traits li i{width:2.2rem;height:2.2rem;display:block;background:var(--teal);margin-top:.2rem}
+.traits li:nth-child(2) i{background:var(--coral)}
+.traits li:nth-child(3) i{background:var(--sand);outline:1px solid var(--grout)}
+.traits b{display:block;font:400 1.2rem/1.25 var(--display)}
+.check{background:#fff3c4;color:#3d3000;border:1px dashed #8a6d00;padding:.15rem .4rem;font-size:.9rem}
+.photos{margin-top:1.6rem;border:2px dashed var(--grout);padding:1.2rem}
+.split{border-top:4px solid var(--grout)}
+form{margin-top:1.5rem;display:grid;gap:1rem}
+label{font-weight:700;display:block;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid var(--muted);border-radius:4px;background:#fff;color:var(--ink)}
+textarea{min-height:7rem}
+button{font:inherit;font-weight:700;background:var(--coral-dk);color:#fff;border:0;border-radius:4px;padding:.9rem 1.4rem;min-height:48px;cursor:pointer}
+button:hover{background:#a63a23}
+.formmsg{font-size:.95rem;min-height:1.5em}
+footer{padding:2rem 1.25rem 6rem;background:var(--ink);color:#d9d4cb;font-size:.9rem}
+footer a{color:#fff}
+footer p+p{margin-top:.5rem}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:.6rem;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(251,247,240,.97);border-top:4px solid var(--grout);z-index:10;transition:transform .25s ease}
+.bar.away{transform:translateY(110%)}
+.bar a{background:var(--coral-dk);color:#fff;text-decoration:none;font-weight:700;padding:.8rem 1rem;border-radius:4px;min-height:44px;flex:1;max-width:18rem;text-align:center}
+.bar a.ghost{background:transparent;border:2px solid var(--teal);color:var(--teal);flex:0 0 auto}
+@media (min-width:900px){
+  .hero{padding:2rem 4rem 0;display:grid;grid-template-columns:1.2fr 1fr;gap:0 4rem;align-items:end}
+  .strip{grid-column:1/-1;margin:3rem -4rem 0;grid-template-columns:repeat(16,1fr)}
+  .stage{flex-direction:row;gap:5rem}
+  .stage .copy{width:26rem}
+  .stage h2,.steps{width:auto}
+  .pad{width:min(72svh,560px)}
+  section.body{padding:5rem 4rem}
+  .bar{display:none}
+  footer{padding:2rem 4rem}
+}
+@media (max-height:700px) and (orientation:portrait){.pad{width:min(76vw,38svh)}.steps span{font-size:.92rem}}
+@media (max-height:520px) and (orientation:landscape){
+  .floor{height:auto}.stage{position:static;height:auto;padding:2rem 1rem}
+  .pad{width:280px}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}
+  .bar{display:none}
+}
+@media (prefers-reduced-motion:reduce){.floor{height:auto}.stage{position:static;height:auto}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem;transition:none}}
+</style>
+<noscript><style>.floor{height:auto}.stage{position:static;height:auto}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:1rem}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from public pages. It isn't Tahnee's live site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main">The Tiler's Wife</a>
+  <nav aria-label="Page"><a href="#enquire">Enquire</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero">
+    <div>
+      <h1>The Tiler's Wife</h1>
+      <p class="role">Tahnee Freestone, marriage celebrant in Perth</p>
+    </div>
+    <div>
+      <p class="lede">Married to a tiler, big on warm hugs, and not one for handshakes. Unconventional and utterly relatable, Tahnee crafts ceremonies as distinct as her personality.</p>
+      <a class="btn" href="#enquire">Ask Tahnee about your date</a><br>
+      <a class="call" href="tel:0429801772">Or call 0429 801 772</a>
+    </div>
+    <div class="strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </section>
+
+  <section class="floor" aria-label="How a ceremony with Tahnee comes together, in three steps, shown as a tiled floor being laid">
+    <div class="stage">
+      <div class="copy">
+        <h2>Laid one row at a time</h2>
+        <ol class="steps">
+          <li class="on"><b>A chat first</b><span>Reach out for a chat. Expect a warm hug where most people would offer a handshake.</span></li>
+          <li><b>Utterly relatable</b><span>Unconventional and utterly relatable, with a touch of islander spirit and a sprinkle of charisma.</span></li>
+          <li><b>Then the dance floor</b><span>Tahnee brings plenty of dance floor enthusiasm of her own.</span></li>
+        </ol>
+      </div>
+      <div class="pad">
+        <svg viewBox="0 0 304 304" aria-hidden="true">
+          <rect width="304" height="304" fill="#cfc8bc"/>
+          <g id="tiles">
+<g class="tile" data-c="5" data-i="0"><rect x="4" y="4" width="46" height="46" fill="#0f5b5d"/><path d="M50 50 L21.5 50 A28.5 28.5 0 0 1 50 21.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="5" data-i="1"><rect x="54" y="4" width="46" height="46" fill="#0f5b5d"/><path d="M100 50 L71.5 50 A28.5 28.5 0 0 1 100 21.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="5" data-i="2"><rect x="104" y="4" width="46" height="46" fill="#0f5b5d"/><path d="M150 50 L121.5 50 A28.5 28.5 0 0 1 150 21.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="5" data-i="3"><rect x="154" y="4" width="46" height="46" fill="#0f5b5d"/><path d="M154 50 L182.5 50 A28.5 28.5 0 0 0 154 21.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="5" data-i="4"><rect x="204" y="4" width="46" height="46" fill="#0f5b5d"/><path d="M204 50 L232.5 50 A28.5 28.5 0 0 0 204 21.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="5" data-i="5"><rect x="254" y="4" width="46" height="46" fill="#0f5b5d"/><path d="M254 50 L282.5 50 A28.5 28.5 0 0 0 254 21.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="4" data-i="0"><rect x="4" y="54" width="46" height="46" fill="#0f5b5d"/><path d="M50 100 L21.5 100 A28.5 28.5 0 0 1 50 71.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="4" data-i="1"><rect x="54" y="54" width="46" height="46" fill="#ead8b8"/><path d="M100 100 L71.5 100 A28.5 28.5 0 0 1 100 71.5 Z" fill="#0f5b5d"/></g>
+<g class="tile" data-c="4" data-i="2"><rect x="104" y="54" width="46" height="46" fill="#ead8b8"/><path d="M150 100 L121.5 100 A28.5 28.5 0 0 1 150 71.5 Z" fill="#0f5b5d"/></g>
+<g class="tile" data-c="4" data-i="3"><rect x="154" y="54" width="46" height="46" fill="#ead8b8"/><path d="M154 100 L182.5 100 A28.5 28.5 0 0 0 154 71.5 Z" fill="#0f5b5d"/></g>
+<g class="tile" data-c="4" data-i="4"><rect x="204" y="54" width="46" height="46" fill="#ead8b8"/><path d="M204 100 L232.5 100 A28.5 28.5 0 0 0 204 71.5 Z" fill="#0f5b5d"/></g>
+<g class="tile" data-c="4" data-i="5"><rect x="254" y="54" width="46" height="46" fill="#0f5b5d"/><path d="M254 100 L282.5 100 A28.5 28.5 0 0 0 254 71.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="3" data-i="0"><rect x="4" y="104" width="46" height="46" fill="#0f5b5d"/><path d="M50 150 L21.5 150 A28.5 28.5 0 0 1 50 121.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="3" data-i="1"><rect x="54" y="104" width="46" height="46" fill="#ead8b8"/><path d="M100 150 L71.5 150 A28.5 28.5 0 0 1 100 121.5 Z" fill="#0f5b5d"/></g>
+<g class="tile" data-c="3" data-i="2"><rect x="104" y="104" width="46" height="46" fill="#ead8b8"/><path d="M150 150 L121.5 150 A28.5 28.5 0 0 1 150 121.5 Z" fill="#df6447"/></g>
+<g class="tile" data-c="3" data-i="3"><rect x="154" y="104" width="46" height="46" fill="#ead8b8"/><path d="M154 150 L182.5 150 A28.5 28.5 0 0 0 154 121.5 Z" fill="#df6447"/></g>
+<g class="tile" data-c="3" data-i="4"><rect x="204" y="104" width="46" height="46" fill="#ead8b8"/><path d="M204 150 L232.5 150 A28.5 28.5 0 0 0 204 121.5 Z" fill="#0f5b5d"/></g>
+<g class="tile" data-c="3" data-i="5"><rect x="254" y="104" width="46" height="46" fill="#0f5b5d"/><path d="M254 150 L282.5 150 A28.5 28.5 0 0 0 254 121.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="2" data-i="0"><rect x="4" y="154" width="46" height="46" fill="#0f5b5d"/><path d="M50 154 L21.5 154 A28.5 28.5 0 0 0 50 182.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="2" data-i="1"><rect x="54" y="154" width="46" height="46" fill="#ead8b8"/><path d="M100 154 L71.5 154 A28.5 28.5 0 0 0 100 182.5 Z" fill="#0f5b5d"/></g>
+<g class="tile" data-c="2" data-i="2"><rect x="104" y="154" width="46" height="46" fill="#ead8b8"/><path d="M150 154 L121.5 154 A28.5 28.5 0 0 0 150 182.5 Z" fill="#df6447"/></g>
+<g class="tile" data-c="2" data-i="3"><rect x="154" y="154" width="46" height="46" fill="#ead8b8"/><path d="M154 154 L182.5 154 A28.5 28.5 0 0 1 154 182.5 Z" fill="#df6447"/></g>
+<g class="tile" data-c="2" data-i="4"><rect x="204" y="154" width="46" height="46" fill="#ead8b8"/><path d="M204 154 L232.5 154 A28.5 28.5 0 0 1 204 182.5 Z" fill="#0f5b5d"/></g>
+<g class="tile" data-c="2" data-i="5"><rect x="254" y="154" width="46" height="46" fill="#0f5b5d"/><path d="M254 154 L282.5 154 A28.5 28.5 0 0 1 254 182.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="1" data-i="0"><rect x="4" y="204" width="46" height="46" fill="#0f5b5d"/><path d="M50 204 L21.5 204 A28.5 28.5 0 0 0 50 232.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="1" data-i="1"><rect x="54" y="204" width="46" height="46" fill="#ead8b8"/><path d="M100 204 L71.5 204 A28.5 28.5 0 0 0 100 232.5 Z" fill="#0f5b5d"/></g>
+<g class="tile" data-c="1" data-i="2"><rect x="104" y="204" width="46" height="46" fill="#ead8b8"/><path d="M150 204 L121.5 204 A28.5 28.5 0 0 0 150 232.5 Z" fill="#0f5b5d"/></g>
+<g class="tile" data-c="1" data-i="3"><rect x="154" y="204" width="46" height="46" fill="#ead8b8"/><path d="M154 204 L182.5 204 A28.5 28.5 0 0 1 154 232.5 Z" fill="#0f5b5d"/></g>
+<g class="tile" data-c="1" data-i="4"><rect x="204" y="204" width="46" height="46" fill="#ead8b8"/><path d="M204 204 L232.5 204 A28.5 28.5 0 0 1 204 232.5 Z" fill="#0f5b5d"/></g>
+<g class="tile" data-c="1" data-i="5"><rect x="254" y="204" width="46" height="46" fill="#0f5b5d"/><path d="M254 204 L282.5 204 A28.5 28.5 0 0 1 254 232.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="0" data-i="0"><rect x="4" y="254" width="46" height="46" fill="#0f5b5d"/><path d="M50 254 L21.5 254 A28.5 28.5 0 0 0 50 282.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="0" data-i="1"><rect x="54" y="254" width="46" height="46" fill="#0f5b5d"/><path d="M100 254 L71.5 254 A28.5 28.5 0 0 0 100 282.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="0" data-i="2"><rect x="104" y="254" width="46" height="46" fill="#0f5b5d"/><path d="M150 254 L121.5 254 A28.5 28.5 0 0 0 150 282.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="0" data-i="3"><rect x="154" y="254" width="46" height="46" fill="#0f5b5d"/><path d="M154 254 L182.5 254 A28.5 28.5 0 0 1 154 282.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="0" data-i="4"><rect x="204" y="254" width="46" height="46" fill="#0f5b5d"/><path d="M204 254 L232.5 254 A28.5 28.5 0 0 1 204 282.5 Z" fill="#ead8b8"/></g>
+<g class="tile" data-c="0" data-i="5"><rect x="254" y="254" width="46" height="46" fill="#0f5b5d"/><path d="M254 254 L282.5 254 A28.5 28.5 0 0 1 254 282.5 Z" fill="#ead8b8"/></g>
+          </g>
+        </svg>
+        <p class="pad-cap">A floor drawn for this page, not one of her husband's jobs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="body">
+    <h2>What she brings</h2>
+    <ul class="traits">
+      <li><i></i><div><b>Hugs, not handshakes</b> Tahnee skips the formal greeting and goes for a warm hug.</div></li>
+      <li><i></i><div><b>Her own way of doing it</b> Unconventional and utterly relatable, with ceremonies as distinct as her personality.</div></li>
+      <li><i></i><div><b>Some islander spirit</b> A touch of it in the ceremony, and a sprinkle of charisma.</div></li>
+    </ul>
+    <p class="photos"><span class="check">Tahnee to add: photos</span> Photos from Tahnee's ceremonies would go here, with each couple's yes.</p>
+  </section>
+
+  <section class="body split">
+    <h2>Ceremonies</h2>
+    <p>The ceremonies Tahnee offers, what's included and where she travels go here, in her own words. <span class="check">Tahnee to fill in: ceremonies, inclusions and area</span></p>
+  </section>
+
+  <section class="body split" id="enquire">
+    <h2>Ask Tahnee about your date</h2>
+    <p>This is a preview, so this form doesn't send anything yet. Until then, call Tahnee on <a href="tel:0429801772">0429 801 772</a> or message her on Instagram, <a href="https://www.instagram.com/thetilerswife_celebrant/" rel="noopener">@thetilerswife_celebrant</a>.</p>
+    <form id="f" novalidate>
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name" required></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="d">Wedding date and place</label><input id="d" name="date"></div>
+      <div><label for="m">Tell Tahnee about the two of you</label><textarea id="m" name="message"></textarea></div>
+      <button type="button">Send to Tahnee (preview, sends nothing)</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>The Tiler's Wife, Tahnee Freestone, marriage celebrant, Perth, Western Australia. <a href="tel:0429801772">0429 801 772</a>. Instagram <a href="https://www.instagram.com/thetilerswife_celebrant/" rel="noopener">@thetilerswife_celebrant</a>.</p>
+  <p>A preview made by Lampbound Studio for The Tiler's Wife. Not affiliated, not live, not indexed by search engines.</p>
+</footer>
+<div class="bar"><a class="ghost" href="tel:0429801772">Call</a><a href="#enquire">Ask about your date</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.querySelector('button').addEventListener('click',function(){f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+  f.addEventListener('submit',function(ev){ev.preventDefault();});
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),land=window.matchMedia('(max-height:520px) and (orientation:landscape)');
+  var bar=document.querySelector('.bar'),sec=document.querySelector('.floor'),stage=sec.querySelector('.stage');
+  var steps=sec.querySelectorAll('.steps li'),tiles=[].slice.call(sec.querySelectorAll('.tile')),cur=-1,ticking=false;
+  tiles.forEach(function(t){var b=t.getBBox();t.style.transformOrigin=(b.x+b.width/2)+'px '+(b.y+b.height/2)+'px';t.style.transformBox='view-box';});
+  function clamp(v){return v<0?0:v>1?1:v}
+  function setStep(i){if(i===cur)return;cur=i;for(var k=0;k<3;k++)steps[k].classList.toggle('on',k===i);}
+  function lay(t){ /* t 0..6: courses laid, front row first; within a course tiles go down left to right */
+    tiles.forEach(function(el){
+      var c=+el.getAttribute('data-c'),i=+el.getAttribute('data-i');
+      var v=clamp((t-c)*1.6-i*0.12);
+      el.style.opacity=(0.08+0.92*v).toFixed(2);
+      el.style.transform='translateY('+(-10*(1-v)).toFixed(1)+'px) scale('+(1.08-0.08*v).toFixed(3)+')';
+    });
+  }
+  function mode(){
+    document.documentElement.classList.toggle('no-motion',rm.matches);
+    if(rm.matches){for(var k=0;k<3;k++)steps[k].classList.add('on');cur=-1;lay(7);}else{cur=-1;draw();}
+  }
+  if(rm.addEventListener)rm.addEventListener('change',mode);
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var away=r.top<vh*0.5&&r.bottom>vh*0.5&&!rm.matches&&!land.matches;bar.classList.toggle('away',away);bar.inert=away;
+    if(rm.matches||land.matches){lay(7);return;}
+    var h=sec.offsetHeight-stage.offsetHeight,p=clamp(-r.top/h);
+    var i=p<0.3?0:p<0.64?1:2;setStep(i);
+    /* two courses go down while each step shows; laid courses stay down */
+    var t=i===0?2*clamp(p/0.26):i===1?2+2*clamp((p-0.3)/0.28):4+2.2*clamp((p-0.64)/0.3);
+    lay(t);
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',draw);
+  mode();
+})();
+</script>
+</body>
+</html>
