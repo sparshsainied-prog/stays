@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jane Silich | Marriage celebrant, Perth (preview)</title>
+<meta name="description" content="A preview site for Jane Silich, Janes Exquisite Weddings, full time civil marriage celebrant in Perth.">
+<meta property="og:title" content="Jane Silich, marriage celebrant, Perth: a preview">
+<meta property="og:description" content="Over 12 years as a full time celebrant, and a marriage certificate written by hand.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/janesilich/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/janesilich/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232e1a26'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23b48f3e' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+/* Colours sampled from Jane's own portrait at Caversham House: plum from the dark of her dress print,
+   rose from its red roses, mauve from its lilac ground, pearl from her necklace, gold from her belt buckle.
+   Jost for everything; Pinyon Script only where Jane writes by hand: the marriage certificate. */
+:root{
+  --plum:#2e1a26; --plum-2:#3b2331; --rose:#b0313f; --rose-lt:#e7818b; --mauve:#b7a8b4; --pearl:#f4f1f3; --gold:#b48f3e; --gold-lt:#d9b86a;
+  --text:"Jost", system-ui, sans-serif; --hand:"Pinyon Script", cursive;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--plum);color:var(--pearl);font:400 1.0625rem/1.6 var(--text)}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--rose-lt)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold-lt);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--pearl);color:var(--plum);padding:.6rem 1rem}
+.skip:focus{left:0;z-index:20}
+.note{background:var(--pearl);color:var(--plum);font-size:.85rem;padding:.55rem 1rem;text-align:center}
+.note a{color:var(--plum)}
+.note a:focus-visible{outline-color:var(--plum)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem}
+.word{font-weight:500;font-size:1rem;color:var(--pearl);text-decoration:none}
+.top nav a{font-weight:600;font-size:.95rem;text-decoration:none;padding:.7rem .2rem;display:inline-block}
+h1,h2,h3{font-weight:500;line-height:1.05;text-wrap:balance;letter-spacing:-.01em}
+p{text-wrap:pretty}
+
+.hero{padding:.5rem 1.25rem 3rem;display:grid;gap:1.6rem}
+.hero h1{font-size:clamp(2.9rem,15vw,6.4rem);font-weight:400}
+.hero .role{font-size:clamp(1.1rem,4.8vw,1.4rem);color:var(--mauve);margin-top:.6rem}
+.hero .lede{margin-top:1.2rem;max-width:32ch;font-size:1.15rem}
+.btn{display:inline-block;margin-top:1.5rem;background:var(--rose);color:#fff;font-weight:600;text-decoration:none;padding:.9rem 1.4rem;border-radius:3px;min-height:44px}
+.btn:hover{background:#c13a49}
+.call{display:inline-block;margin-top:1rem;color:var(--pearl);font-weight:600}
+.portrait{position:relative;max-width:22rem}
+.portrait img{border-radius:3px;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;width:100%}
+.portrait figcaption{font-size:.82rem;color:var(--mauve);margin-top:.5rem}
+
+.words{padding:3.5rem 1.25rem;max-width:50rem}
+.words blockquote{font-size:clamp(1.7rem,7.4vw,3rem);line-height:1.15;font-weight:400}
+.words cite{display:block;font-style:normal;font-size:.9rem;color:var(--mauve);margin-top:1rem}
+.words p{margin-top:1.4rem;max-width:40ch}
+
+/* Signature moment: the certificate, written by hand.
+   Jane's listing names "a stylish hand written marriage certificate". As you scroll, her pen fills it in:
+   your names, then where and when, then her signature and the seal. Three steps, one held screen. */
+.cert-sec{position:relative;height:200vh;height:200svh;background:var(--plum-2)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:1rem 1.1rem calc(1rem + env(safe-area-inset-bottom));overflow:hidden}
+.copy{width:min(92vw,460px)}
+.copy h2{font-size:clamp(1.8rem,8vw,2.8rem)}
+.steps{list-style:none;padding:0;margin-top:.7rem;min-height:6.4em;position:relative}
+.steps li{position:absolute;inset:0 0 auto 0;opacity:0;transition:opacity .3s ease-out}
+.steps li.on{opacity:1}
+.steps b{display:block;font-weight:600;font-size:1.15rem;color:var(--gold-lt)}
+.steps span{display:block;font-size:1rem;margin-top:.2rem}
+.cert{width:min(92vw,460px);background:var(--pearl);color:var(--plum);padding:1rem;border-radius:2px;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.cert .frame{border:1.5px solid var(--gold);outline:1px solid var(--gold);outline-offset:-6px;padding:1.1rem 1rem 1rem;text-align:center;position:relative}
+.cert .kind{font-size:.72rem;letter-spacing:.14em;color:#6d5664}
+.cert .title{font-weight:500;font-size:1.25rem;margin-top:.2rem}
+.cert .line{margin-top:.55rem;font-size:.86rem;color:#5b4552}
+.ink{position:relative;display:inline-block;font:400 clamp(1.55rem,6.6vw,2.1rem)/1.15 var(--hand);color:var(--plum);padding:0 .15em}
+.ink::after{content:"";position:absolute;inset:-.1em -.2em;background:var(--pearl);transform-origin:100% 50%;transform:scaleX(var(--k,0))}
+.rule{display:block;height:1px;background:var(--gold);opacity:.7;margin:.1rem auto 0;width:80%}
+.sig{display:flex;justify-content:space-between;align-items:flex-end;margin-top:.9rem;text-align:left;gap:.6rem}
+.sig small{display:block;font-size:.72rem;color:#6d5664;border-top:1px solid var(--gold);padding-top:.15rem;margin-top:.1rem}
+.seal{width:3.6rem;height:3.6rem;border-radius:50%;background:var(--rose);display:grid;place-items:center;color:var(--pearl);font:400 1.5rem/1 var(--hand);box-shadow:0 0 0 3px var(--pearl),0 0 0 4.5px var(--gold);flex:0 0 auto;transition:transform .5s cubic-bezier(.22,1,.36,1),opacity .4s ease-out}
+.js .seal.off{opacity:0;transform:scale(.6) rotate(-20deg)}
+.cert-cap{font-size:.76rem;color:var(--mauve);text-align:center;margin-top:.45rem}
+.no-motion .cert-sec{height:auto}
+.no-motion .stage{position:static;height:auto;padding:3rem 1.1rem}
+.no-motion .steps{min-height:0}
+.no-motion .steps li{position:static;opacity:1;margin-top:.9rem}
+
+.photo{margin:0}
+.photo img{width:100%;max-height:80svh;object-fit:cover}
+.photo figcaption{padding:.6rem 1.25rem;font-size:.85rem;color:var(--mauve)}
+.check{background:#fff3c4;color:#3d3000;border:1px dashed #8a6d00;padding:.1rem .4rem;font-size:.85rem}
+
+section.body{padding:3.5rem 1.25rem;max-width:52rem}
+section.body h2{font-size:clamp(1.9rem,8.4vw,3.1rem)}
+section.body > p{margin-top:1rem;max-width:44ch}
+.inc{list-style:none;padding:0;margin-top:1.6rem;counter-reset:none}
+.inc li{padding:1rem 0;border-top:1px solid rgba(244,241,243,.18);display:grid;gap:.2rem}
+.inc li b{font-weight:600;color:var(--gold-lt)}
+.small{margin-top:2.2rem;background:var(--pearl);color:var(--plum);padding:1.4rem 1.25rem;border-radius:2px;max-width:34rem}
+.small h3{font-size:1.5rem}
+.small p{margin-top:.6rem}
+.small a{color:var(--rose)}
+.kind-words{margin-top:1.6rem;display:grid;gap:1.6rem}
+.kind-words p{font-size:clamp(1.2rem,5vw,1.5rem);line-height:1.35;max-width:30ch}
+.kind-words cite{display:block;font-style:normal;font-size:.85rem;color:var(--mauve);margin-top:.4rem}
+.split{border-top:1px solid rgba(244,241,243,.18)}
+form{margin-top:1.5rem;display:grid;gap:1rem;max-width:34rem}
+label{font-weight:600;display:block;margin-bottom:.3rem}
+input,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid var(--mauve);border-radius:3px;background:var(--plum-2);color:var(--pearl)}
+textarea{min-height:7rem}
+button{font:inherit;font-weight:600;background:var(--rose);color:#fff;border:0;border-radius:3px;padding:.9rem 1.4rem;min-height:48px;cursor:pointer}
+button:hover{background:#c13a49}
+.formmsg{font-size:.95rem;min-height:1.5em}
+footer{padding:2rem 1.25rem 6rem;border-top:1px solid rgba(244,241,243,.18);font-size:.9rem;color:var(--mauve)}
+footer p+p{margin-top:.5rem}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:.6rem;justify-content:center;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(46,26,38,.97);border-top:1px solid rgba(244,241,243,.25);z-index:10;transition:transform .25s ease}
+.bar.away{transform:translateY(110%)}
+.bar a{background:var(--rose);color:#fff;text-decoration:none;font-weight:600;padding:.8rem 1rem;border-radius:3px;min-height:44px;flex:1;max-width:18rem;text-align:center}
+.bar a.ghost{background:transparent;border:1px solid var(--mauve);color:var(--pearl);flex:0 0 auto}
+
+@media (min-width:900px){
+  .hero{grid-template-columns:1.3fr 1fr;padding:2rem 4rem 4rem;align-items:end;gap:4rem}
+  .portrait{justify-self:end}
+  .words{padding:5rem 4rem}
+  .stage{flex-direction:row;gap:5rem}
+  .copy{width:24rem;order:-1}
+  .cert{width:min(44vw,520px)}
+  section.body{padding:5rem 4rem}
+  .photo figcaption{padding:.6rem 4rem}
+  .kind-words{grid-template-columns:1fr 1fr 1fr;gap:2.5rem}
+  .bar{display:none}
+  footer{padding:2rem 4rem}
+}
+@media (max-height:700px) and (orientation:portrait){.cert{padding:.7rem}.cert .frame{padding:.8rem .7rem}.ink{font-size:1.45rem}.steps span{font-size:.92rem}}
+@media (max-height:560px) and (orientation:portrait){.cert-sec{height:auto}.stage{position:static;height:auto;overflow:visible}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:.8rem}}
+@media (max-height:520px) and (orientation:landscape){
+  .cert-sec{height:auto}.stage{position:static;height:auto;flex-direction:row;padding:2rem 1rem;align-items:flex-start}
+  .steps{min-height:0}.steps li{position:static;opacity:1;margin-top:.8rem}
+  .bar{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .cert-sec{height:auto}.stage{position:static;height:auto}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:.9rem;transition:none}
+  .ink::after{transform:scaleX(0)!important}.js .seal.off{opacity:1;transform:none}
+}
+</style>
+<noscript><style>.cert-sec{height:auto}.stage{position:static;height:auto}.steps{min-height:0}.steps li{position:static;opacity:1;margin-top:.9rem}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="note">A preview made by Sparsh at Lampbound Studio from public pages. It isn't Jane's live site. <a href="#enquire">The form here sends nothing.</a></p>
+<header class="top">
+  <a class="word" href="#main">Janes Exquisite Weddings</a>
+  <nav aria-label="Page"><a href="#enquire">Enquire</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero">
+    <div>
+      <h1>Jane Silich</h1>
+      <p class="role">Civil marriage celebrant, Perth</p>
+      <p class="lede">A full time celebrant for over 12 years. Elegant, friendly and professional, from your first meeting to the paperwork after the day.</p>
+      <a class="btn" href="#enquire">Ask Jane about your date</a><br>
+      <a class="call" href="tel:0401425404">Or call 0401 425 404</a>
+    </div>
+    <figure class="portrait">
+      <img src="img/jane.jpg" width="768" height="1349" alt="Jane Silich in a rose print dress and pearls, in the garden at Caversham House" fetchpriority="high">
+      <figcaption>Jane at Caversham House. <span class="check">Photo from Jane's earlier website; permission to ask</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="words" aria-label="In Jane's words">
+    <blockquote>"I really love being a full time Celebrant. And it shows."</blockquote>
+    <cite>Jane, on her Wedding WA profile</cite>
+    <p>Jane writes the wording with you, vows included, brings her own PA system, and sends the legal paperwork to the Births, Deaths and Marriages office once you're married.</p>
+  </section>
+
+  <section class="cert-sec" aria-label="How a ceremony with Jane comes together, in three steps, shown as a marriage certificate she fills in by hand">
+    <div class="stage">
+      <div class="certwrap">
+      <div class="cert" aria-hidden="true">
+        <div class="frame">
+          <p class="kind">CERTIFICATE OF MARRIAGE</p>
+          <p class="title">This is to certify that</p>
+          <p class="line"><span class="ink" data-s="0">your name</span></p>
+          <p class="line">and</p>
+          <p class="line"><span class="ink" data-s="0">your name</span></p>
+          <p class="line">were married at <span class="ink" data-s="1">your venue</span></p>
+          <p class="line">on <span class="ink" data-s="1">your date</span></p>
+          <div class="sig">
+            <div><span class="ink" data-s="2">Jane Silich</span><small>Celebrant</small></div>
+            <div class="seal off">J</div>
+          </div>
+        </div>
+      </div>
+      <p class="cert-cap" aria-hidden="true">A sample drawn for this page. Jane writes yours.</p>
+      </div>
+      <div class="copy">
+        <h2>Written by hand</h2>
+        <ol class="steps">
+          <li class="on"><b>Your words first</b><span>Original ideas for the wording of your ceremony, with your vows written in.</span></li>
+          <li><b>Where and when</b><span>Jane handles the legal side and sends the completed paperwork to the BDM office.</span></li>
+          <li><b>Signed and sealed</b><span>Your keepsake is a stylish marriage certificate, written out by hand.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <figure class="photo">
+    <img src="img/signing.jpg" width="1200" height="800" alt="A bride and groom seated at the signing table on the lawn at Caversham House, with Jane and their bridal party behind them" loading="lazy">
+    <figcaption>Signing at Caversham House. Jane's earlier photos also show Leighton Beach and Queens Gardens. <span class="check">Photo from Jane's earlier website; permission to ask</span></figcaption>
+  </figure>
+
+  <section class="body">
+    <h2>What Jane looks after</h2>
+    <ul class="inc">
+      <li><b>The wording</b><span>Original ideas for your ceremony script, including vows.</span></li>
+      <li><b>The sound</b><span>A top of the range PA system for the ceremony.</span></li>
+      <li><b>The paperwork</b><span>All the legal forms, completed and sent to the BDM office.</span></li>
+      <li><b>The keepsake</b><span>A stylish hand written marriage certificate.</span></li>
+    </ul>
+    <p>Fees and packages go here in Jane's own words. <span class="check">Jane to fill in: fees</span></p>
+    <div class="small">
+      <h3>Small and simple</h3>
+      <p>A registry-style ceremony at Jane's home, for the two of you and your witnesses, at a lower rate. She can also help with letters for immigration.</p>
+      <p>Sundays, Thursdays and winter dates come at a discount.</p>
+    </div>
+  </section>
+
+  <section class="body split">
+    <h2>From couples</h2>
+    <div class="kind-words">
+      <p>"Jane was so friendly and caring."<cite>Claire, 2019, on Jane's earlier website</cite></p>
+      <p>"Sorted all the official paperwork and gave us great ideas on how our ceremony could run."<cite>Holly, 2019</cite></p>
+      <p>"Jane really put our mind at ease in planning an interstate wedding and was so organised and prepared."<cite>Jenna, 2019</cite></p>
+    </div>
+    <p>Couples have given Jane 5.0 across 136 reviews on Easy Weddings. <span class="check">newer quotes to add</span></p>
+  </section>
+
+  <section class="body split" id="enquire">
+    <h2>Ask Jane about your date</h2>
+    <p>Jane meets couples by appointment. This is a preview, so this form doesn't send anything yet. Until then, call Jane on <a href="tel:0401425404">0401 425 404</a> or message her on Instagram, <a href="https://www.instagram.com/janes_exquisite_weddings/" rel="noopener">@janes_exquisite_weddings</a>.</p>
+    <form id="f" novalidate>
+      <div><label for="n">Your names</label><input id="n" name="names" autocomplete="name"></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email"></div>
+      <div><label for="d">Wedding date and place</label><input id="d" name="date"></div>
+      <div><label for="m">Anything Jane should know?</label><textarea id="m" name="message"></textarea></div>
+      <button type="button">Send to Jane (preview, sends nothing)</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Jane Silich, Janes Exquisite Weddings, civil marriage celebrant, Wandi, Perth. <a href="tel:0401425404">0401 425 404</a>. Instagram <a href="https://www.instagram.com/janes_exquisite_weddings/" rel="noopener">@janes_exquisite_weddings</a>.</p>
+  <p>A preview made by Lampbound Studio for Jane Silich. Not affiliated, not live, not indexed by search engines.</p>
+</footer>
+<div class="bar"><a class="ghost" href="tel:0401425404">Call</a><a href="#enquire">Ask about your date</a></div>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  f.querySelector('button').addEventListener('click',function(){f.querySelector('.formmsg').textContent='Thanks. This is a preview, so nothing was sent.';});
+  f.addEventListener('submit',function(ev){ev.preventDefault();});
+  var root=document.documentElement;root.classList.add('js');
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),land=window.matchMedia('(max-height:520px) and (orientation:landscape), (max-height:560px) and (orientation:portrait)');
+  var bar=document.querySelector('.bar'),sec=document.querySelector('.cert-sec'),stage=sec.querySelector('.stage');
+  var steps=sec.querySelectorAll('.steps li'),inks=sec.querySelectorAll('.ink'),seal=sec.querySelector('.seal'),cur=-1,ticking=false;
+  function clamp(v){return v<0?0:v>1?1:v}
+  function setStep(i){if(i===cur)return;cur=i;for(var k=0;k<3;k++)steps[k].classList.toggle('on',k===i);}
+  /* t runs 0..3: each unit writes one step's lines, left to right, one after another */
+  function write(t){
+    var groups=[[],[],[]];
+    for(var k=0;k<inks.length;k++)groups[+inks[k].getAttribute('data-s')].push(inks[k]);
+    for(var g=0;g<3;g++){var n=groups[g].length,v=clamp(t-g);
+      for(var j=0;j<n;j++){var w=clamp(v*n-j);groups[g][j].style.setProperty('--k',(1-w).toFixed(3));}}
+    seal.classList.toggle('off',t<2.92);
+  }
+  function mode(){
+    var still=rm.matches;root.classList.toggle('no-motion',still);
+    if(still){for(var k=0;k<3;k++)steps[k].classList.add('on');cur=-1;write(3);}else{cur=-1;draw();}
+  }
+  if(rm.addEventListener)rm.addEventListener('change',mode);
+  function draw(){
+    ticking=false;
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var away=r.top<vh*0.5&&r.bottom>vh*0.5&&!rm.matches&&!land.matches;bar.classList.toggle('away',away);bar.inert=away;
+    if(rm.matches||land.matches){write(3);for(var k=0;k<3;k++)steps[k].classList.add('on');cur=-1;return;}
+    var h=sec.offsetHeight-stage.offsetHeight,p=clamp(-r.top/h);
+    setStep(p<0.3?0:p<0.64?1:2);
+    /* once passed, the certificate stays written (release after play) */
+    write(r.bottom<vh?3:clamp((p+0.04)/0.92)*3);
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});
+  window.addEventListener('resize',draw);
+  mode();
+})();
+</script>
+</body>
+</html>
