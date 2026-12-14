@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Liv Rowe Weddings | Marriage celebrant</title>
+<meta name="description" content="Liv Rowe Weddings, marriage celebrant. Anne and Liam's ceremony under the fig tree at Stanley Park, near Newcastle. A preview by Lampbound Studio.">
+<meta property="og:title" content="Liv Rowe Weddings">
+<meta property="og:description" content="Marriage celebrant. A preview by Lampbound Studio.">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/livroweweddings/img/og.jpg">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/livroweweddings/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='12' rx='14' ry='10' fill='%2334482A'/%3E%3Cpath d='M14 30 L15 16 H17 L18 30 Z' fill='%236B5236'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&family=Figtree:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* Colours from Anne and Liam's photos at Stanley Park: the dry summer lawn (ground), the homestead's red brick
+   (the one action colour), the fig canopy, its bark, and the white verandah lace.
+   Rufina: a Victorian-feeling serif, for an 1800s brick homestead. Figtree for reading, chosen for the tree. */
+:root{
+  --lawn:#E4D7B4;
+  --straw:#D3C391;
+  --lace:#F6F3EA;
+  --ink:#241F17;
+  --ink-soft:#4A4234;
+  --canopy:#34482A;
+  --canopy-lt:#4C6136;
+  --bark:#6B5236;
+  --brick:#9C3F2A;
+  --brick-dk:#7E2F1E;
+  --r-s:3px; --r-m:8px;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --display:"Rufina",Georgia,serif;
+  --text:"Figtree",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--lawn);color:var(--ink);font:400 1.0625rem/1.6 var(--text);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brick-dk)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:30}
+.skip:focus{left:.5rem;top:.5rem}
+.note{background:var(--ink);color:#EFE8D6;font-size:.8125rem;line-height:1.4;padding:.55rem 1.1rem;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1;margin:0;text-wrap:balance}
+p{margin:0 0 1rem;max-width:62ch;text-wrap:pretty}
+
+/* Hero: name across the top, then the fig tree photo wide */
+.hero{padding:1.8rem 0 2.2rem}
+.hero h1{font-size:clamp(3.3rem,15vw,8rem);letter-spacing:-.015em;color:var(--canopy)}
+.hero h1 small{display:block;font:600 1.05rem/1.3 var(--text);color:var(--brick-dk);margin-top:.6rem;letter-spacing:0}
+.hero .top{display:grid;gap:1rem;margin-bottom:1.6rem}
+.lede{font-size:1.15rem;color:var(--ink-soft);margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7rem 1.4rem;border-radius:var(--r-s);background:var(--brick);color:#fff;text-decoration:none;border:0;font:600 1rem/1.2 var(--text);cursor:pointer}
+.btn:hover{background:var(--brick-dk)}
+.shot{margin:0}
+.shot img{border-radius:var(--r-m);width:100%;max-width:1024px}
+.shot figcaption{font-size:.85rem;color:var(--ink-soft);margin-top:.5rem}
+@media (min-width:860px){
+  .hero{padding:3rem 0 3.6rem}
+  .hero .top{grid-template-columns:1.3fr 1fr;align-items:end;gap:3rem}
+}
+
+/* The couple's words, on the canopy green */
+.words{background:var(--canopy);color:var(--lace);padding:2.8rem 0 3rem}
+.words blockquote{margin:0}
+.words blockquote p{font-family:var(--display);font-weight:400;font-size:clamp(1.9rem,7.4vw,3.4rem);line-height:1.08;max-width:20ch}
+.words cite{display:block;font:400 .95rem/1.4 var(--text);color:#DCE3CF;font-style:normal}
+.words .more{margin-top:1.4rem;font-size:1.1rem;max-width:40rem;color:#EEF1E6}
+
+/* Signature moment: the fig tree grows its canopy, branch by branch, as four lines light; then the guests gather */
+.fig{background:var(--straw);padding:2.6rem 0 1rem}
+.fig h2{font-size:clamp(2.3rem,10vw,4.2rem);max-width:12ch}
+.fig .intro{color:var(--ink-soft);margin-top:.9rem}
+.stage{display:grid;margin-top:1.2rem}
+.figure{position:sticky;top:0;height:40vh;display:flex;justify-content:center;align-items:flex-start;padding-top:.4rem;z-index:3;background:var(--straw)}
+.tree{height:100%;width:auto;max-width:100%;overflow:visible}
+.tree .g{transform-box:fill-box;transform-origin:50% 100%;opacity:var(--o,1);transform:scale(calc(.55 + .45*var(--o,1)));transition:opacity .7s var(--ease),transform .9s var(--ease)}
+.tree .trunk{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(calc(.35 + .65*var(--t,1)));transition:transform .9s var(--ease)}
+.steps{list-style:none;margin:0;padding:0 0 10vh;position:relative;z-index:2}
+.step{min-height:26vh;padding:1.2rem 0 0}
+.step h3{font-size:2.3rem}
+.step p{color:var(--ink-soft);margin:.45rem 0 0}
+.js .step{opacity:.3;transition:opacity .3s var(--ease)}
+.js .step.on{opacity:1}
+@media (min-width:860px){
+  .stage{grid-template-columns:1fr 1fr;align-items:start}
+  .figure{height:80vh;top:10vh;order:2;padding-top:0}
+  .steps{padding:18vh 0 30vh}
+  .step{min-height:54vh}
+}
+@media (orientation:landscape) and (max-height:520px){
+  .figure{position:relative;height:auto}
+  .tree{height:260px}
+  .step{min-height:0;padding-bottom:1.4rem}
+  .js .step{opacity:1}
+}
+@media (prefers-reduced-motion:reduce){
+  .js .step{opacity:1;transition:none}
+  .figure{position:relative;height:auto}
+  .tree{height:340px}
+  .tree .g,.tree .trunk{transition:none}
+  .step{min-height:0;padding-bottom:1.4rem}
+}
+
+/* Two more moments, offset */
+.more-day{padding:3rem 0}
+.more-day .wrap{display:grid;gap:1.4rem}
+.more-day h2{font-size:clamp(2.2rem,9vw,3.6rem);max-width:14ch}
+.more-day p{color:var(--ink-soft)}
+.pair{display:grid;gap:1rem}
+.pair figure{margin:0}
+.pair img{border-radius:var(--r-m);width:100%;max-width:683px}
+.pair figcaption{font-size:.85rem;color:var(--ink-soft);margin-top:.45rem}
+@media (min-width:860px){
+  .more-day .wrap{grid-template-columns:.75fr 1.25fr;align-items:start;gap:3rem}
+  .pair{grid-template-columns:1fr 1fr;gap:1.6rem}
+  .pair figure:first-child{margin-top:4rem}
+}
+
+/* Enquiry, on brick */
+.ask{background:var(--brick-dk);color:#F6EDE6;padding:3rem 0 3.5rem}
+.ask .wrap{display:grid;gap:2rem}
+.ask h2{font-size:clamp(2.4rem,10vw,4rem)}
+.ask p{color:#F1E2D8}
+.ask a{color:#fff}
+form{display:grid;gap:1rem;max-width:34rem}
+label{display:grid;gap:.35rem;font-weight:600;font-size:.95rem}
+input,textarea{font:400 1rem/1.4 var(--text);padding:.75rem .85rem;border-radius:var(--r-s);border:1.5px solid #C9A796;background:#fff;color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.ask .btn{background:var(--lace);color:var(--brick-dk)}
+.ask .btn:hover{background:#fff}
+.ask :focus-visible{outline-color:#fff}
+.err{color:#FFE3D6;font-size:.9rem;min-height:1.2em;margin:0}
+.done{background:#5F2416;border-radius:var(--r-s);padding:1rem}
+.contact{font-size:1.05rem}
+@media (min-width:860px){.ask .wrap{grid-template-columns:1fr 1.1fr}}
+
+footer{padding:1.6rem 0 6rem;font-size:.85rem;color:var(--ink-soft)}
+@media (min-width:860px){footer{padding-bottom:2rem}}
+
+/* Thumb bar on phones, hidden at the top, during the hold and at the form */
+.thumb{position:fixed;left:0;right:0;bottom:0;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(246,243,234,.97);border-top:1px solid #BFAE80;display:flex;justify-content:space-between;align-items:center;gap:.8rem;z-index:20;transition:transform .25s var(--ease),opacity .25s var(--ease)}
+.thumb span{font-size:.9rem;color:var(--ink-soft);line-height:1.2}
+.thumb .btn{white-space:nowrap;padding:.7rem 1.1rem}
+.thumb.away{transform:translateY(110%);opacity:0;visibility:hidden}
+@media (min-width:860px){.thumb{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<p class="note">A website idea made by Lampbound Studio for Liv Rowe Weddings. Not their official site.</p>
+<main id="main" tabindex="-1">
+<section class="hero">
+  <div class="wrap">
+    <div class="top">
+      <h1>Liv Rowe <small>Weddings. Marriage celebrant.</small></h1>
+      <div>
+        <p class="lede">Liv married Anne and Liam under the enormous fig tree at Stanley Park, the homestead a short drive from Newcastle.</p>
+        <p style="margin-top:1.1rem"><a class="btn" href="#ask">Ask Liv about your date</a></p>
+      </div>
+    </div>
+    <figure class="shot">
+      <img src="img/fig.jpg" width="1024" height="683" alt="Wedding guests gathered on the lawn under a huge spreading fig tree, a two-storey homestead with a white verandah behind" fetchpriority="high">
+      <figcaption>The fig tree at Stanley Park on Anne and Liam&rsquo;s day. Photo: Maple and June</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="words" aria-label="What a couple said">
+  <div class="wrap">
+    <blockquote>
+      <p>&ldquo;A stunning natural backdrop for a very personal and meaningful ceremony.&rdquo;</p>
+      <cite>Anne and Liam, in <a href="https://huntervalleyweddingplanner.com.au/anne-liam/" rel="noopener" style="color:inherit">Hunter Valley Wedding Planner</a>, December 2026</cite>
+    </blockquote>
+    <p class="more">Their wedding feature credits Liv Rowe Weddings as their celebrant. The lines on this page are theirs.</p>
+  </div>
+</section>
+
+<section class="fig" aria-labelledby="fig-h">
+  <div class="wrap">
+    <h2 id="fig-h">Under the fig</h2>
+    <p class="intro">Four lines from Anne and Liam about their ceremony and the day around it.</p>
+    <div class="stage">
+      <div class="figure">
+<svg class="tree" viewBox="0 0 300 380" aria-hidden="true" focusable="false">
+  <path d="M0 352 H300 V380 H0 Z" fill="#C8B57E"/>
+  <g class="trunk"><path d="M136 354 C140 300 130 262 118 236 L134 232 C146 252 150 270 152 290 C156 262 166 244 184 228 L196 238 C176 258 166 290 166 354 Z" fill="var(--bark)"/></g>
+  <g class="g" data-g="1" fill="var(--canopy)">
+    <ellipse cx="96" cy="206" rx="70" ry="44"/><ellipse cx="56" cy="228" rx="44" ry="28"/>
+  </g>
+  <g class="g" data-g="2" fill="var(--canopy-lt)">
+    <ellipse cx="206" cy="200" rx="74" ry="46"/><ellipse cx="252" cy="226" rx="42" ry="26"/>
+  </g>
+  <g class="g" data-g="3" fill="var(--canopy)">
+    <ellipse cx="150" cy="150" rx="96" ry="62"/><ellipse cx="112" cy="122" rx="54" ry="38"/><ellipse cx="196" cy="128" rx="52" ry="36"/>
+    <g fill="#2A3B21" opacity=".55"><ellipse cx="140" cy="182" rx="60" ry="16"/><ellipse cx="220" cy="214" rx="36" ry="10"/></g>
+  </g>
+  <g class="g" data-g="4">
+    <g fill="var(--ink)"><rect x="70" y="318" width="9" height="34" rx="3"/><circle cx="74.5" cy="312" r="5.5"/><rect x="224" y="320" width="9" height="32" rx="3"/><circle cx="228.5" cy="314" r="5.5"/></g>
+    <g fill="var(--brick)"><rect x="90" y="322" width="9" height="30" rx="3"/><circle cx="94.5" cy="316" r="5.5"/></g>
+    <path d="M200 352 L206 322 H216 L222 352 Z" fill="var(--lace)"/><circle cx="211" cy="316" r="5.5" fill="var(--bark)"/>
+    <rect x="186" y="320" width="9" height="32" rx="3" fill="var(--ink)"/><circle cx="190.5" cy="314" r="5.5" fill="var(--bark)"/>
+  </g>
+</svg>
+      </div>
+      <ol class="steps">
+        <li class="step" data-s="1"><h3>The centrepiece</h3><p>&ldquo;Our ceremony was held beneath Stanley Park&rsquo;s enormous fig tree, the centrepiece of the property.&rdquo;</p></li>
+        <li class="step" data-s="2"><h3>Personal</h3><p>&ldquo;A very personal and meaningful ceremony.&rdquo;</p></li>
+        <li class="step" data-s="3"><h3>A perfect summer day</h3><p>&ldquo;We were so grateful to have a perfect summer day.&rdquo;</p></li>
+        <li class="step" data-s="4"><h3>Everyone together</h3><p>&ldquo;The love and excitement from our friends and family was felt in every moment.&rdquo;</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="more-day" aria-labelledby="day-h">
+  <div class="wrap">
+    <div>
+      <h2 id="day-h">Ceremony and reception in one place</h2>
+      <p>Anne and Liam grew up in Newcastle and wanted to marry there. At Stanley Park they held both the ceremony and the reception, while guests took photos by the water as the sun set.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="img/verandah.jpg" width="683" height="1024" loading="lazy" alt="The bride and groom with two guests on the lawn in front of the red brick homestead and its white lace verandah"><figcaption>Photo: Maple and June</figcaption></figure>
+      <figure><img src="img/exit.jpg" width="683" height="1024" loading="lazy" alt="The bride and groom walking into the reception shed with their arms raised, the bride holding her bouquet up"><figcaption>Photo: Maple and June</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="ask" id="ask" aria-labelledby="ask-h">
+  <div class="wrap">
+    <div>
+      <h2 id="ask-h">Ask Liv about your date</h2>
+      <p>Tell Liv when and where you&rsquo;re thinking. On this preview the form sends nothing; message Liv on Instagram instead.</p>
+      <p class="contact">Instagram <a href="https://www.instagram.com/livroweddings/" rel="noopener">@livroweddings</a></p>
+    </div>
+    <form id="f" novalidate>
+      <label>Your names<input name="names" required aria-describedby="e-names"></label>
+      <span class="err" id="e-names" aria-live="polite"></span>
+      <label>Email<input name="email" type="email" autocomplete="email" required aria-describedby="e-email"></label>
+      <span class="err" id="e-email" aria-live="polite"></span>
+      <label>Date and place, if you know them<input name="when"></label>
+      <label>Anything else<textarea name="msg"></textarea></label>
+      <button class="btn" type="submit">Send to Liv</button>
+      <p class="err" id="sent" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">A preview made by Lampbound Studio for Liv Rowe Weddings. Not affiliated, not live. Photos: Maple and June, from Anne and Liam&rsquo;s feature in Hunter Valley Wedding Planner.</div></footer>
+
+<div class="thumb away" id="thumb"><span>Liv Rowe Weddings</span><a class="btn" href="#ask">Ask about your date</a></div>
+
+<script>
+(function(){
+  var d=document.documentElement; d.className+=' js';
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var land=window.matchMedia('(orientation: landscape) and (max-height: 520px)');
+  var svg=document.querySelector('.tree'), groups=[].slice.call(svg.querySelectorAll('.g')), steps=[].slice.call(document.querySelectorAll('.step')), fig=document.querySelector('.figure');
+  var thumb=document.getElementById('thumb'), ask=document.getElementById('ask'), stage=document.querySelector('.stage'), heroBtn=document.querySelector('.hero .btn');
+  function still(){return reduce.matches||land.matches}
+  function build(n){
+    svg.style.setProperty('--t',n>=1?1:0);
+    groups.forEach(function(g){g.style.setProperty('--o',n>=+g.dataset.g?1:0)});
+  }
+  var ticking=false;
+  function frame(){
+    ticking=false;
+    var vh=window.innerHeight;
+    if(still()){build(4);steps.forEach(function(s){s.classList.add('on')});}
+    else{
+      var wide=window.matchMedia('(min-width: 860px)').matches, edge=wide?vh*0.6:fig.getBoundingClientRect().bottom, n=0;
+      steps.forEach(function(s){
+        var r=s.getBoundingClientRect(), lit=r.top<edge+8 && r.top<vh*0.9;
+        if(lit) n=Math.max(n,+s.dataset.s);
+        s.classList.toggle('on',lit && r.bottom>edge);
+      });
+      if(steps[steps.length-1].getBoundingClientRect().bottom<=edge){n=4;steps[steps.length-1].classList.add('on');}
+      build(n);
+    }
+    var sr=stage.getBoundingClientRect(), ar=ask.getBoundingClientRect();
+    var hide=heroBtn.getBoundingClientRect().bottom>0||(sr.top<vh*0.5&&sr.bottom>vh*0.4)||ar.top<vh;
+    thumb.classList.toggle('away',hide);
+  }
+  function req(){if(!ticking){ticking=true;requestAnimationFrame(frame)}}
+  window.addEventListener('scroll',req,{passive:true});
+  window.addEventListener('resize',req);
+  if(reduce.addEventListener){reduce.addEventListener('change',req);land.addEventListener('change',req);}
+  frame();
+
+  var f=document.getElementById('f');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=true, n=f.names, m=f.email;
+    document.getElementById('e-names').textContent=n.value.trim()?'':'Please add your names.';
+    n.setAttribute('aria-invalid',n.value.trim()?'false':'true'); if(!n.value.trim()) ok=false;
+    var good=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim());
+    document.getElementById('e-email').textContent=good?'':'Please check the email address.';
+    m.setAttribute('aria-invalid',good?'false':'true'); if(!good) ok=false;
+    var s=document.getElementById('sent');
+    if(ok){s.textContent='This is a preview, so nothing was sent. To reach Liv now, send a message on Instagram.';s.className='done'}
+    else{s.textContent='';s.className='err'; (n.value.trim()?m:n).focus();}
+  });
+})();
+</script>
+</body>
+</html>
