@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Green Flower Farm | Tasmanian farm-fresh flowers, Tamar Valley</title>
+<meta name="description" content="The Green Flower Farm: seasonal flowers field grown and bunched in the Tamar Valley, for weddings, events, home and gifts. Saturdays at Harvest Market Launceston. A preview by Lampbound Studio.">
+<meta property="og:title" content="The Green Flower Farm, Tamar Valley">
+<meta property="og:description" content="Seasonal flowers, field grown and bunched in the Tamar Valley. A preview by Lampbound Studio.">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/thegreenflowerfarm/img/og.jpg">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/thegreenflowerfarm/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M9 18 H23 L21 30 H11 Z' fill='%232A2D31'/%3E%3Ccircle cx='16' cy='10' r='7' fill='%23C93A2A'/%3E%3Ccircle cx='16' cy='10' r='2.5' fill='%23EDC13A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Figtree:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Colours sampled from the farm's own market stall photo: the green cloth their buckets stand on,
+   the charcoal gazebo, zinnia red as the one action colour. Bricolage Grotesque is chunky like a
+   painted market sign; Figtree is a plain, friendly text face. */
+:root{
+  --ground:#FAFAF7;
+  --ink:#2A2D31;
+  --ink-soft:#4A4F55;
+  --cloth:#2E5B40;
+  --cloth-dk:#1F4230;
+  --zinnia:#C93A2A;
+  --zinnia-dk:#A42E20;
+  --line:#D9DCD6;
+  --r-s:6px; --r-m:12px;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --text:"Figtree",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.0625rem/1.6 var(--text);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--zinnia-dk)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:30}
+.skip:focus{left:.5rem;top:.5rem}
+.note{background:var(--ink);color:#E8E9E6;font-size:.8125rem;line-height:1.4;padding:.55rem 1.1rem;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:.95;margin:0;text-wrap:balance;letter-spacing:-.015em}
+p{margin:0 0 1rem;max-width:62ch;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7rem 1.4rem;border-radius:var(--r-s);background:var(--zinnia);color:#fff;text-decoration:none;border:0;font:700 1rem/1.2 var(--text);cursor:pointer}
+.btn:hover{background:var(--zinnia-dk)}
+
+/* Hero: name, what, where, button, then their own stall photo at full strength */
+.hero{padding:1.6rem 0 0}
+.hero h1{font-size:clamp(3rem,15vw,6.6rem);color:var(--cloth)}
+.hero .lede{font-size:1.2rem;margin:1rem 0 1.3rem}
+.hero figure{margin:1.8rem 0 0}
+.hero figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.hero figcaption{font-size:.85rem;color:var(--ink-soft);padding:.5rem 1.25rem 0}
+@media (min-width:860px){
+  .hero{padding:3rem 0 0}
+  .hero .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:center}
+  .hero figure{margin:0}
+  .hero figure img{border-radius:var(--r-m)}
+  .hero figcaption{padding:.5rem 0 0}
+}
+
+/* Signature moment: one market bucket fills stem by stem with their own words */
+.bunch{padding:3rem 0 1rem}
+.bunch h2{font-size:clamp(2.4rem,10vw,4.2rem);max-width:13ch;color:var(--cloth)}
+.bunch .intro{color:var(--ink-soft);margin-top:.8rem}
+.stage{display:grid;margin-top:.6rem}
+.figure{position:sticky;top:0;height:40vh;display:flex;justify-content:center;align-items:flex-start;padding-top:.5rem;z-index:3;background:var(--ground)}
+.bucket{height:100%;width:auto;max-width:100%;overflow:visible}
+.steps{list-style:none;margin:0;padding:0 0 10vh;position:relative;z-index:2}
+.step{min-height:30vh;padding:1.2rem 0 0}
+.step h3{font-size:2rem}
+.step p{color:var(--ink-soft);margin:.4rem 0 0}
+.js .step{opacity:.3;transition:opacity .3s var(--ease)}
+.js .step.on{opacity:1}
+.stems{transition:opacity .6s var(--ease),transform .8s var(--ease)}
+.js .bucket .stems{opacity:0;transform:translateY(34px)}
+.js .bucket.a1 .s1,.js .bucket.a2 .s2,.js .bucket.a3 .s3,.js .bucket.a4 .s4{opacity:1;transform:none}
+@media (min-width:860px){
+  .stage{grid-template-columns:1fr 1fr;align-items:start;gap:2rem}
+  .figure{height:74vh;top:13vh;order:2;padding-top:0;align-items:center}
+  .steps{padding:18vh 0 30vh}
+  .step{min-height:50vh}
+}
+@media (orientation:landscape) and (max-height:520px){
+  .figure{position:relative;height:auto}
+  .bucket{height:260px}
+  .step{min-height:0;padding-bottom:1.4rem}
+  .js .step{opacity:1}
+}
+@media (prefers-reduced-motion:reduce){
+  .js .step{opacity:1;transition:none}
+  .figure{position:relative;height:auto}
+  .bucket{height:340px}
+  .step{min-height:0;padding-bottom:1.4rem}
+  .stems{transition:none}
+}
+
+/* Weddings */
+.wed{background:var(--cloth);color:#EEF3EF;padding:3rem 0}
+.wed .wrap{display:grid;gap:1.8rem}
+.wed h2{font-size:clamp(2.4rem,10vw,4.2rem);color:#fff;max-width:13ch}
+.wed p{color:#DCE7DF}
+.wed ol{margin:0;padding:0 0 0 1.3rem;display:grid;gap:.8rem;font-size:1.1rem}
+.wed li::marker{font-family:var(--display);color:#EDC13A}
+.wed .btn{background:#fff;color:var(--cloth-dk)}
+.wed .btn:hover{background:#F0F2EE}
+@media (min-width:860px){.wed .wrap{grid-template-columns:1fr 1fr;gap:3rem}}
+
+/* Market */
+.market{padding:3rem 0}
+.market .wrap{display:grid;gap:1.6rem}
+.market h2{font-size:clamp(2.4rem,10vw,4.2rem);max-width:12ch}
+.board{background:var(--ink);color:#F2F2EE;border-radius:var(--r-m);padding:1.4rem 1.3rem;font-size:1.1rem}
+.board b{display:block;font-family:var(--display);font-size:1.9rem;line-height:1;margin-bottom:.4rem;color:#fff}
+.board p{margin:0 0 .7rem;color:#DADBD6}
+.board a{color:#fff}
+@media (min-width:860px){.market .wrap{grid-template-columns:1fr 1fr;gap:3rem;align-items:start}}
+
+/* Enquiry */
+.ask{background:var(--cloth-dk);color:#EDF2EE;padding:3rem 0 3.5rem}
+.ask .wrap{display:grid;gap:2rem}
+.ask h2{font-size:clamp(2.4rem,10vw,4.2rem);color:#fff}
+.ask p{color:#D6E2DA}
+.ask a{color:#fff}
+form{display:grid;gap:1rem;max-width:34rem}
+label{display:grid;gap:.35rem;font-weight:700;font-size:.95rem}
+input,textarea{font:400 1rem/1.4 var(--text);padding:.75rem .85rem;border-radius:var(--r-s);border:1.5px solid #86A08F;background:#fff;color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.ask :focus-visible{outline-color:#fff}
+.err{color:#FFD4CD;font-size:.9rem;min-height:1.2em;margin:0}
+.done{background:#2E5B40;border-radius:var(--r-s);padding:1rem}
+@media (min-width:860px){.ask .wrap{grid-template-columns:1fr 1.1fr}}
+
+footer{padding:1.6rem 0 6rem;font-size:.85rem;color:var(--ink-soft)}
+@media (min-width:860px){footer{padding-bottom:2rem}}
+
+.thumb{position:fixed;left:0;right:0;bottom:0;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(250,250,247,.97);border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:.8rem;z-index:20;transition:transform .25s var(--ease),opacity .25s var(--ease)}
+.thumb span{font-size:.9rem;color:var(--ink-soft);line-height:1.2}
+.thumb .btn{white-space:nowrap;padding:.7rem 1.1rem}
+.thumb.away{transform:translateY(110%);opacity:0;visibility:hidden}
+@media (min-width:860px){.thumb{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<p class="note">A website idea made by Lampbound Studio for The Green Flower Farm. Not their official site.</p>
+<main id="main" tabindex="-1">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>The Green Flower Farm</h1>
+      <p class="lede">Tasmanian farm-fresh flowers, field grown and bunched in the Tamar Valley. For weddings, events, your home and gifts.</p>
+      <a class="btn" href="#ask">Ask about wedding flowers</a>
+    </div>
+    <figure>
+      <img src="img/stall-1600.jpg" srcset="img/stall-900.jpg 900w, img/stall-1600.jpg 1600w" sizes="(min-width:860px) 600px, 100vw" width="1600" height="1067" alt="The Green Flower Farm's market stall: black buckets of mixed bunches in red, pink, white and yellow on a green cloth, with the grower setting out a chalk price board." fetchpriority="high">
+      <figcaption>Their stall at Harvest Market Launceston. Photo: Harvest Market.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="bunch" aria-labelledby="bunch-h">
+  <div class="wrap">
+    <h2 id="bunch-h">From the field to the bucket</h2>
+    <p class="intro">In the farm&rsquo;s own words, one bunch at a time.</p>
+    <div class="stage">
+      <div class="figure">
+<svg class="bucket" viewBox="0 0 300 360" role="img" aria-label="A drawing of a black market bucket filling with a bunch of red, pink, white, yellow and blue flowers and green foliage." focusable="false">
+  <defs>
+    <g id="zin"><g transform="scale(1.35)"><circle r="17" fill="#C93A2A"/><circle r="11" fill="#DE5040"/><circle r="5" fill="#EDC13A"/></g></g>
+    <g id="dah"><g transform="scale(1.35)"><circle r="19" fill="#E0628F"/><circle r="13" fill="#E87EA4"/><circle r="7" fill="#F2A6C0"/></g></g>
+    <g id="cos" fill="#FFFFFF" stroke="#D9DCD6" stroke-width="1"><g transform="scale(1.35)"><ellipse ry="12" rx="5" transform="translate(0 -9)"/><ellipse ry="12" rx="5" transform="rotate(45) translate(0 -9)"/><ellipse ry="12" rx="5" transform="rotate(90) translate(0 -9)"/><ellipse ry="12" rx="5" transform="rotate(135) translate(0 -9)"/><ellipse ry="12" rx="5" transform="rotate(180) translate(0 -9)"/><ellipse ry="12" rx="5" transform="rotate(225) translate(0 -9)"/><ellipse ry="12" rx="5" transform="rotate(270) translate(0 -9)"/><ellipse ry="12" rx="5" transform="rotate(315) translate(0 -9)"/><circle r="4.5" fill="#EDC13A" stroke="none"/></g></g>
+    <g id="dsy" fill="#EDC13A"><g transform="scale(1.35)"><ellipse ry="10" rx="4" transform="translate(0 -8)"/><ellipse ry="10" rx="4" transform="rotate(60) translate(0 -8)"/><ellipse ry="10" rx="4" transform="rotate(120) translate(0 -8)"/><ellipse ry="10" rx="4" transform="rotate(180) translate(0 -8)"/><ellipse ry="10" rx="4" transform="rotate(240) translate(0 -8)"/><ellipse ry="10" rx="4" transform="rotate(300) translate(0 -8)"/><circle r="4" fill="#6B4A2A"/></g></g>
+  </defs>
+  <g class="stems s3" stroke="#3E7A52" stroke-width="3" fill="#5C9A6C">
+    <path d="M150 300 Q120 190 70 150" fill="none"/><ellipse cx="82" cy="160" rx="10" ry="5" transform="rotate(30 82 160)"/><ellipse cx="98" cy="176" rx="10" ry="5" transform="rotate(40 98 176)"/><ellipse cx="74" cy="146" rx="9" ry="4.5" transform="rotate(20 74 146)"/>
+    <path d="M150 300 Q190 200 236 156" fill="none"/><ellipse cx="226" cy="166" rx="10" ry="5" transform="rotate(-35 226 166)"/><ellipse cx="210" cy="182" rx="10" ry="5" transform="rotate(-45 210 182)"/><ellipse cx="236" cy="152" rx="9" ry="4.5" transform="rotate(-25 236 152)"/>
+    <path d="M150 300 Q146 160 126 70" fill="none"/><ellipse cx="132" cy="96" rx="9" ry="4.5" transform="rotate(70 132 96)"/><ellipse cx="128" cy="78" rx="8" ry="4" transform="rotate(75 128 78)"/>
+  </g>
+  <g class="stems s4">
+    <g stroke="#3E7A52" stroke-width="2.5" fill="none"><path d="M150 300 Q170 140 178 52"/><path d="M150 300 Q110 180 88 112"/><path d="M150 300 Q200 190 220 118"/></g>
+    <g fill="#5B78C2"><circle cx="178" cy="46" r="5"/><circle cx="177" cy="58" r="5.5"/><circle cx="178" cy="70" r="6"/><circle cx="177" cy="82" r="6"/></g>
+    <use href="#dsy" x="88" y="108"/><use href="#dsy" x="220" y="114"/>
+  </g>
+  <g class="stems s2">
+    <g stroke="#3E7A52" stroke-width="3" fill="none"><path d="M150 300 Q120 200 98 166"/><path d="M150 300 Q190 200 204 158"/><path d="M150 300 Q146 160 144 92"/><path d="M150 300 Q180 220 190 200"/></g>
+    <use href="#dah" x="98" y="164"/><use href="#dah" x="204" y="156"/><use href="#cos" x="144" y="90"/><use href="#cos" x="190" y="198"/>
+  </g>
+  <g class="stems s1">
+    <g stroke="#3E7A52" stroke-width="3" fill="none"><path d="M150 300 Q130 190 118 128"/><path d="M150 300 Q166 180 172 116"/><path d="M150 300 Q150 220 150 168"/></g>
+    <use href="#zin" x="118" y="126"/><use href="#zin" x="172" y="114"/><use href="#zin" x="150" y="166"/>
+  </g>
+  <path d="M78 226 H222 L208 348 H92 Z" fill="#232528"/>
+  <path d="M74 220 H226 V234 H74 Z" fill="#2A2D31"/>
+  <path d="M84 226 Q150 214 216 226" stroke="#3A3E43" stroke-width="3" fill="none"/>
+  <path d="M96 250 L104 338" stroke="#34373C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M40 350 H260" stroke="#2E5B40" stroke-width="8" stroke-linecap="round"/>
+</svg>
+      </div>
+      <ol class="steps">
+        <li class="step" data-s="1"><h3>Seasonally field grown</h3><p>Grown in the field, with whatever the season brings.</p></li>
+        <li class="step" data-s="2"><h3>Bunched in the Tamar Valley</h3><p>Bunched on the farm, in the Tamar Valley in northern Tasmania.</p></li>
+        <li class="step" data-s="3"><h3>Sustainable, organic principles</h3><p>&ldquo;Using love, sustainable, and organic principles,&rdquo; as the farm puts it.</p></li>
+        <li class="step" data-s="4"><h3>Home, events, weddings, gifts</h3><p>A full bucket, ready for the kitchen table or the aisle.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="wed" aria-labelledby="wed-h">
+  <div class="wrap">
+    <div>
+      <h2 id="wed-h">Wedding flowers from the field</h2>
+      <p>Seasonal, Tasmanian, grown in the Tamar Valley. What ends up in your bouquets depends on what the field is doing around your date, so start there.</p>
+      <a class="btn" href="#ask">Start with your date</a>
+    </div>
+    <ol>
+      <li>Send your date, your venue and your colours.</li>
+      <li>The farm replies by message.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="market" aria-labelledby="market-h">
+  <div class="wrap">
+    <div>
+      <h2 id="market-h">See the flowers first</h2>
+      <p>The farm has a stall at Harvest Market Launceston. Come and see what&rsquo;s in the buckets on a Saturday.</p>
+    </div>
+    <div class="board">
+      <b>Harvest Market</b>
+      <p>Saturdays, 8:30am to 12:30pm, in season.</p>
+      <p>71 Cimitiere Street, Launceston TAS 7250. <a href="https://www.google.com/maps/search/?api=1&amp;query=Harvest%20Market%2071%20Cimitiere%20Street%20Launceston" rel="noopener">Open in Google Maps</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="ask" id="ask" aria-labelledby="ask-h">
+  <div class="wrap">
+    <div>
+      <h2 id="ask-h">Ask about wedding flowers</h2>
+      <p>On this preview the form sends nothing; message the farm on Instagram instead.</p>
+      <p>Instagram <a href="https://www.instagram.com/thegreenflowerfarm" rel="noopener">@thegreenflowerfarm</a></p>
+    </div>
+    <form id="f" novalidate>
+      <label>Your names<input name="names" autocomplete="name" required aria-describedby="e-names"></label>
+      <span class="err" id="e-names" aria-live="polite"></span>
+      <label>Email<input name="email" type="email" autocomplete="email" required aria-describedby="e-email"></label>
+      <span class="err" id="e-email" aria-live="polite"></span>
+      <label>Wedding date<input name="date"></label>
+      <label>Venue or town<input name="where"></label>
+      <label>Your colours<input name="colours"></label>
+      <label>Anything else<textarea name="msg"></textarea></label>
+      <button class="btn" type="submit">Send to the farm</button>
+      <p class="err" id="sent" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">A preview made by Lampbound Studio for The Green Flower Farm. Not affiliated, not live. Words from the farm&rsquo;s Harvest Market listing; stall photo from Harvest Market Launceston; the bucket is drawn for this page.</div></footer>
+
+<div class="thumb away" id="thumb"><span>The Green Flower Farm</span><a class="btn" href="#ask">Ask about flowers</a></div>
+
+<script>
+(function(){
+  var d=document.documentElement; d.className+=' js';
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var land=window.matchMedia('(orientation: landscape) and (max-height: 520px)');
+  var svg=document.querySelector('.bucket'), steps=[].slice.call(document.querySelectorAll('.step')), fig=document.querySelector('.figure');
+  var thumb=document.getElementById('thumb'), ask=document.getElementById('ask'), stage=document.querySelector('.stage'), heroBtn=document.querySelector('.hero .btn');
+  function still(){return reduce.matches||land.matches}
+  var ticking=false;
+  function frame(){
+    ticking=false;
+    var vh=window.innerHeight, n=0;
+    if(still()){n=4;steps.forEach(function(s){s.classList.add('on')});}
+    else{
+      var wide=window.matchMedia('(min-width: 860px)').matches, edge=wide?vh*0.6:fig.getBoundingClientRect().bottom;
+      steps.forEach(function(s){
+        var r=s.getBoundingClientRect(), lit=r.top<edge+8 && r.top<vh*0.9;
+        if(lit) n=Math.max(n,+s.dataset.s);
+        s.classList.toggle('on',lit && r.bottom>edge);
+      });
+      if(steps[steps.length-1].getBoundingClientRect().bottom<=edge){n=4;steps[steps.length-1].classList.add('on');}
+    }
+    for(var k=1;k<=4;k++) svg.classList.toggle('a'+k,n>=k);
+    var sr=stage.getBoundingClientRect(), ar=ask.getBoundingClientRect();
+    thumb.classList.toggle('away',heroBtn.getBoundingClientRect().bottom>0||(sr.top<vh*0.5&&sr.bottom>vh*0.4)||ar.top<vh);
+  }
+  function req(){if(!ticking){ticking=true;requestAnimationFrame(frame)}}
+  window.addEventListener('scroll',req,{passive:true});
+  window.addEventListener('resize',req);
+  if(reduce.addEventListener){reduce.addEventListener('change',req);land.addEventListener('change',req);}
+  frame();
+
+  var f=document.getElementById('f');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=true, n=f.names, m=f.email;
+    document.getElementById('e-names').textContent=n.value.trim()?'':'Please add your names.';
+    n.setAttribute('aria-invalid',n.value.trim()?'false':'true'); if(!n.value.trim()) ok=false;
+    var good=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim());
+    document.getElementById('e-email').textContent=good?'':'Please check the email address.';
+    m.setAttribute('aria-invalid',good?'false':'true'); if(!good) ok=false;
+    var s=document.getElementById('sent');
+    if(ok){s.textContent='This is a preview, so nothing was sent. To reach the farm now, message @thegreenflowerfarm on Instagram.';s.className='done'}
+    else{s.textContent='';s.className='err'; (n.value.trim()?m:n).focus();}
+  });
+})();
+</script>
+</body>
+</html>
