@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rayburn Farm | Working farm and wedding venue, Sorell, Tasmania</title>
+<meta name="description" content="Rayburn Farm, Sorell: a working farm on the Arthur Highway run by Hayley and Brad, with ceremonies on the hill and receptions in the old timber barn. A preview by Lampbound Studio.">
+<meta property="og:title" content="Rayburn Farm, Sorell">
+<meta property="og:description" content="Ceremony on the hill, reception in the old timber barn. A preview by Lampbound Studio.">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/rayburnfarm/img/og.jpg">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/rayburnfarm/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 14 L16 5 L28 14 V28 H4 Z' fill='%235E4636'/%3E%3Cpath d='M2 15 L16 4 L30 15' stroke='%238C969B' stroke-width='3' fill='none'/%3E%3Crect x='12' y='18' width='8' height='10' fill='%23A9461F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@700&family=Public+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Rayburn Farm: drawn from the place as written about it. Barn timber, iron roof, paddock gold,
+   the water at Iron Creek Bay, and machinery rust as the one action colour.
+   Zilla Slab reads like the cast name plates on old farm machinery; Public Sans stays out of the way. */
+:root{
+  --ground:#E7ECEE;
+  --ink:#1D2226;
+  --ink-soft:#434B51;
+  --timber:#5E4636;
+  --timber-dk:#3F2F25;
+  --iron:#8C969B;
+  --paddock:#B7A25A;
+  --water:#4F7083;
+  --rust:#A9461F;
+  --rust-dk:#86361A;
+  --line:#C3CBCF;
+  --r-s:4px; --r-m:10px;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --display:"Zilla Slab",Georgia,serif;
+  --text:"Public Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.0625rem/1.6 var(--text);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--rust-dk)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:30}
+.skip:focus{left:.5rem;top:.5rem}
+.note{background:var(--ink);color:#E4E8EA;font-size:.8125rem;line-height:1.4;padding:.55rem 1.1rem;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1;margin:0;text-wrap:balance}
+p{margin:0 0 1rem;max-width:62ch;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7rem 1.4rem;border-radius:var(--r-s);background:var(--rust);color:#fff;text-decoration:none;border:0;font:700 1rem/1.2 var(--text);cursor:pointer}
+.btn:hover{background:var(--rust-dk)}
+
+/* Hero: a machinery name plate with who, what, where and the button */
+.hero{padding:1.6rem 0 2.4rem}
+.plate{background:var(--timber);color:#F3EEE8;border-radius:var(--r-m);padding:1.3rem 1.2rem 1.5rem;position:relative;max-width:44rem;box-shadow:0 2px 0 var(--timber-dk)}
+.plate::before,.plate::after{content:"";position:absolute;top:12px;width:10px;height:10px;border-radius:50%;background:var(--iron);box-shadow:inset -2px -2px 0 rgba(0,0,0,.25)}
+.plate::before{left:12px}.plate::after{right:12px}
+.plate .where{font-weight:700;letter-spacing:.02em;color:#E5D9A8;margin:0 0 .5rem;font-size:.95rem}
+.hero h1{font-size:clamp(3.4rem,17vw,7.4rem);letter-spacing:-.01em;color:#fff}
+.hero .lede{font-size:1.18rem;margin:1rem 0 1.3rem;color:#F3EEE8}
+.hero .by{margin:0 0 1.2rem;color:#E6DCD2}
+.facts{display:grid;gap:.4rem;margin:1.4rem 0 0;padding:0;list-style:none;font-size:1rem;color:var(--ink-soft)}
+.facts b{color:var(--ink)}
+@media (min-width:860px){
+  .hero{padding:3rem 0 3.6rem}
+  .hero .wrap{display:grid;grid-template-columns:1.4fr .6fr;gap:3rem;align-items:end}
+  .plate{padding:2rem 2.2rem 2.2rem}
+}
+
+/* Signature moment: the day at Rayburn, played on one drawing of the farm */
+.day{background:#DDE4E7;padding:2.8rem 0 1rem}
+.day h2{font-size:clamp(2.4rem,10vw,4.2rem);max-width:14ch}
+.day .intro{color:var(--ink-soft);margin-top:.8rem}
+.stage{display:grid;margin-top:1rem}
+.figure{position:sticky;top:0;height:40vh;display:flex;justify-content:center;align-items:flex-start;padding-top:.5rem;z-index:3;background:#DDE4E7}
+.scene{height:100%;width:auto;max-width:100%;overflow:visible}
+.steps{list-style:none;margin:0;padding:0 0 10vh;position:relative;z-index:2}
+.step{min-height:30vh;padding:1.2rem 0 0}
+.step h3{font-size:2rem;color:var(--timber-dk)}
+.step p{color:var(--ink-soft);margin:.4rem 0 0}
+.js .step{opacity:.3;transition:opacity .3s var(--ease)}
+.js .step.on{opacity:1}
+/* scene states: with script the drawing starts empty and fills step by step; without it, it shows the end */
+.ring,.dot,.inside,.tables{transition:opacity .6s var(--ease),transform .7s var(--ease)}
+.door{transform-box:fill-box;transition:transform .9s var(--ease)}
+.door-l{transform-origin:left center}.door-r{transform-origin:right center}
+.door-l,.door-r{transform:scaleX(.14)}
+.js .scene .ring,.js .scene .dot,.js .scene .inside{opacity:0}
+.js .scene .tables{opacity:0;transform:translateY(8px)}
+.js .scene .door-l,.js .scene .door-r{transform:none}
+.js .scene.a1 .ring{opacity:1}
+.js .scene.a2 .dot{opacity:1}
+.js .scene.a3 .inside{opacity:1}
+.js .scene.a3 .door-l,.js .scene.a3 .door-r{transform:scaleX(.14)}
+.js .scene.a4 .tables{opacity:1;transform:none}
+.dot:nth-child(2){transition-delay:.06s}.dot:nth-child(3){transition-delay:.12s}.dot:nth-child(4){transition-delay:.18s}
+.dot:nth-child(5){transition-delay:.24s}.dot:nth-child(6){transition-delay:.3s}.dot:nth-child(7){transition-delay:.36s}.dot:nth-child(8){transition-delay:.42s}
+@media (min-width:860px){
+  .stage{grid-template-columns:1.1fr .9fr;align-items:start;gap:2rem}
+  .figure{height:70vh;top:15vh;padding-top:0;align-items:center}
+  .scene{height:auto;width:100%}
+  .steps{padding:18vh 0 30vh}
+  .step{min-height:50vh}
+}
+@media (orientation:landscape) and (max-height:520px){
+  .figure{position:relative;height:auto}
+  .scene{height:240px;width:auto}
+  .step{min-height:0;padding-bottom:1.4rem}
+  .js .step{opacity:1}
+}
+@media (prefers-reduced-motion:reduce){
+  .js .step{opacity:1;transition:none}
+  .figure{position:relative;height:auto}
+  .scene{height:auto;width:100%}
+  .step{min-height:0;padding-bottom:1.4rem}
+  .ring,.dot,.inside,.tables,.door{transition:none}
+}
+
+/* What the farm gives you, what you bring */
+.diy{padding:3rem 0}
+.diy h2{font-size:clamp(2.4rem,10vw,4rem);max-width:16ch}
+.diy .cols{display:grid;gap:1.6rem;margin-top:1.6rem}
+.diy h3{font-size:1.5rem;margin-bottom:.6rem}
+.diy ul{margin:0;padding:0;list-style:none;display:grid;gap:.5rem}
+.diy li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.diy .bring li{color:var(--rust-dk);font-weight:700}
+.quote{margin:2.4rem 0 0;max-width:40rem}
+.quote p{font-family:var(--display);font-size:clamp(1.6rem,6vw,2.3rem);line-height:1.15;margin:0 0 .5rem;max-width:none}
+.quote cite{font-style:normal;color:var(--ink-soft);font-size:.95rem}
+@media (min-width:860px){.diy .cols{grid-template-columns:1fr 1fr;gap:3rem}}
+
+/* Getting there */
+.road{background:var(--water);color:#EEF3F5;padding:3rem 0}
+.road h2{font-size:clamp(2.4rem,10vw,4rem);color:#fff}
+.road .wrap{display:grid;gap:1.6rem}
+.road dl{margin:0;display:grid;gap:1rem}
+.road dt{font-family:var(--display);font-size:1.5rem;color:#fff}
+.road dd{margin:.15rem 0 0;color:#D7E2E8}
+.road .addr{font-size:1.15rem}
+.road a{color:#fff}
+.photos{border:2px dashed #8FA9B7;border-radius:var(--r-m);padding:1.2rem;color:#D7E2E8;font-size:.95rem}
+@media (min-width:860px){.road .wrap{grid-template-columns:1fr 1fr;gap:3rem}}
+
+/* Enquiry */
+.ask{background:var(--timber-dk);color:#F1ECE6;padding:3rem 0 3.5rem}
+.ask .wrap{display:grid;gap:2rem}
+.ask h2{font-size:clamp(2.4rem,10vw,4rem);color:#fff}
+.ask p{color:#E0D6CC}
+.ask a{color:#fff}
+form{display:grid;gap:1rem;max-width:34rem}
+label{display:grid;gap:.35rem;font-weight:700;font-size:.95rem}
+input,textarea{font:400 1rem/1.4 var(--text);padding:.75rem .85rem;border-radius:var(--r-s);border:1.5px solid #A8968A;background:#fff;color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.ask :focus-visible{outline-color:#fff}
+.err{color:#FFD3C4;font-size:.9rem;min-height:1.2em;margin:0}
+.done{background:#57402F;border-radius:var(--r-s);padding:1rem}
+@media (min-width:860px){.ask .wrap{grid-template-columns:1fr 1.1fr}}
+
+footer{padding:1.6rem 0 6rem;font-size:.85rem;color:var(--ink-soft)}
+@media (min-width:860px){footer{padding-bottom:2rem}}
+
+.thumb{position:fixed;left:0;right:0;bottom:0;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(231,236,238,.97);border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:.8rem;z-index:20;transition:transform .25s var(--ease),opacity .25s var(--ease)}
+.thumb span{font-size:.9rem;color:var(--ink-soft);line-height:1.2}
+.thumb .btn{white-space:nowrap;padding:.7rem 1.1rem}
+.thumb.away{transform:translateY(110%);opacity:0;visibility:hidden}
+@media (min-width:860px){.thumb{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<p class="note">A website idea made by Lampbound Studio for Rayburn Farm. Not their official site.</p>
+<main id="main" tabindex="-1">
+<section class="hero">
+  <div class="wrap">
+    <div class="plate">
+      <p class="where">491 Arthur Highway, Sorell, Tasmania</p>
+      <h1>Rayburn Farm</h1>
+      <p class="lede">A working farm that hosts a few weddings each season. Ceremony on the hill, reception in the old timber barn.</p>
+      <p class="by">Run by Hayley and Brad.</p>
+      <a class="btn" href="#ask">Ask Hayley and Brad about a date</a>
+    </div>
+    <ul class="facts">
+      <li><b>Farmland since around 1896.</b> Gravel roads, open paddocks, timber buildings.</li>
+      <li><b>About 25 to 30 minutes from Hobart.</b></li>
+      <li><b>Across the road from Iron Creek Bay.</b></li>
+    </ul>
+  </div>
+</section>
+
+<section class="day" aria-labelledby="day-h">
+  <div class="wrap">
+    <h2 id="day-h">How a day here usually goes</h2>
+    <p class="intro">Up the hill for the vows, then down to the barn.</p>
+    <div class="stage">
+      <div class="figure">
+<svg class="scene" viewBox="0 0 400 290" role="img" aria-label="A drawing of Rayburn Farm: a hill above the water, a path down to a timber barn full of old machinery, tables set out in front." focusable="false">
+  <path d="M0 64 Q60 50 120 60 T250 56 T400 62 V96 H0 Z" fill="#9FB1BA"/>
+  <rect x="0" y="80" width="400" height="34" fill="#4F7083"/>
+  <path d="M0 98 H400" stroke="#6F8E9E" stroke-width="2" stroke-dasharray="14 18"/>
+  <path d="M0 214 Q40 150 112 104 Q160 120 250 200 L250 290 H0 Z" fill="#B7A25A"/>
+  <path d="M0 236 Q90 200 180 214 T400 222 V290 H0 Z" fill="#9C8B4B"/>
+  <path d="M20 232 Q60 214 100 222 M150 236 Q200 222 240 232" stroke="#8A7A40" stroke-width="2" fill="none"/>
+  <g class="spot">
+    <circle class="ring" cx="112" cy="98" r="17" fill="none" stroke="#A9461F" stroke-width="3"/>
+    <path d="M103 104 V88 M121 104 V88 M100 89 H124" stroke="#3F2F25" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g>
+    <circle class="dot" cx="128" cy="116" r="3" fill="#3F2F25"/>
+    <circle class="dot" cx="146" cy="130" r="3" fill="#3F2F25"/>
+    <circle class="dot" cx="164" cy="146" r="3" fill="#3F2F25"/>
+    <circle class="dot" cx="182" cy="162" r="3" fill="#3F2F25"/>
+    <circle class="dot" cx="202" cy="178" r="3" fill="#3F2F25"/>
+    <circle class="dot" cx="224" cy="194" r="3" fill="#3F2F25"/>
+    <circle class="dot" cx="248" cy="208" r="3" fill="#3F2F25"/>
+    <circle class="dot" cx="272" cy="222" r="3" fill="#3F2F25"/>
+  </g>
+  <path d="M236 150 L306 108 L376 150 Z" fill="#8C969B"/>
+  <path d="M248 143 L306 116 M262 147 L306 124 M364 143 L306 116 M350 147 L306 124" stroke="#76808A" stroke-width="2"/>
+  <rect x="244" y="148" width="124" height="96" fill="#5E4636"/>
+  <path d="M256 150 V244 M268 150 V244 M280 150 V244 M332 150 V244 M344 150 V244 M356 150 V244" stroke="#4E3A2D" stroke-width="2"/>
+  <path d="M230 152 L306 104 L382 152" stroke="#76808A" stroke-width="6" fill="none" stroke-linejoin="round"/>
+  <rect x="284" y="176" width="44" height="68" fill="#241B16"/>
+  <g class="inside">
+    <circle cx="298" cy="228" r="12" fill="none" stroke="#C9B27A" stroke-width="2.5"/>
+    <path d="M298 216 V240 M286 228 H310 M290 220 L306 236 M306 220 L290 236" stroke="#C9B27A" stroke-width="1.5"/>
+    <path d="M312 238 V214 H322 L325 204 H316" stroke="#C9B27A" stroke-width="2.5" fill="none"/>
+    <circle cx="320" cy="238" r="5" fill="none" stroke="#C9B27A" stroke-width="2.5"/>
+    <rect x="288" y="182" width="9" height="18" rx="1.5" fill="#E7ECEE"/>
+  </g>
+  <g class="door door-l"><rect x="284" y="176" width="22" height="68" fill="#6E5341"/><path d="M286 178 L304 242 M304 178 L286 242" stroke="#4E3A2D" stroke-width="2"/></g>
+  <g class="door door-r"><rect x="306" y="176" width="22" height="68" fill="#6E5341"/><path d="M308 178 L326 242 M326 178 L308 242" stroke="#4E3A2D" stroke-width="2"/></g>
+  <g class="tables">
+    <rect x="232" y="256" width="62" height="5" fill="#3F2F25"/>
+    <path d="M236 261 V272 M290 261 V272" stroke="#3F2F25" stroke-width="2.5"/>
+    <rect x="318" y="256" width="62" height="5" fill="#3F2F25"/>
+    <path d="M322 261 V272 M376 261 V272" stroke="#3F2F25" stroke-width="2.5"/>
+    <path d="M240 266 H250 V276 M258 266 H268 V276 M276 266 H286 V276 M326 266 H336 V276 M344 266 H354 V276 M362 266 H372 V276" stroke="#5E4636" stroke-width="2.5" fill="none"/>
+  </g>
+</svg>
+      </div>
+      <ol class="steps">
+        <li class="step" data-s="1"><h3>Vows on the hill</h3><p>Ceremonies usually happen on the hill above the farm, looking out across the water and the paddocks.</p></li>
+        <li class="step" data-s="2"><h3>Down through the paddock</h3><p>After the vows the day moves down to the farm. There are plenty of other ceremony spots too, if the hill isn&rsquo;t yours.</p></li>
+        <li class="step" data-s="3"><h3>Into the old timber barn</h3><p>The reception moves into the barn, which doubles as a working museum of antique farm machinery and carts.</p></li>
+        <li class="step" data-s="4"><h3>Yours to fill</h3><p>Tables, chairs and a fridge are there. The caterer, the styling and the rest are your call.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="diy" aria-labelledby="diy-h">
+  <div class="wrap">
+    <h2 id="diy-h">A do-it-yourself farm wedding</h2>
+    <div class="cols">
+      <div>
+        <h3>On the farm</h3>
+        <ul>
+          <li>The hill, with views over the water and farm</li>
+          <li>The old timber barn and its machinery collection</li>
+          <li>Tables and chairs</li>
+          <li>A fridge</li>
+        </ul>
+      </div>
+      <div class="bring">
+        <h3>You bring</h3>
+        <ul>
+          <li>Your caterer</li>
+          <li>Your styling</li>
+          <li>Everything else for the day</li>
+        </ul>
+      </div>
+    </div>
+    <blockquote class="quote">
+      <p>&ldquo;The rustic barn is a blank canvas to make your own.&rdquo;</p>
+      <cite>Sue Lush Saunders, Hobart celebrant, in her list of recommended Tasmanian vendors, updated May 2026</cite>
+    </blockquote>
+  </div>
+</section>
+
+<section class="road" aria-labelledby="road-h">
+  <div class="wrap">
+    <div>
+      <h2 id="road-h">Finding the farm</h2>
+      <p class="addr">491 Arthur Highway, Sorell TAS 7172. Just east of Sorell, next door to Nonesuch Distillery. <a href="https://www.google.com/maps/search/?api=1&amp;query=Rayburn%20Farm%20491%20Arthur%20Hwy%2C%20Sorell%20TAS%207172" rel="noopener">Open in Google Maps</a></p>
+      <dl>
+        <div><dt>Hobart</dt><dd>About 25 to 30 minutes by car.</dd></div>
+        <div><dt>Hobart Airport</dt><dd>A short drive away.</dd></div>
+        <div><dt>Seven Mile Beach and the Tasman Peninsula</dt><dd>Both close, for the days either side.</dd></div>
+      </dl>
+    </div>
+    <p class="photos">Photos of the hill, the barn and past weddings at Rayburn would sit here. This preview was drawn without them.</p>
+  </div>
+</section>
+
+<section class="ask" id="ask" aria-labelledby="ask-h">
+  <div class="wrap">
+    <div>
+      <h2 id="ask-h">Ask about a date</h2>
+      <p>Rayburn hosts a limited number of weddings each season, so start with your date or season and roughly how many guests. On this preview the form sends nothing; message the farm on Instagram instead.</p>
+      <p>Instagram <a href="https://www.instagram.com/rayburn_farm/" rel="noopener">@rayburn_farm</a></p>
+    </div>
+    <form id="f" novalidate>
+      <label>Your names<input name="names" autocomplete="name" required aria-describedby="e-names"></label>
+      <span class="err" id="e-names" aria-live="polite"></span>
+      <label>Email<input name="email" type="email" autocomplete="email" required aria-describedby="e-email"></label>
+      <span class="err" id="e-email" aria-live="polite"></span>
+      <label>Date or season you have in mind<input name="date"></label>
+      <label>Roughly how many guests<input name="guests" inputmode="numeric"></label>
+      <label>Anything else<textarea name="msg"></textarea></label>
+      <button class="btn" type="submit">Send to Rayburn Farm</button>
+      <p class="err" id="sent" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">A preview made by Lampbound Studio for Rayburn Farm. Not affiliated, not live. Details from public venue listings (Bride&rsquo;s Day Films, Sue Lush Saunders); the farm is drawn for this page.</div></footer>
+
+<div class="thumb away" id="thumb"><span>Rayburn Farm, Sorell</span><a class="btn" href="#ask">Ask about a date</a></div>
+
+<script>
+(function(){
+  var d=document.documentElement; d.className+=' js';
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var land=window.matchMedia('(orientation: landscape) and (max-height: 520px)');
+  var svg=document.querySelector('.scene'), steps=[].slice.call(document.querySelectorAll('.step')), fig=document.querySelector('.figure');
+  var thumb=document.getElementById('thumb'), ask=document.getElementById('ask'), stage=document.querySelector('.stage'), heroBtn=document.querySelector('.hero .btn');
+  function still(){return reduce.matches||land.matches}
+  var ticking=false;
+  function frame(){
+    ticking=false;
+    var vh=window.innerHeight, n=0;
+    if(still()){n=4;steps.forEach(function(s){s.classList.add('on')});}
+    else{
+      var wide=window.matchMedia('(min-width: 860px)').matches, edge=wide?vh*0.6:fig.getBoundingClientRect().bottom;
+      steps.forEach(function(s){
+        var r=s.getBoundingClientRect(), lit=r.top<edge+8 && r.top<vh*0.9;
+        if(lit) n=Math.max(n,+s.dataset.s);
+        s.classList.toggle('on',lit && r.bottom>edge);
+      });
+      if(steps[steps.length-1].getBoundingClientRect().bottom<=edge){n=4;steps[steps.length-1].classList.add('on');}
+    }
+    for(var k=1;k<=4;k++) svg.classList.toggle('a'+k,n>=k);
+    var sr=stage.getBoundingClientRect(), ar=ask.getBoundingClientRect();
+    thumb.classList.toggle('away',heroBtn.getBoundingClientRect().bottom>0||(sr.top<vh*0.5&&sr.bottom>vh*0.4)||ar.top<vh);
+  }
+  function req(){if(!ticking){ticking=true;requestAnimationFrame(frame)}}
+  window.addEventListener('scroll',req,{passive:true});
+  window.addEventListener('resize',req);
+  if(reduce.addEventListener){reduce.addEventListener('change',req);land.addEventListener('change',req);}
+  frame();
+
+  var f=document.getElementById('f');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=true, n=f.names, m=f.email;
+    document.getElementById('e-names').textContent=n.value.trim()?'':'Please add your names.';
+    n.setAttribute('aria-invalid',n.value.trim()?'false':'true'); if(!n.value.trim()) ok=false;
+    var good=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim());
+    document.getElementById('e-email').textContent=good?'':'Please check the email address.';
+    m.setAttribute('aria-invalid',good?'false':'true'); if(!good) ok=false;
+    var s=document.getElementById('sent');
+    if(ok){s.textContent='This is a preview, so nothing was sent. To reach the farm now, message @rayburn_farm on Instagram.';s.className='done'}
+    else{s.textContent='';s.className='err'; (n.value.trim()?m:n).focus();}
+  });
+})();
+</script>
+</body>
+</html>
