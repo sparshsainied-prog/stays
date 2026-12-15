@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Homeostasis Retreats, two clay rendered retreats on Tamborine Mountain</title>
+<meta name="description" content="Gareth and Amanda's Wellness Cabin and Main Haus above the rainforest on Tamborine Mountain, each with a clay rendered bathhouse, a fire pit, chooks and bees.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Homeostasis Retreats, Tamborine Mountain">
+<meta property="og:description" content="The Wellness Cabin and the Main Haus, above the rainforest on Tamborine Mountain.">
+<meta property="og:url" content="https://lampbound-previews.pages.dev/homeostasis/">
+<meta property="og:image" content="https://lampbound-previews.pages.dev/homeostasis/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
+<style>
+/* Palette taken from their own photos: black corrugated cladding, the charcoal clay render,
+   hoop pine ply, the rust linen towels and the fern green outside the louvres. */
+:root{--clad:#1c1f1d;--clay:#55534e;--clay-lt:#8a8780;--ash:#e9e7e1;--ply:#d2a872;--rust:#8f4424;--rust-dk:#74361c;--fern:#3f5a32;--ink:#1c1f1d;--soft:#4b4a46;
+--head:"Bricolage Grotesque","Avenir Next",sans-serif;--text:"Atkinson Hyperlegible","Helvetica Neue",Arial,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ash);color:var(--ink);font:400 1.0625rem/1.6 var(--text);padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+img{display:block;max-width:100%;height:auto}
+h1,h2{font-family:var(--head);font-weight:600;line-height:.98;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(2.1rem,9vw,4rem);margin-bottom:.9rem}
+h3{font-family:var(--head);font-size:1.5rem;font-weight:600;line-height:1.15;margin:0 0 .4rem}
+p{margin:0 0 1em;max-width:60ch;text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid #1b5fc4;outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.strip{background:#000;color:#fff;font-size:.875rem;line-height:1.35;padding:.6rem 1.25rem;text-align:center;margin:0;max-width:none}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.7rem 1.4rem;border-radius:2px;font:700 1rem/1 var(--text);text-decoration:none;background:var(--rust);color:#fff}
+.btn:hover{background:var(--rust-dk)}
+.sec{padding:clamp(3.5rem,10vw,7rem) 0}
+
+/* first screen: what, who, where, and the button */
+.hero{background:var(--clad);color:#f1eee8}
+.hero img{width:100%;height:40svh;min-height:260px;object-fit:cover;object-position:38% 60%}
+.hero .wrap{padding:1.3rem 0 2.2rem}
+.hero h1{font-size:clamp(2.9rem,14vw,6.4rem);text-transform:lowercase;color:#f1eee8}
+.hero .where{font-family:var(--head);font-size:1.15rem;color:var(--ply);margin:.5rem 0 1rem}
+.hero p.lede{color:#d8d4cc;font-size:1.1rem}
+.hero .btn{margin-top:.4rem}
+
+/* the two retreats */
+.stays{background:var(--ash)}
+.stays .intro{margin-bottom:2.2rem}
+.stay{display:grid;gap:1.1rem;margin-bottom:3rem}
+.stay img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.stay .sleeps{font-family:var(--head);font-weight:600;color:var(--rust);margin:0 0 .4rem}
+.both{border-top:2px solid var(--clad);padding-top:1rem;font-weight:700;max-width:52ch}
+
+/* signature moment: the bathhouse louvres turn open as you scroll */
+.bath{position:relative;background:var(--clay);color:#fff}
+.bath .stage{position:relative;height:100svh;overflow:hidden}
+.bath .stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.louvres{position:absolute;inset:0;display:none;flex-direction:column;pointer-events:none}
+.louvres i{flex:1;background:linear-gradient(#4a4844,#3a3935 70%,#2e2d2a);border-top:1px solid #6b6862;transform-origin:50% 0;will-change:transform}
+.bath .say{position:absolute;left:0;right:0;bottom:0;padding:1.4rem 1.25rem calc(1.6rem + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(20,20,18,.78) 45%)}
+.bath .say p{font-family:var(--head);font-size:clamp(2rem,9vw,3.6rem);line-height:1;font-weight:600;margin:0;max-width:none}
+.bath-text{background:var(--clay);color:#f1eee8}
+.bath-text .wrap{display:grid;gap:1.5rem;padding:2.6rem 0 3.2rem}
+.bath-text img{width:100%;aspect-ratio:3/2;object-fit:cover}
+/* motion on: the section is one screen taller than its stage, so the hold is one screen */
+.js:not(.rm) .bath{height:200svh}
+.js:not(.rm) .bath .stage{position:sticky;top:0}
+.js:not(.rm) .louvres{display:flex}
+.js:not(.rm) .bath .say{opacity:0}
+.js:not(.rm) .bath.released{height:auto}
+.js:not(.rm) .bath.released .stage{position:relative}
+.js:not(.rm) .bath.released .louvres{display:none}
+.js:not(.rm) .bath.released .say{opacity:1}
+
+/* menu, evenings */
+.menu{background:var(--ash)}
+.menu .grid{display:grid;gap:1.6rem}
+.menu img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.evening{background:var(--clad);color:#e7e3dc}
+.evening .pair{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:1.8rem 0}
+.evening .pair img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.evening .pair img:first-child{grid-row:span 1}
+.facts{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.5rem;max-width:52ch}
+.facts li{padding-left:1.1rem;position:relative}
+.facts li::before{content:"";position:absolute;left:0;top:.62em;width:.45rem;height:.45rem;background:var(--ply)}
+
+/* distances */
+.near{background:var(--ash)}
+.near table{border-collapse:collapse;width:100%;max-width:520px;margin:1.4rem 0;font-variant-numeric:tabular-nums}
+.near td{padding:.7rem 0;border-bottom:1px solid #c9c5bc}
+.near td:last-child{text-align:right;font-family:var(--head);font-weight:600}
+
+/* how to book */
+.book{background:var(--rust);color:#fff}
+.book .btn{background:#fff;color:var(--rust-dk)}
+.book .btn:hover{background:var(--ash)}
+.book .mail{font-weight:700;word-break:break-word}
+
+footer{background:#000;color:#cfcbc4;padding:2rem 0 2.4rem;font-size:.95rem}footer p{margin:0 0 .6rem;max-width:75ch}
+
+.thumb{position:fixed;inset:auto 0 0;display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--clad);z-index:5;transition:opacity .2s}
+.thumb a{flex:1;min-height:48px;display:grid;place-items:center;text-decoration:none;font:700 1rem/1 var(--text);border-radius:2px}
+.thumb .main{background:var(--rust);color:#fff}
+.thumb .alt{flex:0 0 auto;padding:0 1.1rem;color:#f1eee8;border:1px solid #5d5b55}
+.thumb.away{opacity:0;pointer-events:none}
+
+@media (min-width:900px){
+  body{padding-bottom:0}
+  .thumb{display:none}
+  .hero{display:grid;grid-template-columns:1.35fr 1fr;align-items:end}
+  .hero img{height:min(88svh,760px)}
+  .hero .wrap{width:auto;padding:3rem 3rem 3.4rem}
+  .stay{grid-template-columns:1.2fr 1fr;align-items:center;gap:3rem}
+  .stay:nth-of-type(2) img{order:2}
+  .bath-text .wrap{grid-template-columns:1fr 1.1fr;align-items:center;gap:3.5rem}
+  .menu .grid{grid-template-columns:1fr 1fr;align-items:center;gap:3.5rem}
+  .evening .pair{grid-template-columns:1.3fr 1fr;max-width:900px}
+  .bath .say{padding:2.4rem 3rem 3rem}
+}
+/* landscape phone: keep the hold, but give the words room */
+@media (max-height:500px) and (orientation:landscape){
+  .bath .say p{font-size:1.8rem}
+  .hero img{height:70svh}
+}
+</style>
+</head>
+<body>
+<p class="strip">A homepage idea made by Sparsh Saini (Lampbound Studio) for Homeostasis Retreats. Not their official site.</p>
+
+<header class="hero">
+  <img src="img/cabin-dusk-800.jpg" srcset="img/cabin-dusk-800.jpg 800w, img/cabin-dusk-1400.jpg 1400w" sizes="(min-width:900px) 58vw, 100vw" width="1400" height="933" alt="The Wellness Cabin at dusk, black cladding and warm lit windows, with the outdoor table on the deck" fetchpriority="high">
+  <div class="wrap">
+    <h1>homeostasis retreats</h1>
+    <p class="where">Tamborine Mountain, Scenic Rim, Queensland</p>
+    <p class="lede">Gareth and Amanda's two newly built retreats look over the rainforest. Each has clay rendered walls, a bathhouse and a fire pit, with chooks and bees in the garden.</p>
+    <a class="btn" href="mailto:hello@homeostasisretreats.com.au?subject=Dates%20at%20Homeostasis%20Retreats">Ask about dates</a>
+  </div>
+</header>
+
+<main>
+<section class="sec stays" id="retreats" aria-labelledby="retreats-h">
+  <div class="wrap">
+    <div class="intro">
+      <h2 id="retreats-h">the two retreats</h2>
+      <p>Book one, or take both for a family or a gathering.</p>
+    </div>
+    <article class="stay">
+      <img src="img/cabin-firepit.jpg" width="1100" height="1550" loading="lazy" alt="Two guests wrapped in blankets on the Wellness Cabin deck, a fire burning in the stone pit">
+      <div>
+        <h3>Wellness Cabin</h3>
+        <p class="sleeps">Sleeps 2 adults, plus 2 young children</p>
+        <p>Your own bathhouse in clay rendered walls, a fireplace inside and a fire pit out the front, organic hemp and linen on the bed, and a micro organic garden with chooks. Made for couples, small families and wellness retreats, and accessible friendly.</p>
+      </div>
+    </article>
+    <article class="stay">
+      <img src="img/haus-firepit.jpg" width="1100" height="1455" loading="lazy" alt="The Main Haus deck under festoon lights, guests sitting around the fire pit">
+      <div>
+        <h3>Main Haus</h3>
+        <p class="sleeps">Sleeps 7 adults</p>
+        <p>The bigger house, for family and friends, with its own clay rendered bathhouse and the fire pit under the festoon lights. On selected dates the whole Main Haus can also be booked by a couple.</p>
+      </div>
+    </article>
+    <p class="both">Together the Main Haus and the Wellness Cabin sleep 11: nine adults and two children.</p>
+  </div>
+</section>
+
+<section class="bath" data-hold aria-labelledby="bath-h">
+  <div class="stage">
+    <img src="img/bathhouse-800.jpg" srcset="img/bathhouse-800.jpg 900w, img/bathhouse-1400.jpg 1400w" sizes="100vw" width="1400" height="933" loading="lazy" alt="A freestanding white bath under open glass louvres, ferns and rainforest outside">
+    <div class="louvres" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="say"><p id="bath-h">Louvres open. Rainforest in.</p></div>
+  </div>
+</section>
+<section class="bath-text" aria-label="The bathhouse">
+  <div class="wrap">
+    <img src="img/clay-wall.jpg" width="1000" height="667" loading="lazy" alt="Rust linen towels hanging on a charcoal clay rendered wall, the bedroom beyond">
+    <div>
+      <h2>the bathhouse</h2>
+      <p>The Wellness Cabin has its own private bathhouse, and the Main Haus has one too. The walls are artisan clay render, the bath sits under a run of glass louvres, and the rainforest is right outside. Bath linen is organic cotton.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec menu" aria-labelledby="menu-h">
+  <div class="wrap grid">
+    <img src="img/breakfast-basket.jpg" width="1000" height="1000" loading="lazy" alt="A basket of eggs, a loaf of bread and granola being carried in">
+    <div>
+      <h2 id="menu-h">the wellness menu</h2>
+      <p>Gareth and Amanda put together a Wellness Menu with local practitioners. Some of it is complimentary and some can be booked ahead, at the retreat or out on the mountain.</p>
+      <p>There is a Food and Drinks Menu too, from local producers and makers, ordered before you arrive. Ask about both when you book.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec evening" aria-labelledby="evening-h">
+  <div class="wrap">
+    <h2 id="evening-h">evenings by the fire pit</h2>
+    <div class="pair">
+      <img src="img/firepit-night.jpg" width="1100" height="1650" loading="lazy" alt="Two guests sharing a blanket in cane chairs by the fire, tree ferns behind">
+      <img src="img/haus-kitchen.jpg" width="1000" height="667" loading="lazy" alt="The Main Haus kitchen, ply cupboards and dark green tiles">
+    </div>
+    <ul class="facts">
+      <li>A fire pit, a fireplace and organic gardens with chooks and bees</li>
+      <li>5% of every stay goes to their partner charities, Canteen and WWF</li>
+      <li>Elopements and location shoots on request</li>
+      <li>Built to be healthy and sustainable, so guests can "leave no trace"</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec near" aria-labelledby="near-h">
+  <div class="wrap">
+    <h2 id="near-h">a base for the Scenic Rim</h2>
+    <p>The organic market, a coffee shop, wineries, cafes and the rainforest trails are a short drive away on the mountain. Further out:</p>
+    <table>
+      <tbody>
+        <tr><td>Canungra</td><td>15 min</td></tr>
+        <tr><td>Beechmont</td><td>30 min</td></tr>
+        <tr><td>Beaudesert</td><td>45 min</td></tr>
+        <tr><td>Kooralbyn</td><td>60 min</td></tr>
+        <tr><td>Boonah and Kalbar</td><td>90 min</td></tr>
+        <tr><td>Mount Barney</td><td>1.5 hr</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec book" id="book" aria-labelledby="book-h">
+  <div class="wrap">
+    <h2 id="book-h">ask about dates</h2>
+    <p>Email Gareth and Amanda with the retreat you'd like, your dates and how many of you are coming.</p>
+    <p class="mail">hello@homeostasisretreats.com.au</p>
+    <a class="btn" href="mailto:hello@homeostasisretreats.com.au?subject=Dates%20at%20Homeostasis%20Retreats">Email about your dates</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p>A preview made by Lampbound Studio for Homeostasis Retreats. Not affiliated, not live.</p>
+  <p>Words and photos are from homeostasisretreats.com.au. Photos by Carin Garland. Booking goes to Airbnb for now; a booking page of your own would go here.</p>
+</div></footer>
+
+<nav class="thumb" aria-label="Quick actions">
+  <a class="alt" href="#retreats">The retreats</a>
+  <a class="main" href="mailto:hello@homeostasisretreats.com.au?subject=Dates%20at%20Homeostasis%20Retreats">Ask about dates</a>
+</nav>
+
+<script>
+(function(){
+  var bar=document.querySelector('.thumb'),hold=document.querySelector('[data-hold]');
+  var inHold=false,heroBtn=false;
+  function setBar(){bar.classList.toggle('away',heroBtn||(inHold&&!hold.classList.contains('released')))}
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){inHold=e[0].isIntersecting;setBar()},{rootMargin:'-50% 0px -50% 0px'}).observe(hold);
+    new IntersectionObserver(function(e){heroBtn=e[0].isIntersecting;setBar()}).observe(document.querySelector('.hero .btn'));
+  }
+  var root=document.documentElement;
+  if(root.classList.contains('rm'))return;
+  var slats=hold.querySelectorAll('.louvres i'),say=hold.querySelector('.say'),done=false,ticking=false;
+  function progress(){
+    var r=hold.getBoundingClientRect(),span=hold.offsetHeight-innerHeight;
+    return span>0?Math.min(1,Math.max(0,-r.top/span)):1;
+  }
+  function paint(p){
+    for(var i=0;i<slats.length;i++){
+      var d=i*.04,q=Math.min(1,Math.max(0,(p-d)/(.72)));
+      slats[i].style.transform='scaleY('+(1-q*.94).toFixed(3)+')';
+    }
+    say.style.opacity=Math.min(1,Math.max(0,(p-.55)/.3)).toFixed(2);
+  }
+  function release(){
+    var r=hold.getBoundingClientRect(),wasAbove=r.top<0,before=r.bottom;
+    done=true;hold.classList.add('released');setBar();
+    var moved=hold.getBoundingClientRect().bottom-before;
+    if(moved&&wasAbove)scrollBy(0,moved);
+  }
+  function tick(){
+    ticking=false;if(done)return;
+    var p=progress();paint(p);
+    if(p>=1&&hold.getBoundingClientRect().bottom<=innerHeight*.5)release();
+  }
+  addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(tick)}},{passive:true});
+  addEventListener('resize',tick);
+  tick();
+})();
+</script>
+</body>
+</html>
