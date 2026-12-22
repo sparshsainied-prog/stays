@@ -36,18 +36,20 @@ a{color:inherit}
 .btn:hover{background:#245789}
 .sec{padding:clamp(3.5rem,10vw,7rem) 0}
 
+.hero{display:flex;flex-direction:column}
 .hero figure{margin:0}
-.hero img{width:100%;height:52svh;min-height:300px;object-fit:cover;object-position:50% 60%}
-.hero .copy{padding:1.5rem 0 2.6rem}
+.hero img{width:100%;height:46svh;min-height:280px;object-fit:cover;object-position:50% 60%}
+.hero .copy{order:-1;padding:2rem 0 1.75rem}
+.hero .place{font-weight:600;color:var(--soil);margin:0 0 .5rem;font-size:1rem}
 .hero h1{font-size:clamp(2.6rem,12.5vw,4.4rem);color:var(--trim);overflow-wrap:break-word}
-.hero h1 span{display:block;font-family:var(--text);font-weight:600;font-size:max(1rem,.22em);color:var(--soil);margin-top:.6rem;line-height:1.3;letter-spacing:0}
 .hero .lede{font-size:1.125rem;max-width:40ch;margin-top:1rem}
+.hero .copy p:last-child{margin-bottom:0}
 .hero .meta{font-size:.95rem;color:var(--soft)}
 @media (min-width:900px){
-  .hero{display:grid;grid-template-columns:.9fr 1.1fr;height:min(88svh,760px);min-height:580px}
-  .hero figure{order:2;height:100%}
+  .hero{display:grid;grid-template-columns:1.15fr .85fr;height:min(86svh,740px);min-height:560px}
+  .hero figure{height:100%}
   .hero img{height:100%;min-height:0}
-  .hero .copy{padding:3.5rem 3rem 4rem max(1.25rem,calc((100vw - 1120px)/2));align-self:end}
+  .hero .copy{order:0;padding:3.5rem max(1.25rem,calc((100vw - 1120px)/2)) 3.5rem 3rem;align-self:center}
 }
 
 .farm{background:var(--trim);color:#eef2ec}
@@ -88,11 +90,7 @@ a{color:inherit}
 .inside li span:last-child{color:var(--soft);text-align:right}
 @media (min-width:900px){.inside .wrap{grid-template-columns:1.1fr 1fr;align-items:start;gap:4rem}}
 
-.proof{background:var(--door);color:#fff}
-.proof .wrap{display:grid;gap:1.25rem}
-.proof .score{font-family:var(--head);font-weight:700;font-size:clamp(3.6rem,17vw,6.5rem);line-height:1;margin:0}
-.proof p{color:#e7eef7}
-@media (min-width:900px){.proof .wrap{grid-template-columns:auto 1fr;align-items:end;gap:3rem}}
+
 
 .near dl{margin:2rem 0 0;max-width:44rem}
 .near dl div{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid #c9c6bb}
@@ -104,6 +102,7 @@ a{color:inherit}
 .book h2{color:#fff}
 .book img{width:100%;aspect-ratio:1;object-fit:cover;max-width:420px}
 .book p{color:#dfe7de}
+.book .who{font-size:.95rem;color:#c9d6c8}
 @media (min-width:900px){.book .wrap{grid-template-columns:1fr 420px;align-items:center}}
 footer{background:#000;color:#d0d0d0;padding:2rem 0;font-size:.95rem}footer p{margin:0;max-width:75ch}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:var(--ink);color:#fff;transition:transform .3s var(--ease)}
@@ -120,9 +119,10 @@ footer{background:#000;color:#d0d0d0;padding:2rem 0;font-size:.95rem}footer p{ma
 <header class="hero">
   <figure><img src="img/house.jpg" width="1200" height="675" alt="The white weatherboard farmhouse with green gable trim and a front porch, on a green lawn in late afternoon light" fetchpriority="high"></figure>
   <div class="copy wrap">
-    <h1>King Wise Farmhouse <span>St Helens, via Pittsworth, on the Darling Downs</span></h1>
-    <p class="lede">A 1940s farmhouse on a working cotton and grain farm, with wide, open spaces all around and big skies over the paddocks.</p>
-    <p class="meta">Up to 6 guests. Rated 5.0 from 59 reviews on Airbnb, a Guest favourite.</p>
+    <p class="place">St Helens, via Pittsworth, on the Darling Downs</p>
+    <h1>King Wise Farmhouse</h1>
+    <p class="lede">A 1940s farmhouse on Garry and Gay-Lea’s cotton and grain farm, 50 minutes west of Toowoomba.</p>
+    <p class="meta">Sleeps up to six. Rated 5.0 in all six Airbnb categories, from 59 reviews.</p>
     <p><a class="btn" href="https://www.airbnb.com.au/rooms/1156038827235257580">Check dates on Airbnb</a></p>
   </div>
 </header>
@@ -131,17 +131,39 @@ footer{background:#000;color:#d0d0d0;padding:2rem 0;font-size:.95rem}footer p{ma
 <section class="sec farm" aria-labelledby="farm-h">
   <div class="wrap">
     <div>
-      <h2 id="farm-h">Garry and Gay-Lea’s farm</h2>
+      <h2 id="farm-h">Who farms here</h2>
       <p style="margin-top:1.1rem">Garry grew up across the Victorian Mallee and The Gums in south west Queensland. Gay-Lea grew up on a sheep station between Bollon and Mitchell.</p>
-      <p>Now they grow cotton and grain here, building up the soil’s health and the farm’s biodiversity. They describe the farmhouse as “a delightful old lady, full of charming 1940’s features.”</p>
+      <p>Here they grow cotton and grain, and work at building up the soil and the farm’s biodiversity. Of the house, they say: “Our farmhouse is a delightful old lady, full of charming 1940’s features.”</p>
     </div>
-    <figure><img src="img/porch.jpg" width="800" height="800" alt="A rocking chair on the farmhouse's front porch, looking out to open fields" loading="lazy"><figcaption>The rocking chair on the front porch.</figcaption></figure>
+    <figure><img src="img/porch.jpg" width="800" height="800" alt="A rocking chair on the farmhouse's front porch, looking out to open fields" loading="lazy"><figcaption>The front porch rocking chair faces the open fields.</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec inside" aria-labelledby="inside-h">
+  <div class="wrap">
+    <div class="pics">
+      <img src="img/sitting.jpg" width="1200" height="899" alt="The sitting room with toile armchairs, a timber bookcase and a blue front door through the arch" loading="lazy">
+      <img src="img/door.jpg" width="619" height="1100" alt="The blue front door opening onto a hallway with timber floors and a lamp-lit room" loading="lazy">
+      <img src="img/fire.jpg" width="750" height="1000" alt="A wood heater on a tiled hearth against corrugated iron" loading="lazy">
+    </div>
+    <div>
+      <h2 id="inside-h">Inside the old lady</h2>
+      <p style="margin-top:1rem">The sunroom has the fireplace and a reclaimed timber table that seats eight.</p>
+      <ul>
+        <li><span>Bedrooms</span><span>king, queen, king single, single</span></li>
+        <li><span>Bathroom</span><span>small bathtub and a separate shower</span></li>
+        <li><span>Kitchen</span><span>gas oven and stove, coffee machine</span></li>
+        <li><span>Warmth</span><span>fireplace, gas heater, air conditioning</span></li>
+        <li><span>Outside</span><span>fire pit, BBQ, a big backyard</span></li>
+        <li><span>Laundry</span><span>front loader washing machine</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
 <section class="sky" aria-labelledby="sky-h">
   <div class="stage">
-    <h2 id="sky-h">One day and one night from the porch</h2>
+    <h2 id="sky-h">Sit on the porch from sunrise to the stars</h2>
     <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing from the farmhouse porch: flat paddocks to the horizon, the sun rising on one side, setting on the other, then stars over the fields and a campfire glowing">
       <defs>
         <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3e66"/><stop offset=".6" stop-color="#e8a979"/><stop offset="1" stop-color="#f6d58c"/></linearGradient>
@@ -173,65 +195,33 @@ footer{background:#000;color:#d0d0d0;padding:2rem 0;font-size:.95rem}footer p{ma
       <g fill="#4a2a1a" transform="translate(84 0)"><path d="M44 300v-62h6v62zM96 300v-62h6v62z"/><path d="M40 214h66v8H40z"/><path d="M44 160h6v56h-6zM96 160h6v56h-6z"/><path d="M44 170h58v5H44zM44 186h58v5H44zM44 202h58v5H44z"/><path d="M28 296q45 10 92-2" stroke="#4a2a1a" stroke-width="5" fill="none"/></g>
     </svg>
     <ol>
-      <li><b>Sunrise over open country.</b>The farm’s wide, open spaces give an uninterrupted view of the sun coming up.</li>
-      <li><b>Sunset from the porch.</b>Their words: “wide, open spaces to view uninterrupted, spectacular sunrises, sunsets &amp; night skies.”</li>
-      <li><b>Then the night sky.</b>“A photographer’s or stargazer’s delight,” with the campfire going by the house.</li>
+      <li><b>First light.</b>The sun comes up over the cotton and grain paddocks.</li>
+      <li><b>Last light.</b>“Wide, open spaces to view uninterrupted, spectacular sunrises, sunsets &amp; night skies,” as Garry and Gay-Lea put it.</li>
+      <li><b>After dark.</b>They call it “a photographer’s or stargazer’s delight.” Light the fire pit and stay out a while.</li>
     </ol>
-  </div>
-</section>
-
-<section class="sec inside" aria-labelledby="inside-h">
-  <div class="wrap">
-    <div class="pics">
-      <img src="img/sitting.jpg" width="1200" height="899" alt="The sitting room with toile armchairs, a timber bookcase and a blue front door through the arch" loading="lazy">
-      <img src="img/door.jpg" width="619" height="1100" alt="The blue front door opening onto a hallway with timber floors and a lamp-lit room" loading="lazy">
-      <img src="img/fire.jpg" width="750" height="1000" alt="A wood heater on a tiled hearth against corrugated iron" loading="lazy">
-    </div>
-    <div>
-      <h2 id="inside-h">Four bedrooms, one old farmhouse</h2>
-      <p style="margin-top:1rem">Sun-filled rooms, a reclaimed timber table for eight, and a fire for winter nights.</p>
-      <ul>
-        <li><span>Bedrooms</span><span>king, queen, king single, single</span></li>
-        <li><span>Bathroom</span><span>small bathtub and a separate shower</span></li>
-        <li><span>Kitchen</span><span>gas oven and stove, coffee machine</span></li>
-        <li><span>Warmth</span><span>fireplace, gas heater, air conditioning</span></li>
-        <li><span>Outside</span><span>campfire pit, BBQ, a big backyard</span></li>
-        <li><span>Washing machine</span><span>front loader</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="sec proof" aria-labelledby="proof-h">
-  <div class="wrap">
-    <p class="score" aria-hidden="true">5.0</p>
-    <div>
-      <h2 id="proof-h" style="font-size:clamp(1.6rem,6vw,2.4rem);margin-bottom:.8rem">From 59 guest reviews</h2>
-      <p>A Guest favourite on Airbnb, rated 5 out of 5 for cleanliness, accuracy, check-in, communication, location and value. Hosted by Gay-Lea, a Superhost.</p>
-    </div>
   </div>
 </section>
 
 <section class="sec near" aria-labelledby="near-h">
   <div class="wrap">
-    <h2 id="near-h">Where you are</h2>
+    <h2 id="near-h">Driving times</h2>
     <dl>
       <div><dt>Pittsworth</dt><dd>15 minutes</dd></div>
       <div><dt>Dalby</dt><dd>40 minutes</dd></div>
       <div><dt>Toowoomba</dt><dd>50 minutes</dd></div>
       <div><dt>Brisbane</dt><dd>2.5 hours</dd></div>
     </dl>
-    <p class="also">Close enough for a day out: Jondaryan Woolshed, the Darling Downs Zoo at Pilton, the Condamine River at Cecil Plains, and bushwalks in the Bunya Mountains and at Queen Mary Falls.</p>
+    <p class="also">Day trips from the farm: Jondaryan Woolshed, the Darling Downs Zoo at Pilton, the Condamine River at Cecil Plains, and bushwalks in the Bunya Mountains and at Queen Mary Falls.</p>
   </div>
 </section>
 
 <section class="sec know" aria-labelledby="know-h">
   <div class="wrap">
-    <h2 id="know-h">Good to know</h2>
+    <h2 id="know-h">Before you pack</h2>
     <ul>
-      <li>There’s no wifi. Optus and Telstra coverage is usually very good.</li>
+      <li>No wifi at the house, but Optus and Telstra coverage is usually very good.</li>
       <li>No dogs, sadly: there are feral animals on the farm, and snakes in the warmer months.</li>
-      <li>Pittsworth has a public pool open from September to April, and a laundromat.</li>
+      <li>Pittsworth has a laundromat and a public pool, open September to April.</li>
       <li>The guest entrance has no steps.</li>
     </ul>
   </div>
@@ -240,8 +230,9 @@ footer{background:#000;color:#d0d0d0;padding:2rem 0;font-size:.95rem}footer p{ma
 <section class="sec book" aria-labelledby="book-h">
   <div class="wrap">
     <div>
-      <h2 id="book-h">Check your dates</h2>
-      <p style="margin-top:1rem">King Wise Farmhouse takes bookings on Airbnb.</p>
+      <h2 id="book-h">Book the farmhouse</h2>
+      <p style="margin-top:1rem">Bookings go through Airbnb.</p>
+      <p class="who">A Guest favourite on Airbnb. Your host is Gay-Lea, a Superhost.</p>
       <a class="btn" style="background:#fff;color:var(--trim)" href="https://www.airbnb.com.au/rooms/1156038827235257580">Check dates on Airbnb</a>
     </div>
     <img src="img/dining.jpg" width="1200" height="1200" alt="A long timber dining table set with wine, cheese and proteas, windows looking out to the paddocks" loading="lazy">
@@ -249,7 +240,7 @@ footer{background:#000;color:#d0d0d0;padding:2rem 0;font-size:.95rem}footer p{ma
 </section>
 </main>
 
-<footer><div class="wrap"><p>A preview made by Lampbound Studio for King Wise Farmhouse. Not affiliated, not live. Words and photos are from King Wise Farmhouse’s website and Airbnb listing; their website credits its photos to Hobbstography and Tamara Stiller. Booking goes to Airbnb for now; a booking page of your own would go here.</p></div></footer>
+<footer><div class="wrap"><p>A preview made by Lampbound Studio for King Wise Farmhouse. Not affiliated, not live. Words and photos are from King Wise Farmhouse’s website and Airbnb listing; their website credits its photos to Hobbstography and Tamara Stiller. This is where your own booking page would go.</p></div></footer>
 <div class="bar" id="bar"><span>King Wise Farmhouse</span><a class="btn" href="https://www.airbnb.com.au/rooms/1156038827235257580">Check dates</a></div>
 
 <script>
