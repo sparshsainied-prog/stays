@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clare Shone, marriage celebrant</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Clare Shone is a marriage celebrant for fun, chilled weddings. She married Ben and Jemma on the Prince Deck in St Kilda, Melbourne.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clare Shone, marriage celebrant">
+<meta property="og:description" content="Fun, chilled, non-lame weddings. A website idea made by Lampbound Studio.">
+<meta property="og:url" content="https://sparshsainied-prog.github.io/stays/clare-shone/">
+<meta property="og:image" content="https://sparshsainied-prog.github.io/stays/clare-shone/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="theme-color" content="#15130e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* Colours from the photos: the white wall, black tie, the hedge, dusk and bulbs over the deck */
+:root{--wall:#fbf8f6;--ink:#15130e;--soft:#514c44;--hedge:#2c4320;--hedge2:#1e3014;--dusk:#11141f;--bulb:#ffcf87;
+--f:"Gabarito",system-ui,sans-serif;--e:cubic-bezier(.22,1,.36,1);--g:clamp(1.25rem,5vw,4.5rem)}
+*{box-sizing:border-box}
+html{overflow-anchor:none;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wall);color:var(--ink);font:400 1.125rem/1.55 var(--f)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+h1,h2,h3,p,blockquote,figure,ol{margin:0}
+h1,h2{font-weight:800;letter-spacing:-.035em;line-height:.95;text-wrap:balance}
+h2{font-size:clamp(2.4rem,6vw,4.8rem)}
+:focus-visible{outline:3px solid var(--hedge);outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.stage :focus-visible,.enq :focus-visible,footer :focus-visible{outline-color:var(--bulb);box-shadow:0 0 0 3px var(--ink)}
+.strip{background:var(--ink);color:#f4f0ec;font-size:.82rem;line-height:1.4;padding:.55rem var(--g);text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.7rem 1.8rem;border:0;border-radius:14px;background:var(--hedge);color:#fff;font:700 1.1rem/1.2 var(--f);text-decoration:none;cursor:pointer;transition:background-color .2s}
+.btn:hover{background:var(--hedge2)}.btn:active{transform:translateY(1px)}
+.credit{font-size:.88rem;line-height:1.45;color:var(--soft);margin-top:.6rem}
+
+/* hero: the name sits on the photo's own white wall */
+.hero{position:relative}
+.hero .say{position:relative;z-index:1;padding:1.6rem var(--g) 0}
+h1{font-size:min(25vw,8rem);line-height:.8;letter-spacing:-.055em}
+h1 span{display:block}.nb{white-space:nowrap}
+.hero .what{font-size:1.2rem;line-height:1.35;margin:1.1rem 0 1.1rem;max-width:25ch}
+.hero figure{margin-top:-120px}
+.hero img{width:100%;-webkit-mask-image:linear-gradient(transparent,#000 22%);mask-image:linear-gradient(transparent,#000 22%)}
+.hero .credit{padding:0 var(--g)}
+@media(min-width:700px) and (max-width:899px){.hero figure{margin-top:-250px}}
+@media(min-width:900px){
+ .hero{display:grid;grid-template-columns:1fr minmax(0,min(46vw,720px));padding-right:var(--g)}
+ .hero .say{grid-area:1/1/2/3;padding-top:clamp(2.5rem,7vh,5rem)}
+ h1{font-size:clamp(9rem,17.6vw,17rem);white-space:nowrap}h1 span{display:inline}
+ .hero .what{font-size:1.6rem;max-width:18ch;margin-top:2.6rem}
+ .hero figure{grid-area:1/2/2/3;margin-top:3rem}
+}
+
+/* short and relaxed */
+.easy{padding:clamp(4rem,9vw,8rem) var(--g);display:grid;gap:2.2rem}
+.easy blockquote{font-size:clamp(1.65rem,3.9vw,3.2rem);line-height:1.14;letter-spacing:-.02em;font-weight:700;max-width:24ch}
+.easy .who{color:var(--soft);margin-top:1.2rem;max-width:40ch}
+@media(min-width:900px){.easy{grid-template-columns:7fr 5fr;gap:6vw;align-items:center}}
+
+/* the held moment: dusk, and the photo's own bulbs coming on */
+.deck{background:var(--dusk);color:#fff}
+.stage{position:relative;overflow:hidden;min-height:100svh;display:flex;align-items:flex-end;isolation:isolate;--n:1}
+.pan{position:absolute;top:0;left:0;height:100svh;aspect-ratio:3/2;z-index:-1;transform:translateX(calc(-33.3svh*1.5))}
+.pan img,.pan svg,.pan i{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.pan i{opacity:var(--n)}
+.d1{background:var(--dusk);mix-blend-mode:multiply;opacity:calc(var(--n)*.86)!important}
+.d2{background:linear-gradient(rgba(17,20,31,.5),rgba(17,20,31,.42) 30%,rgba(17,20,31,.1) 46%,rgba(17,20,31,.3) 53%,rgba(17,20,31,.93) 74%,var(--dusk))}
+/* the same photo again, warm, only where the lights fall on the chairs. atmo-ok: the festoon bulbs in the photo */
+.pan .lit{filter:sepia(.55) saturate(1.7) brightness(.72);opacity:.95;-webkit-mask-image:radial-gradient(75% 24% at 50% 53%,#000 10%,transparent);mask-image:radial-gradient(75% 24% at 50% 53%,#000 10%,transparent)}
+.pan g{opacity:1}
+.hold .deck:not(.done) .pan g{opacity:0;transition:opacity .45s var(--e)}
+.hold .deck:not(.done) .pan g.on{opacity:1}
+.hold .deck:not(.done) .lit{opacity:var(--l,0);transition:opacity .45s var(--e)}
+.line{padding:0 var(--g) 2.8rem;width:100%}
+.line blockquote{font-size:1.25rem;line-height:1.3;font-weight:500}
+.line blockquote span{display:block}
+.line .b{font-size:clamp(3.2rem,16.5vw,5rem);line-height:.92;font-weight:800;letter-spacing:-.045em;color:var(--bulb)}
+.line blockquote .b+span:not(.b){margin-top:.7rem}.line blockquote span:first-child{margin-bottom:.5rem}
+.line p{font-size:.95rem;margin-top:1rem;max-width:42ch;color:#dcd9d6}
+.hold .deck:not(.done) .line blockquote span{opacity:0;transition:opacity .5s var(--e)}
+.hold .deck:not(.done) .line blockquote span.on{opacity:1}
+.hold .deck{height:200svh}.hold .stage{position:sticky;top:0;height:100svh}
+.hold .deck.done{height:auto}.hold .deck.done .stage{position:relative}
+@media(min-aspect-ratio:3/2){.pan{height:auto;width:100%;transform:none!important}}
+@media(min-width:900px){.line{padding-bottom:3.2rem}.line .b{display:inline-block!important;font-size:clamp(5rem,9.4vw,9.6rem);margin-right:.16em}.line blockquote{font-size:1.7rem}.line p{font-size:1.02rem;max-width:60ch}}
+
+/* the ceremony, in order */
+.order{padding:clamp(4.5rem,10vw,8.5rem) var(--g);display:grid;gap:2.6rem}
+.line p.fx{margin-top:.2rem}
+.order ol{list-style:none;padding:0;margin-top:2.2rem}
+.order li{padding:1.15rem 0 1.25rem;border-top:2px solid var(--ink);display:grid;gap:.25rem}
+.order h3{font-weight:700;font-size:1.45rem;line-height:1.2;letter-spacing:-.01em}
+.order li p{max-width:46ch}
+@media(min-width:900px){.order{grid-template-columns:5fr 6fr;gap:6vw;align-items:start}.order figure{position:sticky;top:3rem}.order h3{white-space:nowrap}.order li{grid-template-columns:8.6rem 1fr;gap:2rem;align-items:baseline}}
+
+/* what they said */
+.said{background:var(--ink);color:#f7f3ef;display:grid}
+.said img{width:100%;height:auto}
+.said .txt{padding:clamp(3rem,8vw,7rem) var(--g)}
+.said blockquote{font-size:clamp(1.9rem,4.6vw,3.7rem);line-height:1.08;font-weight:700;letter-spacing:-.025em;max-width:17ch}
+.said p{margin-top:1.6rem;max-width:42ch;color:#d9d4ce}
+.said .credit{color:#c9c3bc}
+@media(min-width:900px){.said{grid-template-columns:minmax(0,1fr) minmax(0,560px)}.said figure{order:2}.said .txt{align-self:center}}
+
+/* enquire */
+.enq{background:var(--hedge2);color:#fff;padding:clamp(4.5rem,9vw,8rem) var(--g) 4rem;display:grid;gap:2.5rem}
+.enq .lead{max-width:34ch;margin-top:1.2rem;font-size:1.2rem;color:#e7ecdf}
+.enq .btn{background:var(--bulb);color:var(--ink)}.enq .btn:hover{background:#ffe0b0}
+form{display:grid;gap:1.1rem;max-width:560px}
+label{display:grid;gap:.35rem;font-weight:500;font-size:1rem}
+input,textarea{width:100%;font:400 1.1rem/1.4 var(--f);color:var(--ink);background:#fff;border:0;border-radius:10px;padding:.8rem .95rem;min-height:52px}
+.note{font-size:.98rem;color:#e7ecdf}.out{min-height:1.6em;font-weight:700}
+footer{background:var(--ink);color:#d5cfc8;font-size:.95rem;padding:2rem var(--g) 6.5rem;display:grid;gap:.6rem}
+footer a{display:inline-flex;min-height:44px;align-items:center}
+@media(min-width:900px){.enq{grid-template-columns:1fr 1fr;gap:6vw}footer{padding-bottom:2.5rem}}
+.bar{display:none}
+@media(max-width:899px){.js .bar{position:fixed;inset:auto 0 0;z-index:9;display:block;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:var(--wall);transform:translateY(110%);visibility:hidden;transition:transform .3s var(--e),visibility .3s}
+ .js .bar.up{transform:none;visibility:visible}.bar .btn{width:100%}}
+html:not(.hold) .stage{padding-top:38svh}
+@media(max-height:500px) and (min-width:560px) and (max-width:899px){.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,38%)}.hero .say{padding-top:1.2rem}.hero figure{margin-top:0}h1{font-size:min(13.5vw,6rem)}.js .bar{display:none}
+ html:not(.hold) .stage{padding-top:30svh}.line .b{display:inline-block;font-size:3.4rem;margin-right:.16em}.line{padding-bottom:1.6rem}.easy,.order{grid-template-columns:1fr 1fr}.easy img,.order img{max-height:86vh;width:auto}.said{grid-template-columns:minmax(0,1fr) minmax(0,38%)}.said figure{order:2}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<p class="strip">A website idea made by Lampbound Studio for Clare Shone. Not their official site.</p>
+<main>
+<section class="hero">
+  <div class="say">
+    <h1><span>Clare</span> <span>Shone</span></h1>
+    <p class="what">Marriage celebrant for fun, chilled, <span class="nb">non-lame</span> weddings</p>
+    <a class="btn" href="#enquire">Enquire</a>
+  </div>
+  <figure><img src="img/wall.webp" width="800" height="1200" fetchpriority="high" alt="Jemma in white laughing with three bridesmaids in black against a white wall, one of them throwing a flower in the air"><figcaption class="credit">Jemma and her bridesmaids, the day Clare married her and Ben in St Kilda, Melbourne. Photo: Nikki McCrone</figcaption></figure>
+</section>
+
+<section class="easy">
+  <div>
+    <blockquote>“We wanted our ceremony to be lighthearted and relaxed. We also didn’t want it to be long so that we could get to the fun part and grab a drink!”</blockquote>
+    <p class="who">Ben and Jemma, on what they asked for. They got married on the Prince Deck on a sunny 23 degree day in January.</p>
+  </div>
+  <figure><img src="img/dance.webp" width="800" height="1200" loading="lazy" alt="Ben and Jemma nose to nose, hands clasped as if they are about to dance, in front of a green hedge"><figcaption class="credit">Photo: Nikki McCrone</figcaption></figure>
+</section>
+
+<section class="deck" id="deck" aria-label="What Jemma says about Clare">
+  <div class="stage">
+    <div class="pan">
+      <img src="img/deck.webp" width="1200" height="800" loading="lazy" alt="White chairs in rows on the timber Prince Deck with flowers at the end of the aisle and a string of light bulbs overhead">
+      <i class="d1" aria-hidden="true"></i><img class="lit" src="img/deck.webp" width="1200" height="800" loading="lazy" alt=""><i class="d2" aria-hidden="true"></i>
+      <svg viewBox="0 0 1200 800" aria-hidden="true"><defs>
+        <!-- atmo-ok: the festoon bulbs in the photo -->
+        <radialGradient id="gl"><stop offset="0" stop-color="#ffdca0" stop-opacity=".85"/><stop offset=".22" stop-color="#ffc06a" stop-opacity=".38"/><stop offset=".6" stop-color="#ff9d45" stop-opacity=".1"/><stop offset="1" stop-color="#ff9d45" stop-opacity="0"/></radialGradient></defs>
+        <!-- the glass of each bulb, measured on the photo, in the order they come on -->
+        <g><circle cx="153" cy="38" r="97" fill="url(#gl)"/><ellipse cx="153" cy="38" rx="5.1" ry="6.6" fill="#fff3d6"/></g>
+        <g><circle cx="320" cy="77" r="97" fill="url(#gl)"/><ellipse cx="320" cy="77" rx="5.1" ry="6.6" fill="#fff3d6"/></g>
+        <g><circle cx="492" cy="110" r="79" fill="url(#gl)"/><ellipse cx="492" cy="110" rx="4.1" ry="5.4" fill="#fff3d6"/><circle cx="488" cy="20" r="106" fill="url(#gl)"/><ellipse cx="488" cy="20" rx="5.5" ry="7.2" fill="#fff3d6"/></g>
+        <g><circle cx="667" cy="133" r="79" fill="url(#gl)"/><ellipse cx="667" cy="133" rx="4.1" ry="5.4" fill="#fff3d6"/><circle cx="711" cy="64" r="106" fill="url(#gl)"/><ellipse cx="711" cy="64" rx="5.5" ry="7.2" fill="#fff3d6"/></g>
+        <g><circle cx="845" cy="143" r="79" fill="url(#gl)"/><ellipse cx="845" cy="143" rx="4.1" ry="5.4" fill="#fff3d6"/><circle cx="912" cy="93" r="106" fill="url(#gl)"/><ellipse cx="912" cy="93" rx="5.5" ry="7.2" fill="#fff3d6"/><circle cx="1029" cy="139" r="79" fill="url(#gl)"/><ellipse cx="1029" cy="139" rx="4.1" ry="5.4" fill="#fff3d6"/><circle cx="1097" cy="108" r="106" fill="url(#gl)"/><ellipse cx="1097" cy="108" rx="5.5" ry="7.2" fill="#fff3d6"/></g>
+      </svg>
+    </div>
+    <div class="line">
+      <blockquote><span>“Her bio claims she specialises in</span> <span class="b">fun,</span> <span class="b">chilled,</span> <span class="b">non-lame</span> <span>weddings and I can truly vouch for that.”</span></blockquote>
+      <p>Jemma, on <a href="https://ivorytribe.com.au/real-wedding-ben-jemma-st-kilda-vic/" rel="noopener">Ivory Tribe</a>. Photo: Nikki McCrone</p>
+      <p class="fx">A daytime photo. The dusk and lights were added for this preview.</p>
+    </div>
+  </div>
+</section>
+
+<section class="order">
+  <figure><img src="img/party.webp" width="800" height="1200" loading="lazy" alt="Ben and Jemma laughing in the middle of three bridesmaids in black"><figcaption class="credit">Photo: Nikki McCrone</figcaption></figure>
+  <div>
+    <h2>Ben and Jemma’s day, in order</h2>
+    <ol role="list">
+      <li><h3>Walking in</h3><p>Paper Hearts sang Resolution by Matt Corby while Jemma came down the aisle.</p></li>
+      <li><h3>Vows</h3><p>They personalised them. “We both laughed and cried during our ceremony.”</p></li>
+      <li><h3>Signing</h3><p>Chateau by Angus and Julia Stone, the song that was playing when Ben proposed.</p></li>
+      <li><h3>Walking out</h3><p>Adore U by Fred Again.</p></li>
+      <li><h3>Reception</h3><p>The table numbers were tambourines, so the guests played them in.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="said">
+  <figure><img src="img/atrium.webp" width="800" height="1200" loading="lazy" alt="Ben and Jemma with their foreheads together in front of tall fiddle leaf plants, her veil trailing on the floor"></figure>
+  <div class="txt">
+    <blockquote>“We loved our celebrant, Clare Shone; she was able to capture US very well.”</blockquote>
+    <p>When they met up with Clare before the wedding, “we spent so much time laughing”.</p>
+    <p class="credit">Ben and Jemma, Prince Deck, St Kilda. Photo: Nikki McCrone</p>
+  </div>
+</section>
+
+<section class="enq" id="enquire">
+  <div><h2>Tell Clare your date</h2><p class="lead">If there’s no day yet, put the month.</p></div>
+  <form id="f">
+    <label>Wedding date, or a rough month<input type="text" name="date" autocomplete="off"></label>
+    <label>Your names<input type="text" name="names" autocomplete="name"></label>
+    <label>Email<input type="email" name="email" autocomplete="email"></label>
+    <label>Venue or area<input type="text" name="venue" autocomplete="off"></label>
+    <label>What should it feel like?<textarea name="msg" rows="4"></textarea></label>
+    <button class="btn" type="button" id="go">Enquire</button>
+    <p class="note">This is a preview. The form doesn’t send or save anything.</p>
+    <p class="out" role="status"></p>
+  </form>
+</section>
+</main>
+<footer>
+  <p>Clare Shone, marriage celebrant.</p>
+  <p><a href="https://www.instagram.com/thecelebrant_clare/" rel="noopener">Instagram</a></p>
+  <p>A preview made by Lampbound Studio for Clare Shone. Not affiliated, not live.</p>
+</footer>
+<nav class="bar" aria-label="Contact Clare"><a class="btn" href="#enquire">Enquire</a></nav>
+<script>
+(function(){
+var H=document.documentElement,$=function(s){return document.querySelector(s)};H.classList.add('js');
+var sec=$('#deck'),stage=sec.querySelector('.stage'),pan=$('.pan'),box=$('.line'),lines=[].slice.call(sec.querySelectorAll('blockquote span')),at=[.06,.24,.42,.6,.8];
+var gs=[].slice.call(pan.querySelectorAll('g'));
+var mq=matchMedia('(prefers-reduced-motion:reduce)'),still=mq.matches||innerHeight<560;if(!still)H.classList.add('hold');
+/* on a phone the photo slides from the first bulb to the middle of the aisle */
+function slide(p){var over=pan.offsetWidth-stage.clientWidth;if(over<4){pan.style.transform='none';return}
+ var end=Math.max(0,Math.min(over,pan.offsetWidth*.445-stage.clientWidth/2));pan.style.transform='translate3d('+(-end*p)+'px,0,0)'}
+function onS(){if(!sec.classList.contains('done')){var r=sec.getBoundingClientRect(),h=r.height-innerHeight,p=Math.min(1,Math.max(0,-r.top/h));
+  stage.style.setProperty('--n',Math.min(1,Math.max(0,(-r.top/h+.35)/.6)).toFixed(3));slide(Math.min(1,p/.9));
+  at.forEach(function(a,i){if(p>=a){lines[i].classList.add('on');gs[i].classList.add('on');stage.style.setProperty('--l',(i+1)*.19)}});
+  if(r.bottom<=0){sec.classList.add('done');var lost=r.height-sec.offsetHeight;end();scrollBy({top:-lost,behavior:'instant'})}}
+ bar()}
+function end(){stage.style.setProperty('--n',1);slide(1)}
+var B=$('.bar'),hero=$('.hero'),enq=$('#enquire');
+function bar(){var r=sec.getBoundingClientRect(),inHold=!still&&r.top<innerHeight*.6&&r.bottom>innerHeight*.4;
+ B.classList.toggle('up',hero.getBoundingClientRect().bottom<60&&!inHold&&enq.getBoundingClientRect().top>innerHeight*.75)}
+/* no hold if the words don't fit the screen (large text, small phone) or reduced motion is switched on */
+function drop(){var r=sec.getBoundingClientRect();still=true;H.classList.remove('hold');sec.classList.add('done');end();bar();if(r.top<0)scrollBy({top:r.bottom<=innerHeight?sec.offsetHeight-r.height:r.top,behavior:'instant'})}
+function fit(){if(!still&&!sec.classList.contains('done')&&box.offsetHeight>innerHeight*.66)drop()}
+mq.addEventListener('change',function(){if(mq.matches&&!still)drop()});
+if(document.fonts)document.fonts.ready.then(fit);else fit();
+function go(){if(still||sec.classList.contains('done')){end();bar()}else onS()}
+addEventListener('scroll',function(){still?bar():onS()},{passive:true});addEventListener('resize',function(){fit();go()});go();
+$('#go').onclick=function(){$('.out').textContent='Nothing was sent. On the real site this would go to Clare.'};
+})();
+</script>
+</body>
+</html>
